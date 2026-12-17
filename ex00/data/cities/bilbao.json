@@ -1,0 +1,98 @@
+{
+  "cityId": "bilbao",
+  "name": "Bilbao",
+  "center": {
+    "lat": 43.260525,
+    "lng": -2.92741
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q179199",
+      "name": "Museo Guggenheim Bilbao",
+      "cityId": "bilbao",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Icónico museo de arte contemporáneo de titanio junto a la ría.",
+      "lat": 43.26883,
+      "lng": -2.934099,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Museo Guggenheim Bilbao (en euskera, Guggenheim Bilbao Museoa; en inglés, Guggenheim Museum Bilbao) es un museo de arte contemporáneo diseñado por el arquitecto canadiense Frank O. Gehry y localizado en la villa de Bilbao (País Vasco), España.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/960px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao"
+      }
+    },
+    {
+      "id": "wd:Q3121275",
+      "name": "Casco Viejo de Bilbao",
+      "cityId": "bilbao",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Siete calles históricas con pintxos, comercios y la Catedral.",
+      "lat": 43.257222,
+      "lng": -2.923889,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Casco_viejo_de_Bilbao",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Casco Viejo o Las Siete Calles (del euskera: Zazpikaleak) es el barrio más antiguo y el núcleo originario de la villa de Bilbao (Vizcaya, España). Forma parte del distrito de Ibaiondo (distrito 5). En él se encuentra la Catedral de Santiago y las iglesias de San Antón, San Nicolás y Santos Juanes.​",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Casco_viejo.jpg/960px-Casco_viejo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Casco_viejo_de_Bilbao"
+      }
+    },
+    {
+      "id": "wd:Q8228909",
+      "name": "Mercado de la Ribera",
+      "cityId": "bilbao",
+      "category": "gastronomia",
+      "tier": "iconico",
+      "whyVisit": "Mayor mercado cubierto de Europa con gastronomía vasca.",
+      "lat": 43.255522,
+      "lng": -2.924242,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mercado_de_la_Ribera",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Mercado de la Ribera es una plaza de mercado situada en Bilbao, capital de la provincia vasca de Vizcaya, en el norte de España. Está ubicado en la orilla derecha de la ría del Nervión al lado del Casco Viejo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bilbao_-_Ribera.jpg/960px-Bilbao_-_Ribera.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Mercado_de_la_Ribera"
+      }
+    }
+  ]
+}

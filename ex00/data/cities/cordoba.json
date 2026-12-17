@@ -1,0 +1,98 @@
+{
+  "cityId": "cordoba",
+  "name": "Córdoba",
+  "center": {
+    "lat": 37.878151,
+    "lng": -4.780806
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q33200",
+      "name": "Mezquita-Catedral de Córdoba",
+      "cityId": "cordoba",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Obra maestra del arte islámico y cristiano, Patrimonio de la Humanidad.",
+      "lat": 37.878865,
+      "lng": -4.779342,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La mezquita-catedral de Córdoba,​​​ conocida eclesiásticamente como catedral de Nuestra Señora de la Asunción​ y de forma popular como la Mezquita, es la catedral de la diócesis de Córdoba ubicada en la ciudad española de Córdoba, Andalucía.​ Según las fuentes islámicas, antes de la conquista musulmana de la península…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mosque_Cordoba_edited.jpg/960px-Mosque_Cordoba_edited.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba"
+      }
+    },
+    {
+      "id": "wd:Q9016261",
+      "name": "Barrio de la Judería",
+      "cityId": "cordoba",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Antiguo barrio judío medieval con calles blancas y la Sinagoga.",
+      "lat": 37.878992,
+      "lng": -4.781696,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Juder%C3%ADa_de_C%C3%B3rdoba",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La judería de Córdoba es una zona de la ciudad española de Córdoba que fue, entre el siglo XIII y XV, el barrio en el que vivían los judíos.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cordoba%2C_Spain_%2811174916253%29.jpg/960px-Cordoba%2C_Spain_%2811174916253%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Juder%C3%ADa_de_C%C3%B3rdoba"
+      }
+    },
+    {
+      "id": "wd:Q212625",
+      "name": "Alcázar de los Reyes Cristianos",
+      "cityId": "cordoba",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Fortaleza medieval con jardines y fuentes espectaculares.",
+      "lat": 37.876595,
+      "lng": -4.781381,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_los_Reyes_Cristianos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Alcázar de los Reyes Cristianos fue una antigua residencia real de la ciudad de Córdoba, España, ubicado en uno de los márgenes del río Guadalquivir.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Spain_Cordoba_quality_image.jpg/960px-Spain_Cordoba_quality_image.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_los_Reyes_Cristianos"
+      }
+    }
+  ]
+}

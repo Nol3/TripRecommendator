@@ -1,0 +1,98 @@
+{
+  "cityId": "amsterdam",
+  "name": "Ámsterdam",
+  "center": {
+    "lat": 52.366716,
+    "lng": 4.885699
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q190804",
+      "name": "Rijksmuseum",
+      "cityId": "amsterdam",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Museo nacional con Rembrandt y Vermeer.",
+      "lat": 52.36,
+      "lng": 4.885278,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Rijksmuseum",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Rijksmuseum /ˈrɛɪksmyˌzeːʏm/ (en español: Museo del Reino) o Museo Nacional de Ámsterdam se encuentra ubicado en Ámsterdam, Países Bajos. Está dedicado al arte, la artesanía y la historia. Posee la más famosa colección de pinturas del Siglo de Oro neerlandés así como una rica colección de arte asiático y egipcio.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Amsterdam_rijkmuseum.JPG/960px-Amsterdam_rijkmuseum.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Rijksmuseum"
+      }
+    },
+    {
+      "id": "wd:Q165366",
+      "name": "Casa de Ana Frank",
+      "cityId": "amsterdam",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Museo en la casa donde se escondió Ana Frank durante la WWII.",
+      "lat": 52.375147,
+      "lng": 4.88404,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Casa_de_Ana_Frank",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Casa de Ana Frank (en neerlandés: Annefrankhuis) en el Prinsengracht en Ámsterdam, Países Bajos, es un museo dedicado a la diarista de guerra judía Ana Frank, que se ocultó de la persecución nazi con su familia y cuatro personas más en el ático y el desván del edificio, tapada la entrada por una falsa estantería.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Casa_de_Ana_Frank"
+      }
+    },
+    {
+      "id": "wd:Q340013",
+      "name": "Canales de Ámsterdam",
+      "cityId": "amsterdam",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Red de canales del siglo XVII Patrimonio UNESCO.",
+      "lat": 52.365,
+      "lng": 4.887778,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Canales_de_%C3%81msterdam",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Ámsterdam es llamada la «Venecia del norte» por sus más de 100 kilómetros de canales, unos 1500 puentes que los cruzan y alrededor de 90 islas.​​​​ Los tres principales canales, el Herengracht, el Prinsengracht y el Keizersgracht, que fueron construidos en el siglo XVII durante la «época dorada» neerlandesa, forman…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Amsterdam_airphoto.jpg/960px-Amsterdam_airphoto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Canales_de_%C3%81msterdam"
+      }
+    }
+  ]
+}

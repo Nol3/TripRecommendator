@@ -1,14 +1,62 @@
 let currentUser = null;
 let activeCategory = '';
 let allPlaces = [];
+let lastQuery = '';
 let mapInstance = null;
 let mapMarkers = [];
+let lastFocused = null;
 
 const defaultPlaces = [
     { id: 1, title: 'Barcelona', description: 'Ciudad cosmopolita con arquitectura única de Gaudí', image: './assets/barcelona.jpg', rating: 4.8, lat: 41.3851, lng: 2.1734, category: 'cultura' },
     { id: 2, title: 'Madrid', description: 'Capital cultural con museos de clase mundial', image: './assets/madrid.jpg', rating: 4.7, lat: 40.4168, lng: -3.7038, category: 'historia' },
     { id: 3, title: 'Valencia', description: 'Ciudad de las artes y las ciencias junto al mar', image: './assets/valencia.jpg', rating: 4.6, lat: 39.4699, lng: -0.3763, category: 'ocio' }
 ];
+
+const CATEGORY_LABELS = { cultura: 'Cultura', gastronomia: 'Gastronomía', naturaleza: 'Naturaleza', historia: 'Historia', ocio: 'Ocio' };
+const CATEGORY_ICONS = { cultura: '🎨', gastronomia: '🍽️', naturaleza: '🌿', historia: '🏛️', ocio: '🎉' };
+const CATEGORY_ALIASES = { historico: 'historia', arquitectura: 'cultura', gastronomia: 'gastronomia' };
+const SOURCE_LABELS = { wikipedia: 'Wikipedia', wikidata: 'Wikidata', osm: 'OpenStreetMap', wikivoyage: 'Wikivoyage', official: 'web oficial', editorial: 'curaduría' };
+const TIER_LABELS = { iconico: 'Imprescindible', popular: 'Popular', nicho: 'Joya local' };
+
+// ─── Helpers ─────────────────────────────────────────
+const esc = (value) => String(value ?? '').replace(/[&<>"']/g, c => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' }[c]
+));
+
+function normCategory(value) {
+    const k = String(value ?? '').toLowerCase().trim()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    return CATEGORY_ALIASES[k] || k;
+}
+
+function placeName(place) { return place.name || place.title || ''; }
+function placeWhy(place) { return place.whyVisit || place.description || ''; }
+function placeImage(place) {
+    if (!place.image) return '';
+    return typeof place.image === 'string' ? place.image : (place.image.url || '');
+}
+
+function sourceInfo(place) {
+    const v = place.verified;
+    if (!v || !v.url) return null;
+    let date = '';
+    if (v.checkedAt) {
+        const d = new Date(`${v.checkedAt}T00:00:00`);
+        if (!Number.isNaN(d.getTime())) {
+            date = d.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
+        }
+    }
+    return { label: SOURCE_LABELS[v.source] || v.source, url: v.url, date };
+}
+
+function formatMeta(place) {
+    const bits = [];
+    if (Array.isArray(place.visitMinutes)) bits.push(`⏱ ${esc(place.visitMinutes[0])}–${esc(place.visitMinutes[1])} min`);
+    if (place.effort) bits.push(`🥾 Esfuerzo ${esc(place.effort)}/5`);
+    if (place.rating && typeof place.rating === 'object' && place.rating.value) bits.push(`⭐ ${esc(place.rating.value)}`);
+    else if (typeof place.rating === 'number') bits.push(`⭐ ${esc(place.rating)}`);
+    return bits.map(b => `<span>${b}</span>`).join('');
+}
 
 // ─── Visit tracking ───────────────────────────────────
 function getVisited(username) {
@@ -38,7 +86,7 @@ function updateNavForLoggedOutState() {
     const navLinks = document.querySelector('.nav-links');
     navLinks.innerHTML = `
         <a href="/api/auth/github" class="btn btn-github" id="login-btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
             </svg>
             Iniciar sesión
@@ -50,16 +98,18 @@ function updateNavForLoggedOutState() {
 function updateNavForLoggedInState(user) {
     currentUser = { username: user.login || user.username || user.displayName || user.name || 'Usuario' };
     const visitedCount = getVisited(currentUser.username).length;
+    const avatar = user.avatar_url || user.photo || '';
+    const displayName = user.name || user.login || user.displayName || 'Usuario';
     const navLinks = document.querySelector('.nav-links');
     navLinks.innerHTML = `
         <span class="user-info">
-            ${user.avatar_url || user.photo ? `<img src="${user.avatar_url || user.photo}" alt="Avatar" class="profile-pic">` : ''}
-            ${user.name || user.login || user.displayName || 'Usuario'}
+            ${avatar ? `<img src="${esc(avatar)}" alt="Avatar" class="profile-pic">` : ''}
+            ${esc(displayName)}
         </span>
-        <button class="btn btn-visited" id="btnVisited">
+        <button class="btn btn-visited" id="btnVisited" type="button">
             ${visitedCount > 0 ? `✓ Visitados (${visitedCount})` : '☑ Visitados'}
         </button>
-        <button class="btn btn-secondary" id="logout-btn">Salir</button>
+        <button class="btn btn-secondary" id="logout-btn" type="button">Salir</button>
     `;
     document.getElementById('logout-btn').addEventListener('click', logout);
     document.getElementById('btnVisited').addEventListener('click', showVisitedModal);
@@ -72,7 +122,7 @@ function logout() {
     localStorage.removeItem('user');
     sessionStorage.clear();
     updateNavForLoggedOutState();
-    fetch('/api/auth/logout')
+    fetch('/api/auth/logout', { method: 'POST' })
         .catch(err => console.error('Logout error:', err))
         .finally(() => window.location.reload());
 }
@@ -100,34 +150,46 @@ function showSkeletons(count = 6) {
     container.appendChild(grid);
 }
 
+// ─── Empty / error state ──────────────────────────────
+function showEmptyState(message, icon = '🗺️') {
+    const container = document.getElementById('recommendations');
+    container.innerHTML = `
+        <div class="no-results" role="status">
+            <span class="no-results-icon" aria-hidden="true">${icon}</span>
+            <p>${esc(message)}</p>
+        </div>
+    `;
+}
+
 // ─── Display ──────────────────────────────────────────
 function displayRecommendations(places, query = '') {
-    allPlaces = places;
+    allPlaces = Array.isArray(places) ? places : [];
+    lastQuery = query;
     renderFilteredPlaces();
 }
 
 function renderFilteredPlaces() {
     const container = document.getElementById('recommendations');
+    const list = Array.isArray(allPlaces) ? allPlaces : [];
     const filtered = activeCategory
-        ? allPlaces.filter(p => p.category && p.category.toLowerCase().includes(activeCategory))
-        : allPlaces;
+        ? list.filter(p => normCategory(p.category) === normCategory(activeCategory))
+        : list;
 
     container.innerHTML = '';
 
-    if (!Array.isArray(filtered) || filtered.length === 0) {
-        container.innerHTML = `
-            <div class="no-results">
-                <span class="no-results-icon">🗺️</span>
-                <p>No se encontraron destinos${activeCategory ? ` en la categoría "${activeCategory}"` : ''}.</p>
-            </div>
-        `;
+    if (filtered.length === 0) {
+        showEmptyState(
+            activeCategory
+                ? `No hay lugares en la categoría "${CATEGORY_LABELS[normCategory(activeCategory)] || activeCategory}" para esta búsqueda. Prueba con "Todos".`
+                : 'No hay resultados para mostrar.'
+        );
         return;
     }
 
     const header = document.createElement('div');
     header.className = 'section-header';
     header.innerHTML = `
-        <span class="section-title">Destinos recomendados</span>
+        <span class="section-title">${lastQuery ? `Lugares en ${esc(lastQuery)}` : 'Destinos recomendados'}</span>
         <span class="results-count">${filtered.length} resultado${filtered.length !== 1 ? 's' : ''}</span>
     `;
 
@@ -135,35 +197,47 @@ function renderFilteredPlaces() {
     grid.className = 'recommendations-grid';
 
     filtered.forEach(place => {
+        const name = placeName(place);
         const visited = isVisited(place.id);
-        const fallback = `https://picsum.photos/seed/${place.id}/640/400`;
+        const img = placeImage(place);
+        const category = normCategory(place.category);
+        const categoryLabel = CATEGORY_LABELS[category] || place.category || '';
+        const src = sourceInfo(place);
+        const meta = formatMeta(place);
+        const story = place.story
+            ? `<details class="card-story"><summary>Historia</summary><p>${esc(place.story)}</p></details>`
+            : '';
+
         const card = document.createElement('article');
         card.className = 'card';
         card.innerHTML = `
             <div class="card-image-wrapper">
-                <img class="card-image"
-                     src="${place.image || fallback}"
-                     alt="${place.title}"
-                     loading="lazy"
-                     onerror="this.src='${fallback}'">
-                ${place.category ? `<span class="card-category">${place.category}</span>` : ''}
+                <div class="card-noimg" aria-hidden="true"><span>${CATEGORY_ICONS[category] || '🗺️'}</span></div>
+                ${img ? `<img class="card-image" src="${esc(img)}" alt="" loading="lazy">` : ''}
+                ${categoryLabel ? `<span class="card-category">${esc(categoryLabel)}</span>` : ''}
+                ${TIER_LABELS[place.tier] ? `<span class="card-tier">${esc(TIER_LABELS[place.tier])}</span>` : ''}
             </div>
             <div class="card-content">
-                <h3 class="card-title">${place.title}</h3>
-                <div class="card-rating">⭐ ${place.rating}</div>
-                <p class="card-description">${place.description}</p>
+                <h3 class="card-title">${esc(name)}</h3>
+                <p class="card-description">${esc(placeWhy(place))}</p>
+                ${meta ? `<div class="card-meta">${meta}</div>` : ''}
+                ${story}
                 <div class="card-actions">
-                    <button class="btn btn-primary show-map" data-id="${place.id}">
+                    <button class="btn btn-primary show-map" type="button">
                         🗺 Ver en mapa
                     </button>
                     ${currentUser ? `
-                        <button class="btn ${visited ? 'btn-visited' : 'btn-secondary'} mark-visited" data-id="${place.id}">
+                        <button class="btn ${visited ? 'btn-visited' : 'btn-secondary'} mark-visited" type="button">
                             ${visited ? '✓ Visitado' : '+ Marcar visitado'}
                         </button>
                     ` : ''}
                 </div>
+                ${src ? `<a class="card-source" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">Fuente: ${esc(src.label)}${src.date ? ` · verificado ${esc(src.date)}` : ''}</a>` : ''}
             </div>
         `;
+
+        const imgEl = card.querySelector('.card-image');
+        if (imgEl) imgEl.addEventListener('error', () => imgEl.remove());
 
         card.querySelector('.show-map').addEventListener('click', () => showMap(place));
 
@@ -190,7 +264,12 @@ function toggleVisited(place, btn) {
         btn.textContent = '+ Marcar visitado';
         btn.className = 'btn btn-secondary mark-visited';
     } else {
-        trackVisit(currentUser.username, { id: place.id, name: place.title, lat: place.lat, lng: place.lng });
+        trackVisit(currentUser.username, {
+            id: place.id,
+            name: placeName(place),
+            lat: place.lat,
+            lng: place.lng,
+        });
         btn.textContent = '✓ Visitado';
         btn.className = 'btn btn-visited mark-visited';
     }
@@ -210,7 +289,8 @@ function updateVisitedBtnCount() {
 function showMap(place) {
     const modal = document.getElementById('map-modal');
     const title = document.getElementById('modal-title');
-    title.textContent = place.title;
+    const name = placeName(place);
+    title.textContent = name;
     openModal(modal);
 
     if (!mapInstance) {
@@ -224,9 +304,11 @@ function showMap(place) {
         mapInstance.setView([place.lat, place.lng], 13);
     }
 
+    const category = normCategory(place.category);
+    const popup = `<strong>${esc(name)}</strong>${category ? `<br><small>${esc(CATEGORY_LABELS[category] || place.category)}</small>` : ''}`;
     const marker = L.marker([place.lat, place.lng])
         .addTo(mapInstance)
-        .bindPopup(`<strong>${place.title}</strong>${place.category ? `<br><small>${place.category}</small>` : ''}`)
+        .bindPopup(popup)
         .openPopup();
     mapMarkers.push(marker);
 
@@ -245,12 +327,12 @@ function showVisitedModal() {
         : visited.map(p => `
             <li>
                 <div class="visited-info">
-                    <span class="visited-name">${p.name}</span>
-                    <span class="visited-date">${new Date(p.ts).toLocaleDateString('es-ES', { day:'2-digit', month:'short', year:'numeric' })}</span>
+                    <span class="visited-name">${esc(p.name)}</span>
+                    <span class="visited-date">${new Date(p.ts).toLocaleDateString('es-ES', { day: '2-digit', month: 'short', year: 'numeric' })}</span>
                 </div>
                 <button class="view-on-map"
-                        data-lat="${p.lat}" data-lng="${p.lng}"
-                        data-title="${p.name}" data-id="${p.id}">
+                        data-lat="${esc(p.lat)}" data-lng="${esc(p.lng)}"
+                        data-title="${esc(p.name)}">
                     🗺 Ver
                 </button>
             </li>
@@ -259,7 +341,11 @@ function showVisitedModal() {
     list.querySelectorAll('.view-on-map').forEach(btn => {
         btn.addEventListener('click', () => {
             closeAllModals();
-            showMap({ id: btn.dataset.id, title: btn.dataset.title, lat: +btn.dataset.lat, lng: +btn.dataset.lng });
+            showMap({
+                title: btn.dataset.title,
+                lat: Number(btn.dataset.lat),
+                lng: Number(btn.dataset.lng),
+            });
         });
     });
 
@@ -268,48 +354,45 @@ function showVisitedModal() {
 
 // ─── Modal helpers ────────────────────────────────────
 function openModal(modal) {
+    lastFocused = document.activeElement;
     modal.classList.add('open');
+    const closeBtn = modal.querySelector('.close-btn');
+    if (closeBtn) closeBtn.focus();
 }
 
 function closeAllModals() {
-    document.querySelectorAll('.modal').forEach(m => m.classList.remove('open'));
+    document.querySelectorAll('.modal.open').forEach(m => m.classList.remove('open'));
+    if (lastFocused && typeof lastFocused.focus === 'function' && document.body.contains(lastFocused)) {
+        lastFocused.focus();
+    }
+    lastFocused = null;
 }
 
 // ─── Search ───────────────────────────────────────────
-function getSearchContext() {
-    const season       = document.getElementById('ctx-season')?.value || undefined;
-    const duration     = document.getElementById('ctx-duration')?.value || undefined;
-    const travelerType = document.getElementById('ctx-traveler')?.value || undefined;
-    const ctx = {};
-    if (season)       ctx.season = season;
-    if (duration)     ctx.duration = duration;
-    if (travelerType) ctx.travelerType = travelerType;
-    return Object.keys(ctx).length ? ctx : undefined;
-}
-
 async function searchPlaces(query) {
     showSkeletons(6);
     try {
-        const context = getSearchContext();
         const res = await fetch('/api/search', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ query, category: activeCategory || undefined, context })
+            body: JSON.stringify({ query, category: activeCategory || undefined })
         });
 
+        const payload = await res.json().catch(() => ({}));
+
         if (!res.ok) {
-            const err = await res.json().catch(() => ({}));
-            throw new Error(err.error || `HTTP ${res.status}`);
+            const err = new Error(payload.error || `No se pudo completar la búsqueda (HTTP ${res.status})`);
+            err.code = payload.code;
+            throw err;
         }
 
-        const data = await res.json();
-        if (data.error) throw new Error(data.error);
-        return Array.isArray(data) ? data : [];
+        return Array.isArray(payload.data) ? payload.data : [];
     } catch (err) {
         console.error('Search error:', err);
-        document.getElementById('recommendations').innerHTML = `
-            <div class="error-message">⚠ ${err.message || 'Error al buscar lugares. Inténtalo de nuevo.'}</div>
-        `;
+        showEmptyState(
+            err.message || 'Error al buscar lugares. Inténtalo de nuevo.',
+            err.code === 'NO_VERIFIED_DATA' ? '🔎' : '⚠️'
+        );
         return [];
     }
 }
@@ -351,23 +434,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const query = document.getElementById('search-input').value.trim();
         if (!query) return;
         const results = await searchPlaces(query);
-        if (results.length > 0) displayRecommendations(results, query);
-    });
-
-    // Context bar toggle
-    const ctxToggle = document.getElementById('context-toggle');
-    const ctxSelectors = document.getElementById('context-selectors');
-    ctxToggle.addEventListener('click', () => {
-        const open = ctxSelectors.classList.toggle('hidden');
-        ctxToggle.classList.toggle('active', !open);
-        if (!open) ctxToggle.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg> Ocultar opciones`;
-        else       ctxToggle.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Personalizar búsqueda`;
-    });
-
-    // Highlight selects when a value is chosen
-    document.getElementById('context-selectors').addEventListener('change', (e) => {
-        if (e.target.classList.contains('ctx-select')) {
-            e.target.classList.toggle('has-value', !!e.target.value);
+        if (results.length > 0) {
+            displayRecommendations(results, query);
+            document.getElementById('recommendations')
+                .scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
     });
 
@@ -392,9 +462,26 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target.classList.contains('modal')) closeAllModals();
     });
 
-    // Escape key
+    // Escape key closes modals; Tab stays inside the open modal
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeAllModals();
+        if (e.key === 'Escape') {
+            closeAllModals();
+            return;
+        }
+        if (e.key !== 'Tab') return;
+        const open = document.querySelector('.modal.open');
+        if (!open) return;
+        const focusables = open.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+        }
     });
 
     // Expose for nav updates

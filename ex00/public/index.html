@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TripRecommendator — Descubre tu próximo destino</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="styles.css?v=2.0.0">
+    <link rel="stylesheet" href="styles.css?v=2.1.0">
 </head>
 <body>
 
@@ -39,7 +39,7 @@
         <section class="hero">
             <div class="hero-badge">✈️ Descubre el mundo</div>
             <h1>Tu próximo destino<br><span class="gradient-text">te está esperando</span></h1>
-            <p>Busca cualquier ciudad y obtén recomendaciones personalizadas con IA</p>
+            <p>Busca una ciudad y descubre lugares reales, con el porqué de cada uno</p>
 
             <form id="search-form" role="search">
                 <div class="search-container">
@@ -60,42 +60,10 @@
                 </div>
             </form>
 
-            <div class="context-bar" id="context-bar">
-                <button class="context-toggle" id="context-toggle" type="button">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-                    Personalizar búsqueda
-                </button>
-                <div class="context-selectors hidden" id="context-selectors">
-                    <select id="ctx-season" class="ctx-select">
-                        <option value="">🗓 Época del año</option>
-                        <option value="primavera">🌸 Primavera</option>
-                        <option value="verano">☀️ Verano</option>
-                        <option value="otoño">🍂 Otoño</option>
-                        <option value="invierno">❄️ Invierno</option>
-                    </select>
-                    <select id="ctx-duration" class="ctx-select">
-                        <option value="">⏱ Duración</option>
-                        <option value="1 día">1 día</option>
-                        <option value="fin de semana">Fin de semana</option>
-                        <option value="1 semana">1 semana</option>
-                        <option value="2 semanas">2 semanas</option>
-                        <option value="1 mes">1 mes</option>
-                    </select>
-                    <select id="ctx-traveler" class="ctx-select">
-                        <option value="">👤 Tipo de viaje</option>
-                        <option value="solo">🧍 Solo</option>
-                        <option value="pareja">💑 Pareja</option>
-                        <option value="familia">👨‍👩‍👧 Familia</option>
-                        <option value="amigos">👯 Amigos</option>
-                        <option value="mochilero">🎒 Mochilero</option>
-                    </select>
-                </div>
-            </div>
-
             <div class="category-filters" id="category-filters">
                 <button class="filter-chip active" data-category="">Todos</button>
                 <button class="filter-chip" data-category="cultura">🎨 Cultura</button>
-                <button class="filter-chip" data-category="gastronomía">🍽️ Gastronomía</button>
+                <button class="filter-chip" data-category="gastronomia">🍽️ Gastronomía</button>
                 <button class="filter-chip" data-category="naturaleza">🌿 Naturaleza</button>
                 <button class="filter-chip" data-category="historia">🏛️ Historia</button>
                 <button class="filter-chip" data-category="ocio">🎉 Ocio</button>
@@ -105,7 +73,7 @@
         <section id="recommendations" class="recommendations" aria-label="Recomendaciones"></section>
     </main>
 
-    <div id="map-modal" class="modal" role="dialog" aria-labelledby="modal-title">
+    <div id="map-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-content modal-map">
             <div class="modal-header">
                 <h2 id="modal-title"></h2>
@@ -119,10 +87,10 @@
         </div>
     </div>
 
-    <div id="visitedModal" class="modal" role="dialog">
+    <div id="visitedModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="visited-title">
         <div class="modal-content modal-visited">
             <div class="modal-header">
-                <h2>Mis lugares visitados</h2>
+                <h2 id="visited-title">Mis lugares visitados</h2>
                 <button class="close-btn" id="closeVisited" aria-label="Cerrar">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M18 6 6 18M6 6l12 12"/>
@@ -134,6 +102,6 @@
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="app.js?v=2.0.0"></script>
+    <script src="app.js?v=2.1.0"></script>
 </body>
 </html>

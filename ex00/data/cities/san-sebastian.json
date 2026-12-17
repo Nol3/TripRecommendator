@@ -1,0 +1,98 @@
+{
+  "cityId": "san-sebastian",
+  "name": "San Sebastián",
+  "center": {
+    "lat": 43.321085,
+    "lng": -1.988463
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2720154",
+      "name": "Playa de la Concha",
+      "cityId": "san-sebastian",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Una de las mejores playas urbanas de Europa con paseo marítimo.",
+      "lat": 43.3152,
+      "lng": -1.9915,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Playa_de_La_Concha_(San_Sebasti%C3%A1n)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La playa de La Concha es una playa situada en la bahía de La Concha de la ciudad de San Sebastián (España).​",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/San_Sebastian_La_Concha.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Playa_de_La_Concha_(San_Sebasti%C3%A1n)"
+      }
+    },
+    {
+      "id": "wd:Q2265048",
+      "name": "Parte Vieja",
+      "cityId": "san-sebastian",
+      "category": "gastronomia",
+      "tier": "iconico",
+      "whyVisit": "Casco antiguo con los mejores bares de pintxos del País Vasco.",
+      "lat": 43.323333,
+      "lng": -1.985,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Parte_Vieja",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Parte Vieja (en euskera: Parte Zaharra, a veces Alde Zaharra) es la zona correspondiente al casco histórico de la ciudad de San Sebastián, País Vasco, España. Encuadrada en el distrito de Centro, sus límites se corresponden con los de la antigua ciudad amurallada donostiarra.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Donostiako_Alde_Zaharra%2C_Euskal_Herria.jpg/960px-Donostiako_Alde_Zaharra%2C_Euskal_Herria.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Parte_Vieja"
+      }
+    },
+    {
+      "id": "wd:Q2030934",
+      "name": "Monte Urgull",
+      "cityId": "san-sebastian",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Monte con el Castillo de la Mota y vistas panorámicas de la bahía.",
+      "lat": 43.324722,
+      "lng": -1.988889,
+      "visitMinutes": [
+        60,
+        90
+      ],
+      "effort": 3,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Monte_Urgull",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Urgull es una montaña situada entre la Parte Vieja de San Sebastián y el paseo Nuevo, junto al mar Cantábrico.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2018_04_05_donostia_005.jpg/960px-2018_04_05_donostia_005.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Monte_Urgull"
+      }
+    }
+  ]
+}

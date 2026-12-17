@@ -1,0 +1,98 @@
+{
+  "cityId": "london",
+  "name": "Londres",
+  "center": {
+    "lat": 51.508557,
+    "lng": -0.108931
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q41225",
+      "name": "Big Ben",
+      "cityId": "london",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Reloj icónico del Palacio de Westminster.",
+      "lat": 51.50067,
+      "lng": -0.12457,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Big_Ben",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Big Ben es el nombre con el que se conoce a la gran campana del reloj situado en el extremo noroeste del Palacio de Westminster, la sede del Parlamento del Reino Unido, en Londres.​​ Popularmente, este nombre se utiliza por extensión para referirse también al reloj de la torre.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Big_Ben_Tower_October_2026_%28cropped%29.jpg/960px-Big_Ben_Tower_October_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Big_Ben"
+      }
+    },
+    {
+      "id": "wd:Q6373",
+      "name": "British Museum",
+      "cityId": "london",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Museo con antigüedades de todo el mundo.",
+      "lat": 51.519444,
+      "lng": -0.126944,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Brit%C3%A1nico",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Museo Británico (en inglés, The British Museum) es un museo de la ciudad de Londres, Reino Unido, uno de los museos más importantes y visitados del mundo. Sus colecciones abarcan campos diversos del saber humano, como la historia, la arqueología, la etnografía y el arte.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/960px-British_Museum_from_NE_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Brit%C3%A1nico"
+      }
+    },
+    {
+      "id": "wd:Q83125",
+      "name": "Tower Bridge",
+      "cityId": "london",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Puente levadizo victoriano sobre el Támesis.",
+      "lat": 51.505556,
+      "lng": -0.075278,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_la_Torre",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Puente de la Torre (en inglés: Tower Bridge) es un puente basculante y colgante de Londres, construido entre 1886 y 1894, que cruza el río Támesis cerca de la Torre de Londres y se ha convertido en uno de los símbolos de la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tower_Bridge_London_Feb_2006.jpg/960px-Tower_Bridge_London_Feb_2006.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_la_Torre"
+      }
+    }
+  ]
+}

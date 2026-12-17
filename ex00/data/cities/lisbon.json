@@ -1,0 +1,98 @@
+{
+  "cityId": "lisbon",
+  "name": "Lisboa",
+  "center": {
+    "lat": 38.699966,
+    "lng": -9.184606
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q215003",
+      "name": "Torre de Belém",
+      "cityId": "lisbon",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Torre manuelina del siglo XVI en la desembocadura del Tajo.",
+      "lat": 38.691389,
+      "lng": -9.215833,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_Bel%C3%A9m",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La torre de Belém es una antigua construcción militar situada en la ciudad de Lisboa, capital de Portugal. Es una obra de Francisco de Arruda y Diogo de Boitaca que tuvo gran importancia en la Era de los Descubrimientos de Europa, ya que sirvió como fortaleza y como puerto desde donde partieron los exploradores…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bel%C3%A9m_Tower_in_Lisbon%2C_Portugal.jpg/960px-Bel%C3%A9m_Tower_in_Lisbon%2C_Portugal.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_Bel%C3%A9m"
+      }
+    },
+    {
+      "id": "wd:Q985517",
+      "name": "Barrio de Alfama",
+      "cityId": "lisbon",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Barrio histórico con fado, miradouros y el Castillo de São Jorge.",
+      "lat": 38.710662,
+      "lng": -9.132385,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alfama",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Alfama es un histórico barrio de Lisboa (Portugal) formado por las freguesias de São Miguel, Santo Estêvão y São Vicente de Fora. Queda más elevando respecto a la Baixa Pombalina y frente al Barrio Alto.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Alfama-CCBY.jpg/960px-Alfama-CCBY.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alfama"
+      }
+    },
+    {
+      "id": "wd:Q272781",
+      "name": "Monasterio de los Jerónimos",
+      "cityId": "lisbon",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Monasterio manuelino Patrimonio UNESCO con las tumbas de Vasco de Gama.",
+      "lat": 38.697846,
+      "lng": -9.205601,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Monasterio_de_los_Jer%C3%B3nimos_de_Bel%C3%A9m",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El monasterio de los Jerónimos de Santa María de Belém (en portugués: mosteiro dos Jerónimos de Santa Maria de Belém) es un antiguo monasterio de la Orden de San Jerónimo y que se ubica en el barrio de Belén, en Lisboa, Portugal.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg/960px-1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Monasterio_de_los_Jer%C3%B3nimos_de_Bel%C3%A9m"
+      }
+    }
+  ]
+}

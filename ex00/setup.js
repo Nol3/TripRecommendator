@@ -30,33 +30,28 @@ if (fs.existsSync(envPath)) {
 function createEnvFile() {
     console.log('\n📝 Configurando variables de entorno...\n');
 
-    const envContent = `# GitHub OAuth2 Configuration (Opcional)
+    const crypto = require('crypto');
+    const envContent = `# Secreto de sesión (obligatorio para arrancar el servidor)
+SESSION_SECRET=${crypto.randomBytes(32).toString('hex')}
+
+# Servidor
+PORT=3000
+NODE_ENV=development
+
+# GitHub OAuth (opcional: sin esto la app funciona, pero no hay inicio de sesión)
 # Obtén estas credenciales en: https://github.com/settings/developers
+# Callback de ejemplo: http://localhost:3000/api/auth/github/callback
 GITHUB_CLIENT_ID=
 GITHUB_CLIENT_SECRET=
 CALLBACK_URL=http://localhost:3000/api/auth/github/callback
-
-# Gemini API Configuration (Requerido)
-# Obtén tu API key en: https://makersuite.google.com/app/apikey
-GEMINI_API_KEY=
-
-# Unsplash API Configuration (Opcional)
-# Obtén tu API key en: https://unsplash.com/developers
-UNSPLASH_ACCESS_KEY=
-
-# Server Configuration
-PORT=3000
-NODE_ENV=development
 `;
 
     fs.writeFileSync(envPath, envContent);
     console.log('✅ Archivo .env creado exitosamente!');
     console.log('\n📋 Próximos pasos:');
-    console.log('1. Edita el archivo .env con tus credenciales');
-    console.log('2. Para Gemini API (requerido): https://makersuite.google.com/app/apikey');
-    console.log('3. Para GitHub OAuth2 (opcional): https://github.com/settings/developers');
-    console.log('4. Para Unsplash API (opcional): https://unsplash.com/developers');
-    console.log('\n🚀 Ejecuta "npm run dev" para iniciar el servidor');
+    console.log('1. Opcional: añade credenciales de GitHub OAuth en .env');
+    console.log('2. Ejecuta "npm run dev" para iniciar el servidor');
+    console.log('3. Abre http://localhost:3000');
 
     rl.close();
 }

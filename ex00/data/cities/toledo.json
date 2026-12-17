@@ -1,0 +1,98 @@
+{
+  "cityId": "toledo",
+  "name": "Toledo",
+  "center": {
+    "lat": 39.856954,
+    "lng": -4.02463
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1123180",
+      "name": "Catedral Primada de Toledo",
+      "cityId": "toledo",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Catedral gótica del siglo XIII con el Transparente barroco.",
+      "lat": 39.857083,
+      "lng": -4.023889,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Toledo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La catedral de Santa María, llamada también catedral primada de España, es un templo católico de arquitectura gótica en Toledo, considerado por algunos como el opus magnum​ de este estilo en España.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cathedral_of_Toledo_%287079311505%29.jpg/960px-Cathedral_of_Toledo_%287079311505%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Toledo"
+      }
+    },
+    {
+      "id": "wd:Q1326589",
+      "name": "Alcázar de Toledo",
+      "cityId": "toledo",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Fortaleza medieval con vistas panorámicas de la ciudad.",
+      "lat": 39.858056,
+      "lng": -4.020556,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Toledo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Alcázar de Toledo o Real Alcázar de Toledo es una fortificación de carácter civil y militar, ubicada en una de las partes más altas de la ciudad española de Toledo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/FP_Toledo_Alcazar_2025_-_Views.jpg/960px-FP_Toledo_Alcazar_2025_-_Views.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Toledo"
+      }
+    },
+    {
+      "id": "wd:Q1811506",
+      "name": "Barrio Judío y Sinagoga del Tránsito",
+      "cityId": "toledo",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Barrio medieval con la mejor sinagoga mudéjar de España.",
+      "lat": 39.855722,
+      "lng": -4.029444,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Sinagoga_del_Tr%C3%A1nsito",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La sinagoga del Tránsito, o sinagoga de Samuel ha-Leví, situada en la ciudad de Toledo, es un edificio del siglo XIV cuya construcción fue dirigida bajo el mecenazgo de Samuel ha-Levi en tiempos del rey Pedro I.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Toledo_-_Sinagoga_El_Transito_01.jpg/960px-Toledo_-_Sinagoga_El_Transito_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Sinagoga_del_Tr%C3%A1nsito"
+      }
+    }
+  ]
+}

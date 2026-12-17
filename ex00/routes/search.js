@@ -1,10 +1,11 @@
 const express = require('express');
 const RecommendationService = require('../services/recommendations');
+const { normalizeCategory } = require('../services/categories');
 
 const router = express.Router();
-const recommendationService = new RecommendationService(process.env.GEMINI_API_KEY);
+const recommendationService = new RecommendationService();
 
-// Simple in-memory rate limiter: max 10 requests per minute per IP
+// Rate limit simple en memoria: 10 peticiones por minuto e IP (por instancia)
 const rateLimitMap = new Map();
 function rateLimit(req, res, next) {
     const ip = req.ip;
@@ -30,40 +31,44 @@ function rateLimit(req, res, next) {
 function withTimeout(promise, ms) {
     return Promise.race([
         promise,
-        new Promise((_, reject) => setTimeout(() => reject(new Error(`Timeout after ${ms}ms`)), ms))
+        new Promise((_, reject) => setTimeout(() => reject(new Error(`Timeout after ${ms}ms`)), ms)),
     ]);
 }
 
 router.post('/', rateLimit, async (req, res) => {
-    const { query, category, context = {} } = req.body;
+    const { query, category } = req.body ?? {};
 
-    if (!query || typeof query !== 'string' || query.trim().length === 0) {
-        return res.status(400).json({ error: 'Query is required' });
+    if (typeof query !== 'string' || query.trim().length === 0) {
+        return res.status(400).json({ error: 'Escribe un destino para buscar.' });
     }
-
     const sanitizedQuery = query.trim().slice(0, 200);
 
-    try {
-        const safeContext = {
-            season:       ['primavera','verano','otoño','invierno'].includes(context.season) ? context.season : undefined,
-            duration:     ['1 día','fin de semana','1 semana','2 semanas','1 mes'].includes(context.duration) ? context.duration : undefined,
-            travelerType: ['solo','pareja','familia','amigos','mochilero'].includes(context.travelerType) ? context.travelerType : undefined,
-        };
-
-        const places = await withTimeout(
-            recommendationService.getRecommendations(sanitizedQuery, category, safeContext),
-            20000
-        );
-
-        if (!places || places.length === 0) {
-            return res.status(404).json({ error: 'No se encontraron recomendaciones' });
+    let normalizedCategory = null;
+    if (category !== undefined && category !== null && category !== '') {
+        normalizedCategory = normalizeCategory(category);
+        if (!normalizedCategory) {
+            return res.status(400).json({ error: 'Categoría no válida.' });
         }
+    }
 
-        const placesWithImages = await withTimeout(
-            recommendationService.addImagesToPlaces(places, sanitizedQuery),
+    try {
+        const result = await withTimeout(
+            recommendationService.getRecommendations(sanitizedQuery, normalizedCategory),
             8000
         );
-        res.json(placesWithImages);
+
+        if (!result.places || result.places.length === 0) {
+            return res.status(422).json({
+                error: `Todavía no tenemos datos verificados para "${sanitizedQuery}"${normalizedCategory ? ' en esa categoría' : ''}. Prueba con otra ciudad del catálogo.`,
+                code: 'NO_VERIFIED_DATA',
+                meta: result.meta,
+            });
+        }
+
+        res.json({
+            data: result.places,
+            meta: { ...result.meta, count: result.places.length },
+        });
     } catch (error) {
         console.error('Search error:', error.message);
         if (error.message.includes('Timeout')) {

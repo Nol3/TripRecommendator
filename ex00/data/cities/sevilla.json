@@ -1,0 +1,98 @@
+{
+  "cityId": "sevilla",
+  "name": "Sevilla",
+  "center": {
+    "lat": 37.382416,
+    "lng": -5.990395
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q231606",
+      "name": "Catedral de Sevilla",
+      "cityId": "sevilla",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral gótica más grande del mundo con la Giralda.",
+      "lat": 37.385742,
+      "lng": -5.993096,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Sevilla",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Santa, Metropolitana y Patriarcal Iglesia Catedral de Santa María de la Sede y de la Asunción de Sevilla; más conocida como catedral de Sevilla, es una iglesia catedral de culto cristiano católico, sede de la archidiócesis de Sevilla. Su estructura es de arquitectura gótica, con añadidos renacentistas.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Catedral_de_Sevilla_fachada_este_2.jpg/960px-Catedral_de_Sevilla_fachada_este_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Sevilla"
+      }
+    },
+    {
+      "id": "wd:Q498261",
+      "name": "Real Alcázar",
+      "cityId": "sevilla",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Palacio real con jardines árabes y arquitectura mudéjar.",
+      "lat": 37.384426,
+      "lng": -5.991187,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Real_Alc%C3%A1zar_de_Sevilla",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Real Alcázar de Sevilla es un conjunto palaciego amurallado construido en diferentes etapas históricas. El palacio original se edificó en la Alta Edad Media. Se conservan algunos vestigios de arte islámico y, de la etapa posterior a la conquista castellana, un espacio palaciego mudéjar y otro de estilo gótico.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fachada_del_Palacio_del_rey_don_Pedro.jpg/960px-Fachada_del_Palacio_del_rey_don_Pedro.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Real_Alc%C3%A1zar_de_Sevilla"
+      }
+    },
+    {
+      "id": "wd:Q956018",
+      "name": "Plaza de España",
+      "cityId": "sevilla",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Impresionante plaza semicircular con arquitectura regionalista.",
+      "lat": 37.37708,
+      "lng": -5.986901,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(Sevilla)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La plaza de España es un conjunto arquitectónico enclavado en el parque de María Luisa de la ciudad de Sevilla (Andalucía, España). Fue proyectada por el arquitecto Aníbal González.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(Sevilla)"
+      }
+    }
+  ]
+}

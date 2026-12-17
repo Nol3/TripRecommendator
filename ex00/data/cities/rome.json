@@ -1,0 +1,98 @@
+{
+  "cityId": "rome",
+  "name": "Roma",
+  "center": {
+    "lat": 41.898403,
+    "lng": 12.476178
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q10285",
+      "name": "Coliseo",
+      "cityId": "rome",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Anfiteatro romano más grande del mundo.",
+      "lat": 41.890278,
+      "lng": 12.492222,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Coliseo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Coliseo o Anfiteatro Flavio (en latín Colosseum, en italiano Colosseo)​ es un anfiteatro de la época del Imperio romano, construido en el siglo I. Está ubicado en el este del Foro Romano y fue el mayor de los que se construyeron en el Imperio romano.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Europe_Day_2024_-_53718129954.jpg/960px-Europe_Day_2024_-_53718129954.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Coliseo"
+      }
+    },
+    {
+      "id": "wd:Q237",
+      "name": "Vaticano",
+      "cityId": "rome",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Ciudad-estado con la Basílica de San Pedro.",
+      "lat": 41.904,
+      "lng": 12.453,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ciudad_del_Vaticano",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Ciudad del Vaticano, oficialmente Estado de la Ciudad del Vaticano, o simplemente el Vaticano, es un micro-Estado soberano cuyo territorio es un enclave dentro de la ciudad de Roma, en Italia. Es el país más pequeño del mundo en extensión y población.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/langes-330px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Ciudad_del_Vaticano"
+      }
+    },
+    {
+      "id": "wd:Q185382",
+      "name": "Fontana di Trevi",
+      "cityId": "rome",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Famosa fuente barroca donde lanzar monedas.",
+      "lat": 41.900932,
+      "lng": 12.483313,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Fontana_di_Trevi",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Fontana de Trevi (en italiano Fontana di Trevi), con casi 50 metros de frente, es una de las mayores fuentes monumentales del Barroco en Roma (Italia). Según la actual división administrativa del centro de Roma, está situada en el rione de Trevi.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Fontana_di_Trevi"
+      }
+    }
+  ]
+}

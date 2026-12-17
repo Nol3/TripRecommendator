@@ -8,12 +8,18 @@ const path = require('path');
 
 const authRouter = require('./routes/auth');
 const searchRouter = require('./routes/search');
-const { warmupCache } = require('./services/warmup');
+const planRouter = require('./routes/plan');
 
 const app = express();
 const port = process.env.PORT || 3000;
 
-app.use(express.json());
+if (!process.env.SESSION_SECRET) {
+    throw new Error('SESSION_SECRET env var required');
+}
+
+app.disable('x-powered-by');
+app.set('trust proxy', 1);
+app.use(express.json({ limit: '32kb' }));
 app.use(cookieParser());
 app.use((req, res, next) => {
     res.header('Cache-Control', 'no-store, no-cache, must-revalidate, private');
@@ -22,12 +28,13 @@ app.use((req, res, next) => {
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.use(session({
-    secret: process.env.SESSION_SECRET || (() => { throw new Error('SESSION_SECRET env var required'); })(),
+    secret: process.env.SESSION_SECRET,
     resave: false,
     saveUninitialized: false,
     cookie: {
         secure: process.env.NODE_ENV === 'production',
         httpOnly: true,
+        sameSite: 'lax',
         maxAge: 24 * 60 * 60 * 1000
     }
 }));
@@ -51,11 +58,12 @@ passport.deserializeUser((user, done) => done(null, user));
 
 app.use('/api/auth', authRouter);
 app.use('/api/search', searchRouter);
+app.use('/api/plan', planRouter);
 
-app.listen(port, () => {
-    console.log(`Server running on port ${port}`);
-    // Fire-and-forget: warm cache without blocking startup
-    warmupCache(process.env.GEMINI_API_KEY).catch(err =>
-        console.error('Warmup error:', err.message)
-    );
-});
+if (require.main === module) {
+    app.listen(port, () => {
+        console.log(`Server running on port ${port}`);
+    });
+}
+
+module.exports = app;

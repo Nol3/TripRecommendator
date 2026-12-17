@@ -767,3 +767,107 @@ nav {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* ─── v2.1: fichas verificadas ─────────────────────── */
+.recommendations {
+    scroll-margin-top: 84px;
+}
+
+.card-image-wrapper {
+    background: var(--bg-secondary);
+}
+
+.card-noimg {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.22), rgba(37, 99, 235, 0.18));
+    opacity: 0.9;
+}
+
+.card-image {
+    position: relative;
+    z-index: 1;
+    display: block;
+}
+
+.card-category {
+    z-index: 2;
+}
+
+.card-tier {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 2;
+    padding: 0.2rem 0.55rem;
+    border-radius: 100px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: rgba(6, 60, 46, 0.85);
+    border: 1px solid rgba(16, 185, 129, 0.65);
+    color: #a7f3d0;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.card-meta span {
+    white-space: nowrap;
+}
+
+.card-story {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.65rem;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.card-story summary {
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.card-story summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.card-story p {
+    margin-top: 0.45rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+
+.card-source {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--border-light);
+    align-self: flex-start;
+}
+
+.card-source:hover,
+.card-source:focus-visible {
+    color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+.card-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+}

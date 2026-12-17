@@ -1,6 +1,7 @@
 import js from '@eslint/js';
 
 export default [
+  { ignores: ['services/domain/**'] },
   js.configs.recommended,
   {
     languageOptions: {
@@ -13,6 +14,11 @@ export default [
         localStorage: 'readonly',
         sessionStorage: 'readonly',
         fetch: 'readonly',
+        AbortSignal: 'readonly',
+        URL: 'readonly',
+        URLSearchParams: 'readonly',
+        setTimeout: 'readonly',
+        clearTimeout: 'readonly',
         L: 'readonly',
         process: 'readonly',
         require: 'readonly',

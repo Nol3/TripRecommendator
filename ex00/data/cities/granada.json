@@ -1,0 +1,98 @@
+{
+  "cityId": "granada",
+  "name": "Granada",
+  "center": {
+    "lat": 37.17801,
+    "lng": -3.595183
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q47476",
+      "name": "Alhambra",
+      "cityId": "granada",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Palacio nazarí con jardines y arquitectura islámica.",
+      "lat": 37.17634,
+      "lng": -3.58821,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alhambra",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Alhambra es un complejo monumental sobre una ciudad palatina andalusí situada en Granada, España. Consiste en un conjunto de antiguos palacios, jardines y fortalezas (alcazaba, del árabe: القصبة al-qaṣbah: 'ciudadela') inicialmente concebido para alojar al emir y la corte del reino Nazarí, más tarde como residencia…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alhambra"
+      }
+    },
+    {
+      "id": "wd:Q576339",
+      "name": "Albaicín",
+      "cityId": "granada",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Barrio histórico árabe con calles empedradas y miradores.",
+      "lat": 37.1817,
+      "lng": -3.5983,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Albaic%C3%ADn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Albaicín o Albayzín es un barrio del este de la ciudad española de Granada, en la comunidad autónoma de Andalucía. Está situado a una altitud de 700-800 m sobre el nivel del mar.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Albaicin-granada.JPG/960px-Albaicin-granada.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Albaic%C3%ADn"
+      }
+    },
+    {
+      "id": "wd:Q5419362",
+      "name": "Catedral de Granada",
+      "cityId": "granada",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Catedral renacentista con capilla real y cripta.",
+      "lat": 37.17599,
+      "lng": -3.59904,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Granada",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Santa y Apostólica Iglesia Catedral Metropolitana Basílica de la Encarnación de Granada​ es un templo católico de la ciudad española de Granada, sede de la archidiócesis de la ciudad. El templo es una de las obras cumbres del Renacimiento español. Está dedicada al misterio de la Encarnación del Señor.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Granada_cathedral_from_mirador_San_Cristobal_Spain.jpg/960px-Granada_cathedral_from_mirador_San_Cristobal_Spain.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Granada"
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "cityId": "malaga",
+  "name": "Málaga",
+  "center": {
+    "lat": 36.720644,
+    "lng": -4.415587
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q3127243",
+      "name": "Alcazaba de Málaga",
+      "cityId": "malaga",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Palacio-fortaleza árabe del siglo XI con vistas al mar Mediterráneo.",
+      "lat": 36.721181,
+      "lng": -4.415746,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alcazaba_de_M%C3%A1laga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La alcazaba de Málaga (del árabe al-qaṣbah, قصبة, al qasbah, 'ciudadela') es una fortificación palaciega de la época islámica, construida sobre una anterior fortificación de origen fenicio-púnico.​ Se encuentra en las faldas del monte Gibralfaro, en una posición elevada pero contigua y unida al centro histórico de la…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Malaga_Alcazaba_25-9-2007a.JPG/960px-Malaga_Alcazaba_25-9-2007a.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alcazaba_de_M%C3%A1laga"
+      }
+    },
+    {
+      "id": "wd:Q1368396",
+      "name": "Museo Picasso Málaga",
+      "cityId": "malaga",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Museo dedicado al artista malagueño con más de 200 obras.",
+      "lat": 36.721771,
+      "lng": -4.41847,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Picasso_M%C3%A1laga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Museo Picasso Málaga (MPM) es una de las dos pinacotecas dedicadas a Pablo Picasso situadas en su ciudad natal Málaga (España), siendo la otra la Fundación Picasso Museo Casa Natal.​ En 2023 alcanzó la cifra de más de 779.000 visitantes, siendo el museo más visitado de Andalucía.​ Las doscientas ochenta y cinco…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/MuseoPicassoMalaga.jpg/960px-MuseoPicassoMalaga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Picasso_M%C3%A1laga"
+      }
+    },
+    {
+      "id": "wd:Q16545730",
+      "name": "Centro Pompidou Málaga",
+      "cityId": "malaga",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Arte contemporáneo internacional en el corazón del puerto.",
+      "lat": 36.71898,
+      "lng": -4.412545,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Centro_Pompidou_de_M%C3%A1laga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Centre Pompidou Málaga es una sede del Centro Nacional de Arte y Cultura Georges Pompidou de Francia ubicada en el espacio denominado El Cubo, en la ciudad española de Málaga. Se trata de la primera sede del Centre Pompidou París en el exterior.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/M%C3%A1laga_Centre_Pompidou.20150418.jpg/960px-M%C3%A1laga_Centre_Pompidou.20150418.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Centro_Pompidou_de_M%C3%A1laga"
+      }
+    }
+  ]
+}

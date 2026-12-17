@@ -1,103 +1,44 @@
 # TripRecommendator — Roadmap
 
-## ✅ Completado
-- Diseño oscuro moderno (dark theme con accent púrpura)
-- Filtros por categoría (Cultura, Gastronomía, Naturaleza, Historia, Ocio)
-- Skeleton loading
-- Botón "Marcar visitado" explícito con toggle
-- Caché en memoria (10 min TTL)
-- Rate limiting (10 req/min por IP)
-- SESSION_SECRET desde variable de entorno
-- Gemini flash con prompt de 6 lugares reales con coordenadas
-- Overpass API con AbortController (timeout 4s por mirror)
-- DB local extendida: 17 ciudades (ES + internacional)
-- Fix routing Vercel (todo a server.js, maxDuration: 30)
-- **#1 Pre-caché ciudades populares** al arrancar el servidor
-- **#2 Contexto de búsqueda** (época, duración, tipo de viajero) → prompt Gemini adaptado
+## ✅ Hecho
 
----
+### Sprint 0 — seguridad y honestidad de datos
+- `vercel-env.json` eliminado del repo (las credenciales se rotan y se purgan del historial aparte)
+- Categorías canónicas (`services/categories.js`): `histórico`→`historia`, `arquitectura`→`cultura`, `gastronomía`→`gastronomia`
+- Eliminado el fallback de lugares genéricos inventados y los ratings aleatorios
+- `GEMINI_MODEL` fuera del camino crítico: sin LLM no hay recomendaciones inventadas
+- `POST /api/search` devuelve `{ data, meta }` y `422` honesto si no hay datos verificados
+- Rate limit, timeout de petición (8 s) y Overpass en paralelo (gana el mirror más rápido)
+- Front: `esc()` en todo render, scroll a resultados, estados vacíos/error claros, modal accesible, logout por POST
+- `server.js` exporta la app (testeable) y solo escucha en local
+- Lockfile commiteado y CI con lint + build:domain + tests
 
-## 📋 Pendiente
+### Sprint 1 — catálogo verificado y motor
+- 51 fichas de 17 ciudades verificadas contra Wikipedia/Wikidata (`data/cities/*.json`), con URL de fuente, fecha y coordenadas comprobadas (<3 km del punto original)
+- Cada ficha: `whyVisit`, `story` (extracto real en español, 50/51), `image` con crédito (51/51), `visitMinutes`, `effort`, `indoor`, `stepFree: null`, `priceTier` (estimaciones editoriales)
+- Script reproducible `npm run catalog` con objetivos explícitos por lugar
+- Motor TS `src/domain/{types,engine,guard}.ts` compilado a `services/domain/`
+- Endpoint `POST /api/plan`: lugar + tiempo + movilidad + energía → paradas con horas y razones
+- Tests Vitest (34) para categorías, distancias/tiempos, costes energéticos, filtros duros, plan de día, guardia de LLM y catálogo
 
-### #3 — Wikipedia para descripciones reales
-**Objetivo:** Enriquecer cada lugar devuelto con descripción real de Wikipedia y su imagen oficial.
+## 📋 Siguiente
 
-**Implementación:**
-- `services/wikipedia.js` — consulta `https://en.wikipedia.org/api/rest_v1/page/summary/{title}`
-- Buscar primero en español (`es.wikipedia.org`), fallback a inglés
-- Llamar tras obtener lugares de Gemini/DB, en paralelo con `Promise.all`
-- Reemplazar descripción si Wikipedia devuelve extracto más largo
-- Usar `thumbnail.source` como imagen si Unsplash falla
+### Sprint 2 — contenido y catálogo
+- Ampliar a 30–40 ciudades y añadir lugares de nicho (`tier: 'nicho'`) con `whyVisit` + `story` + `localSignals` citadas (Wikivoyage, prensa local, guías municipales)
+- Imagen para la ficha que falta (`Jardines del Palacio Imperial`: buscar foto con licencia en Wikimedia Commons)
+- `connected[]`: 2–3 lugares cercanos (≤15 min andando) para "Conecta con…"
+- Verificación de accesibilidad (`stepFree`) con fuente para no dejarlo en `null`
+- Caché Upstash + rate limit compartido; cabeceras `Cache-Control` por tipo de recurso
 
-**Archivos a tocar:** `services/wikipedia.js` (nuevo), `services/recommendations.js`
+### Sprint 3 — planificador en la interfaz
+- Controles progresivos: tiempo (2 h / medio día / día completo), energía (baja/media/alta), movilidad (andando / transporte público / coche) conectados a `/api/plan`
+- Tiempos reales con OSRM/GraphHopper y transporte público con GTFS/OTP; pasada 2-opt para reordenar paradas
+- `reasons` visibles en cada parada, pausas sugeridas y "Conecta con…"
+- Tests e2e con Playwright (buscar → filtrar → ver mapa → plan)
 
-**Esfuerzo:** ~2h | **Coste:** gratis
-
----
-
-### #4 — Streaming de resultados
-**Objetivo:** Mostrar cards conforme llegan en lugar de esperar todas. Mejora percepción x3.
-
-**Implementación:**
-- Backend: cambiar `/api/search` a `text/event-stream` con `res.write()`
-- Enviar cada lugar como `data: {JSON}\n\n` en cuanto Gemini lo devuelve
-- Frontend: `EventSource` o `fetch` + `ReadableStream` reader
-- Mostrar skeleton → reemplazar card a card conforme llegan
-- Fallback: si el browser no soporta streaming, usar el endpoint actual
-
-**Archivos a tocar:** `routes/search.js`, `public/app.js`
-
-**Esfuerzo:** ~3h | **Coste:** gratis
-
----
-
-### #5 — Google Places API
-**Objetivo:** Reemplazar Gemini+Overpass con datos reales de Google (rating real, fotos oficiales, horarios).
-
-**Implementación:**
-- Endpoint: `https://maps.googleapis.com/maps/api/place/textsearch/json?query={city}+tourist+attractions`
-- Añadir `services/googlePlaces.js`
-- Devuelve: nombre, coordenadas, rating, foto, horario de apertura
-- Usar como nueva fuente en `_fetchRecommendations` antes que Gemini
-- Fotos: `https://maps.googleapis.com/maps/api/place/photo?maxwidth=800&photo_reference={ref}&key={key}`
-
-**Archivos a tocar:** `services/googlePlaces.js` (nuevo), `services/recommendations.js`, `.env`
-
-**Esfuerzo:** ~4h | **Coste:** gratis hasta 5k req/mes, luego $17/1k
-
-**Requisito:** Google Cloud account + Places API habilitada
-
----
-
-### #6 — Redis con Upstash (caché persistente entre deploys)
-**Objetivo:** El caché actual es en memoria y se pierde en cada deploy de Vercel. Redis sobrevive.
-
-**Implementación:**
-- Crear cuenta en [upstash.com](https://upstash.com) (tier gratuito: 10k req/día)
-- Instalar `@upstash/redis`: `npm install @upstash/redis`
-- Reemplazar `services/cache.js` con cliente Upstash
-- TTL: 30 min para ciudades populares, 10 min para el resto
-- Añadir env vars: `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`
-
-**Archivos a tocar:** `services/cache.js`, `vercel.json` (env vars), `.env`
-
-**Esfuerzo:** ~1h | **Coste:** gratis hasta 10k req/día
-
-```js
-// services/cache.js con Upstash
-const { Redis } = require('@upstash/redis');
-const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_REST_URL,
-  token: process.env.UPSTASH_REDIS_REST_TOKEN,
-});
-```
-
----
-
-## 🔮 Ideas futuras
-
-- **Autenticación real con DB** — guardar visitas en PostgreSQL (Neon.tech, gratis) en vez de localStorage
-- **Búsqueda por radio** — "lugares cerca de mí" usando geolocalización del browser
-- **Itinerario generado** — dado N días, Gemini genera un plan día a día
-- **Compartir viaje** — URL única con las recomendaciones guardadas
-- **PWA** — app instalable en móvil con caché offline
+### Deuda técnica / ideas
+- Sesiones en almacén persistente (Upstash/Postgres) para que el login funcione de forma fiable en serverless
+- Restaurar `maxDuration` en `vercel.json` con la config `functions` (probar en preview; `functions` no se puede combinar con el `builds` legacy actual)
+- `data/places.js` queda solo como semilla del script de catálogo; se puede retirar cuando el catálogo sea la única fuente
+- Búsqueda por radio ("cerca de mí") con geolocalización del navegador
+- PWA / compartir viaje / cuentas con base de datos

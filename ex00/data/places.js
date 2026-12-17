@@ -9,7 +9,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 40.4155,
             lng: -3.7074,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 2,
@@ -38,7 +38,7 @@ const placesDatabase = {
             rating: 4.9,
             lat: 41.4036,
             lng: 2.1744,
-            category: "arquitectura"
+            category: "cultura"
         },
         {
             id: 5,
@@ -47,7 +47,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 41.4145,
             lng: 2.1527,
-            category: "arquitectura"
+            category: "cultura"
         },
         {
             id: 6,
@@ -67,7 +67,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 39.4542,
             lng: -0.3485,
-            category: "arquitectura"
+            category: "cultura"
         },
         {
             id: 8,
@@ -76,7 +76,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 39.4754,
             lng: -0.3754,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 9,
@@ -96,7 +96,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 37.3891,
             lng: -5.9845,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 11,
@@ -105,7 +105,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 37.3839,
             lng: -5.9915,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 12,
@@ -114,7 +114,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 37.3772,
             lng: -5.9869,
-            category: "arquitectura"
+            category: "cultura"
         }
     ],
     "granada": [
@@ -125,7 +125,7 @@ const placesDatabase = {
             rating: 4.9,
             lat: 37.1760,
             lng: -3.5976,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 14,
@@ -134,7 +134,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 37.1800,
             lng: -3.5900,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 15,
@@ -143,7 +143,7 @@ const placesDatabase = {
             rating: 4.5,
             lat: 37.1765,
             lng: -3.5976,
-            category: "histórico"
+            category: "historia"
         }
     ],
     "córdoba": [
@@ -154,7 +154,7 @@ const placesDatabase = {
             rating: 4.9,
             lat: 37.8791,
             lng: -4.7794,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 26,
@@ -163,7 +163,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 37.8802,
             lng: -4.7819,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 27,
@@ -172,7 +172,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 37.8765,
             lng: -4.7845,
-            category: "histórico"
+            category: "historia"
         }
     ],
     "toledo": [
@@ -183,7 +183,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 39.8571,
             lng: -4.0241,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 29,
@@ -192,7 +192,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 39.8583,
             lng: -4.0196,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 30,
@@ -201,7 +201,7 @@ const placesDatabase = {
             rating: 4.5,
             lat: 39.8554,
             lng: -4.0268,
-            category: "histórico"
+            category: "historia"
         }
     ],
     "bilbao": [
@@ -221,7 +221,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 43.2569,
             lng: -2.9232,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 33,
@@ -230,7 +230,7 @@ const placesDatabase = {
             rating: 4.5,
             lat: 43.2572,
             lng: -2.9217,
-            category: "gastronomía"
+            category: "gastronomia"
         }
     ],
     "san sebastián": [
@@ -250,7 +250,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 43.3237,
             lng: -1.9754,
-            category: "gastronomía"
+            category: "gastronomia"
         },
         {
             id: 36,
@@ -270,7 +270,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 36.7213,
             lng: -4.4154,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 38,
@@ -300,7 +300,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 48.8584,
             lng: 2.2945,
-            category: "arquitectura"
+            category: "cultura"
         },
         {
             id: 17,
@@ -318,7 +318,7 @@ const placesDatabase = {
             rating: 4.6,
             lat: 48.8530,
             lng: 2.3499,
-            category: "histórico"
+            category: "historia"
         }
     ],
     "london": [
@@ -329,7 +329,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 51.4994,
             lng: -0.1245,
-            category: "arquitectura"
+            category: "cultura"
         },
         {
             id: 20,
@@ -347,7 +347,7 @@ const placesDatabase = {
             rating: 4.5,
             lat: 51.5055,
             lng: -0.0754,
-            category: "arquitectura"
+            category: "cultura"
         }
     ],
     "rome": [
@@ -358,7 +358,7 @@ const placesDatabase = {
             rating: 4.8,
             lat: 41.8902,
             lng: 12.4922,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 23,
@@ -367,7 +367,7 @@ const placesDatabase = {
             rating: 4.7,
             lat: 41.9028,
             lng: 12.4534,
-            category: "histórico"
+            category: "historia"
         },
         {
             id: 24,
@@ -376,28 +376,28 @@ const placesDatabase = {
             rating: 4.6,
             lat: 41.9009,
             lng: 12.4833,
-            category: "arquitectura"
+            category: "cultura"
         }
     ],
     "tokyo": [
-        { id: 50, title: "Templo Senso-ji", description: "Templo budista más antiguo de Tokio en el barrio de Asakusa", rating: 4.8, lat: 35.7148, lng: 139.7967, category: "histórico" },
+        { id: 50, title: "Templo Senso-ji", description: "Templo budista más antiguo de Tokio en el barrio de Asakusa", rating: 4.8, lat: 35.7148, lng: 139.7967, category: "historia" },
         { id: 51, title: "Shibuya Crossing", description: "El cruce peatonal más transitado y famoso del mundo", rating: 4.7, lat: 35.6595, lng: 139.7005, category: "ocio" },
         { id: 52, title: "Jardines del Palacio Imperial", description: "Jardines del Palacio Imperial con fosos y torres históricas", rating: 4.6, lat: 35.6852, lng: 139.7528, category: "naturaleza" }
     ],
     "new york": [
         { id: 53, title: "Central Park", description: "Pulmón verde de Manhattan con lagos, senderos y el Met", rating: 4.8, lat: 40.7851, lng: -73.9683, category: "naturaleza" },
-        { id: 54, title: "Estatua de la Libertad", description: "Símbolo de libertad en la isla Liberty con vistas a Manhattan", rating: 4.7, lat: 40.6892, lng: -74.0445, category: "histórico" },
+        { id: 54, title: "Estatua de la Libertad", description: "Símbolo de libertad en la isla Liberty con vistas a Manhattan", rating: 4.7, lat: 40.6892, lng: -74.0445, category: "historia" },
         { id: 55, title: "MoMA", description: "Museo de Arte Moderno con Picasso, Warhol y Klimt", rating: 4.7, lat: 40.7614, lng: -73.9776, category: "cultura" }
     ],
     "amsterdam": [
         { id: 56, title: "Rijksmuseum", description: "Museo nacional con Rembrandt y Vermeer", rating: 4.8, lat: 52.3600, lng: 4.8852, category: "cultura" },
-        { id: 57, title: "Casa de Ana Frank", description: "Museo en la casa donde se escondió Ana Frank durante la WWII", rating: 4.7, lat: 52.3752, lng: 4.8839, category: "histórico" },
-        { id: 58, title: "Canales de Ámsterdam", description: "Red de canales del siglo XVII Patrimonio UNESCO", rating: 4.6, lat: 52.3676, lng: 4.9041, category: "arquitectura" }
+        { id: 57, title: "Casa de Ana Frank", description: "Museo en la casa donde se escondió Ana Frank durante la WWII", rating: 4.7, lat: 52.3752, lng: 4.8839, category: "historia" },
+        { id: 58, title: "Canales de Ámsterdam", description: "Red de canales del siglo XVII Patrimonio UNESCO", rating: 4.6, lat: 52.3676, lng: 4.9041, category: "cultura" }
     ],
     "lisbon": [
-        { id: 59, title: "Torre de Belém", description: "Torre manuelina del siglo XVI en la desembocadura del Tajo", rating: 4.7, lat: 38.6916, lng: -9.2160, category: "histórico" },
-        { id: 60, title: "Barrio de Alfama", description: "Barrio histórico con fado, miradouros y el Castillo de São Jorge", rating: 4.8, lat: 38.7139, lng: -9.1334, category: "histórico" },
-        { id: 61, title: "Monasterio de los Jerónimos", description: "Monasterio manuelino Patrimonio UNESCO con las tumbas de Vasco de Gama", rating: 4.8, lat: 38.6977, lng: -9.2069, category: "histórico" }
+        { id: 59, title: "Torre de Belém", description: "Torre manuelina del siglo XVI en la desembocadura del Tajo", rating: 4.7, lat: 38.6916, lng: -9.2160, category: "historia" },
+        { id: 60, title: "Barrio de Alfama", description: "Barrio histórico con fado, miradouros y el Castillo de São Jorge", rating: 4.8, lat: 38.7139, lng: -9.1334, category: "historia" },
+        { id: 61, title: "Monasterio de los Jerónimos", description: "Monasterio manuelino Patrimonio UNESCO con las tumbas de Vasco de Gama", rating: 4.8, lat: 38.6977, lng: -9.2069, category: "historia" }
     ]
 };
 

@@ -1,0 +1,97 @@
+{
+  "cityId": "tokyo",
+  "name": "Tokio",
+  "center": {
+    "lat": 35.687186,
+    "lng": 139.751561
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q615183",
+      "name": "Templo Senso-ji",
+      "cityId": "tokyo",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Templo budista más antiguo de Tokio en el barrio de Asakusa.",
+      "lat": 35.714556,
+      "lng": 139.796639,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Sens%C5%8D-ji",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Sensō-ji (金龍山浅草寺 Kinryū-zan Sensō-ji) es un templo budista localizado en Asakusa, Tokio, Japón. Es el templo más antiguo de Tokio y uno de los más importantes. Está asociado a la secta budista Tendai, de la que se independizó después de la Segunda Guerra Mundial.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Sens%C5%8D-ji"
+      }
+    },
+    {
+      "id": "wd:Q21083961",
+      "name": "Shibuya Crossing",
+      "cityId": "tokyo",
+      "category": "ocio",
+      "tier": "iconico",
+      "whyVisit": "El cruce peatonal más transitado y famoso del mundo.",
+      "lat": 35.659503,
+      "lng": 139.700544,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Cruce_de_Shibuya",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Shibuya Scramble Crossing, comúnmente conocido como cruce de Shibuya, es un popular paso de peatones en Shibuya, Tokio, Japón. Se encuentra frente a la salida Hachikō de la estación de Shibuya y detiene a los vehículos en todas las direcciones para permitir que los peatones inunden toda la intersección.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2019_Shibuya_Crossing_-_Shibuya_Scramble_Square_-_SHIBUYA_SKY_1.jpg/330px-2019_Shibuya_Crossing_-_Shibuya_Scramble_Square_-_SHIBUYA_SKY_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Cruce_de_Shibuya"
+      }
+    },
+    {
+      "id": "wd:Q6631907",
+      "name": "Jardines del Palacio Imperial",
+      "cityId": "tokyo",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Jardines del Palacio Imperial con fosos y torres históricas.",
+      "lat": 35.6875,
+      "lng": 139.7575,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Imperial_Palace_East_Garden",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ote-mon_gate_Edo_Castle_Tokyo_Japan_by_Don_Ramey_Logan.jpg/330px-Ote-mon_gate_Edo_Castle_Tokyo_Japan_by_Don_Ramey_Logan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_Palace_East_Garden"
+      }
+    }
+  ]
+}

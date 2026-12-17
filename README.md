@@ -1,88 +1,110 @@
 # TripRecommendator
-TripRecommendator for Globant 42Málaga
 
-## Configuración
+Recomendador de lugares para viajar: busca una ciudad y descubre sitios **reales y verificados**, con el porqué de cada uno, una historia breve y la fuente.
 
-### 1. Instalar dependencias
+> Proyecto original para Globant 42Málaga. Deploy: https://trip-recommendator-two.vercel.app/
+
+## Cómo funciona
+
+- **Catálogo verificado** (`ex00/data/cities/*.json`): 17 ciudades × 3 lugares (51 fichas). Cada ficha tiene coordenadas comprobadas y una fuente (`wikipedia` o `wikidata`) con URL y fecha de verificación, además de un porqué, una historia breve y una foto con crédito.
+- **Fuera del catálogo**: la API intenta Nominatim + Overpass (OpenStreetMap). Solo devuelve lugares reales con id y coordenadas de OSM; si no hay resultados, responde `422` con un mensaje honesto. **Nunca** se inventan sitios ni valoraciones.
+- **Motor de plan de día** (`ex00/src/domain/`): dado un lugar, tiempo, movilidad y energía, ordena las paradas y explica cada decisión (`.ts` compilado a `ex00/services/domain/`).
+- **Categorías canónicas**: `cultura`, `gastronomia`, `naturaleza`, `historia`, `ocio` (los alias históricos `histórico`/`arquitectura` se normalizan con `services/categories.js`).
+- **Sin dependencias de IA en el camino crítico**: no se llama a Gemini/Unsplash para recomendar ni para poner imágenes. El plan de pago/LLM solo se contemplará como narración sobre candidatos reales (ver `TODO.md`).
+
+## Configuración local
+
 ```bash
 cd ex00
 npm install
+npm run setup        # crea .env con SESSION_SECRET aleatorio
+npm run dev          # http://localhost:3000
 ```
 
-### 2. Configurar variables de entorno
+Variables de entorno (ver `ex00/env.example`):
 
-#### Opción A: Usar el script de configuración automática
-```bash
-npm run setup
+| Variable | Obligatoria | Uso |
+|---|---|---|
+| `SESSION_SECRET` | Sí | Firma de la cookie de sesión |
+| `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` | No | Login con GitHub OAuth (si faltan, la app funciona sin login) |
+| `CALLBACK_URL` | No | URL de callback OAuth, p. ej. `https://<deploy>/api/auth/github/callback` |
+
+En Vercel se configuran en *Project Settings → Environment Variables*. **Nunca** subas credenciales al repo.
+
+## API
+
+### `POST /api/search`
+
+```json
+{ "query": "madrid", "category": "historia" }
 ```
 
-#### Opción B: Configuración manual
-Copia el archivo de ejemplo y configura las variables necesarias:
+Respuesta correcta:
 
-```bash
-cp env.example .env
+```json
+{
+  "data": [
+    {
+      "id": "wd:Q1123493",
+      "name": "Plaza Mayor",
+      "cityId": "madrid",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Histórica plaza central con arquitectura barroca del siglo XVII.",
+      "story": "La plaza Mayor está situada en el centro de Madrid…",
+      "lat": 40.415456,
+      "lng": -3.707381,
+      "visitMinutes": [20, 45],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": { "source": "wikipedia", "url": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Madrid", "checkedAt": "2026-12-17" },
+      "image": { "url": "https://…", "credit": "Wikimedia Commons / Wikipedia", "sourceUrl": "https://…" }
+    }
+  ],
+  "meta": { "source": "catalog", "cityId": "madrid", "cityName": "Madrid", "catalogVersion": "2026-12-17", "count": 1 }
+}
 ```
 
-Edita el archivo `.env` con tus credenciales:
+- Códigos: `400` entrada inválida, `422` sin datos verificados para esa ciudad/categoría, `429` demasiadas peticiones, `504` tiempo agotado.
+- `stepFree: null` significa **sin verificar** (no se promete accesibilidad).
 
-#### GitHub OAuth2 (Opcional - para autenticación)
-1. Ve a https://github.com/settings/developers
-2. Crea una nueva aplicación OAuth
-3. Configura la URL de callback: `http://localhost:3000/api/auth/github/callback`
-4. Copia el Client ID y Client Secret
+### `POST /api/plan`
 
-#### Gemini API (Requerido)
-1. Ve a https://makersuite.google.com/app/apikey
-2. Crea una nueva API key
-3. Copia la API key
-
-#### Unsplash API (Opcional - para imágenes)
-1. Ve a https://unsplash.com/developers
-2. Crea una nueva aplicación
-3. Copia el Access Key
-
-### 3. Ejecutar el proyecto
-
-#### Opción A: Desarrollo local
-```bash
-npm run dev
+```json
+{ "city": "madrid", "minutes": 240, "start": "10:00", "energy": "media", "rhythm": "equilibrado", "mode": "walk", "maxLegMinutes": 25, "stepFree": false, "interests": ["historia", "cultura"] }
 ```
 
-#### Opción B: Con Docker
-```bash
-docker-compose up --build
+Devuelve `{ data: { stops: [{ place, arriveAt, leaveAt, arriveLabel, leaveLabel, travelMinutes, visitMinutes, reasons }], totalMinutes, energyLeft, warnings }, meta }`.
+
+## Scripts (`ex00/`)
+
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Servidor con recarga |
+| `npm test` | Vitest: categorías, motor, guardia de LLM y validación del catálogo |
+| `npm run lint` | ESLint sobre `public`, `services`, `routes`, `server.js` |
+| `npm run build:domain` | Compila `src/domain/*.ts` → `services/domain/*.js` |
+| `npm run catalog` | Reconstruye el catálogo verificado desde Wikipedia/Wikidata (necesita red) |
+
+Si tocas `src/domain/*.ts`, ejecuta `npm run build:domain` y commitea también `services/domain/*.js` (CI comprueba que están sincronizados).
+
+## Estructura
+
+```
+ex00/
+├── server.js, routes/{search,plan,auth}.js
+├── services/{catalog,categories,recommendations,geocoding,cache}.js
+├── services/domain/            # salida compilada del motor
+├── src/domain/{types,engine,guard}.ts
+├── data/places.js              # semilla original de ciudades
+├── data/cities/*.json          # catálogo verificado (generado)
+├── scripts/build-catalog.mjs
+├── public/                     # front estático
+└── tests/                      # vitest
 ```
 
-### 4. Acceder a la aplicación
-http://localhost:3000
+## Roadmap
 
-## Despliegue en Vercel
-
-### Configurar variables de entorno en Vercel
-
-1. Ve a tu dashboard de Vercel
-2. Selecciona tu proyecto `trip-recommendator-two`
-3. Ve a Settings > Environment Variables
-4. Agrega las siguientes variables:
-
-```
-GITHUB_CLIENT_ID=
-GITHUB_CLIENT_SECRET=
-CALLBACK_URL=
-GEMINI_API_KEY=
-UNSPLASH_ACCESS_KEY=
-NODE_ENV=production
-```
-
-### Desplegar cambios
-
-```bash
-vercel --prod
-```
-
-## Notas importantes
-
-- Si no configuras GitHub OAuth2, la autenticación no funcionará pero la aplicación seguirá funcionando
-- Si no configuras Unsplash, se usarán imágenes de placeholder
-- La API key de Gemini es **requerida** para que funcione la recomendación de viajes
-- Asegúrate de que la URL de callback en GitHub coincida con tu dominio de Vercel
+Ver `TODO.md`. Lo siguiente pendiente es ampliar el catálogo (más ciudades y lugares de nicho), enriquecer las historias con señales de guías locales y conectar el front al planificador (`/api/plan`) con controles de tiempo, movilidad y energía.

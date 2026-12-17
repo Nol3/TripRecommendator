@@ -1,0 +1,166 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.haversineKm = haversineKm;
+exports.travelMinutes = travelMinutes;
+exports.visitMinutes = visitMinutes;
+exports.energyCost = energyCost;
+exports.slotAt = slotAt;
+exports.isFeasible = isFeasible;
+exports.scorePlace = scorePlace;
+exports.buildDay = buildDay;
+exports.formatClock = formatClock;
+const SPEED_KMH = { walk: 4.2, bike: 14, public: 18, car: 26 };
+const DETOUR = { walk: 1.3, bike: 1.35, public: 1.45, car: 1.4 };
+const OVERHEAD_MIN = { walk: 0, bike: 3, public: 8, car: 5 };
+const MODE_LABEL = {
+    walk: 'andando', bike: 'en bici', public: 'en transporte público', car: 'en coche',
+};
+const ENERGY_BUDGET = { baja: 4, media: 7, alta: 10 };
+const MAX_STOPS = { tranquilo: 3, equilibrado: 5, intensivo: 7 };
+// Coste energético extra según esfuerzo 1..5 (cuestas, escaleras, caminatas largas)
+const EFFORT_COST = [0, 0.4, 0.65, 0.9, 1.2, 1.6];
+const SLOT_LABEL = { manana: 'mañana', tarde: 'tarde', noche: 'noche' };
+const MIN_SCORE = 35;
+const DEG = Math.PI / 180;
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const round1 = (v) => Math.round(v * 10) / 10;
+function haversineKm(a, b) {
+    const dLat = (b.lat - a.lat) * DEG;
+    const dLng = (b.lng - a.lng) * DEG;
+    const h = Math.sin(dLat / 2) ** 2
+        + Math.cos(a.lat * DEG) * Math.cos(b.lat * DEG) * Math.sin(dLng / 2) ** 2;
+    return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+function travelMinutes(from, to, mode) {
+    const km = haversineKm(from, to) * DETOUR[mode];
+    return Math.max(1, Math.round((km / SPEED_KMH[mode]) * 60 + OVERHEAD_MIN[mode]));
+}
+function visitMinutes(p) {
+    return Math.round((p.visitMinutes[0] + p.visitMinutes[1]) / 2);
+}
+function energyCost(p, minutes = visitMinutes(p)) {
+    const base = (minutes / 60) * 1.1;
+    return round1((p.indoor ? base * 0.8 : base) + EFFORT_COST[p.effort]);
+}
+function slotAt(clockMinutes) {
+    if (clockMinutes < 13 * 60)
+        return 'manana';
+    if (clockMinutes < 18 * 60)
+        return 'tarde';
+    return 'noche';
+}
+function quality(p) {
+    if (!p.rating)
+        return 0.55; // sin dato real: prior neutral, nunca rating inventado
+    const { value, count } = p.rating;
+    const bayes = (value * count + 3.9 * 25) / (count + 25);
+    return clamp((bayes - 3.5) / 1.5, 0, 1);
+}
+function affinity(p, ctx) {
+    if (!ctx.interests?.length)
+        return 0.5;
+    return ctx.interests.includes(p.category) ? 1 : 0.2;
+}
+// Primero los imprescindibles; el nicho entra como guinda desde la 3.ª parada
+function tierFit(p, chosen) {
+    const needNiche = chosen.length >= 2 && !chosen.some(c => c.tier === 'nicho');
+    if (p.tier === 'nicho')
+        return needNiche ? 1 : 0.65;
+    if (p.tier === 'iconico')
+        return chosen.filter(c => c.tier === 'iconico').length >= 2 ? 0.45 : 0.9;
+    return 0.75;
+}
+function slotFit(p, slot) {
+    if (!p.bestSlots?.length)
+        return 0.7;
+    return p.bestSlots.includes(slot) ? 1 : 0.6;
+}
+// Filtros duros: nada entra al plan si incumple movilidad, tiempo, energía o preferencias
+function isFeasible(p, ctx, from, minutesLeft, energyLeft) {
+    if (ctx.visitedIds?.includes(p.id))
+        return false;
+    // Quien pide accesibilidad solo ve lugares confirmados como sin escalones
+    if (ctx.mobility.stepFree && p.stepFree !== true)
+        return false;
+    const travel = travelMinutes(from, p, ctx.mobility.mode);
+    if (travel > ctx.mobility.maxLegMinutes)
+        return false;
+    const vmin = visitMinutes(p);
+    if (travel + vmin > minutesLeft)
+        return false;
+    return energyCost(p, vmin) <= energyLeft;
+}
+function scorePlace(p, ctx, from, clock, minutesLeft, chosen) {
+    const vmin = visitMinutes(p);
+    const travel = travelMinutes(from, p, ctx.mobility.mode);
+    const slot = slotAt(clock + travel);
+    const utility = 0.35 * affinity(p, ctx) + 0.25 * quality(p)
+        + 0.20 * tierFit(p, chosen) + 0.20 * slotFit(p, slot);
+    const budget = ENERGY_BUDGET[ctx.energy.level];
+    const timePressure = clamp((travel + vmin) / Math.max(minutesLeft, 1), 0, 1);
+    const score = 100 * (utility - 0.20 * timePressure - 0.12 * (energyCost(p, vmin) / budget));
+    const reasons = [
+        `A ${travel} min ${MODE_LABEL[ctx.mobility.mode]} de tu parada anterior`,
+        `${vmin} min de visita · esfuerzo ${p.effort}/5`,
+        p.bestSlots?.includes(slot) ? `Mejor franja: ${SLOT_LABEL[slot]}` : `Encaja en la franja de ${SLOT_LABEL[slot]}`,
+    ];
+    if (p.tier === 'nicho')
+        reasons.push('Joya local: fuera del circuito masivo');
+    reasons.push(p.rating
+        ? `Valoración ${p.rating.value} (${p.rating.count} opiniones, ${p.rating.source})`
+        : 'Sin valoración verificada: no se ha inventado ninguna');
+    return { score: round1(score), reasons };
+}
+function buildDay(ctx, places) {
+    let clock = ctx.startMinutes;
+    let minutesLeft = ctx.availableMinutes;
+    let energyLeft = ENERGY_BUDGET[ctx.energy.level];
+    let cursor = ctx.base;
+    const chosen = [];
+    const stops = [];
+    const warnings = [];
+    while (stops.length < MAX_STOPS[ctx.energy.rhythm]) {
+        const pool = places.filter(p => !chosen.includes(p)
+            && isFeasible(p, ctx, cursor, minutesLeft, energyLeft));
+        if (pool.length === 0)
+            break;
+        let best = null;
+        for (const p of pool) {
+            const s = scorePlace(p, ctx, cursor, clock, minutesLeft, chosen);
+            if (!best || s.score > best.s.score)
+                best = { p, s };
+        }
+        if (!best || best.s.score < MIN_SCORE)
+            break;
+        const p = best.p;
+        const travel = travelMinutes(cursor, p, ctx.mobility.mode);
+        const vmin = visitMinutes(p);
+        const arriveAt = clock + travel;
+        stops.push({
+            place: p, arriveAt, leaveAt: arriveAt + vmin,
+            travelMinutes: travel, visitMinutes: vmin, reasons: best.s.reasons,
+        });
+        chosen.push(p);
+        clock = arriveAt + vmin;
+        minutesLeft -= travel + vmin;
+        energyLeft -= energyCost(p, vmin);
+        cursor = { lat: p.lat, lng: p.lng };
+    }
+    if (stops.length > 0 && energyLeft < 1 && minutesLeft >= 45) {
+        warnings.push('Energía baja: queda tiempo pero conviene una pausa (café, parque o mirador) antes de otra visita.');
+    }
+    if (stops.length === 0) {
+        warnings.push('No hay ningún lugar verificado que encaje con este tiempo, movilidad y energía.');
+    }
+    return {
+        stops,
+        totalMinutes: ctx.availableMinutes - minutesLeft,
+        energyLeft: round1(energyLeft),
+        warnings,
+    };
+}
+function formatClock(minutes) {
+    const h = Math.floor(minutes / 60) % 24;
+    const m = Math.floor(minutes % 60);
+    return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+}

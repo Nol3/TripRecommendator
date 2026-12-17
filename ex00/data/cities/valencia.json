@@ -1,0 +1,98 @@
+{
+  "cityId": "valencia",
+  "name": "Valencia",
+  "center": {
+    "lat": 39.469769,
+    "lng": -0.34952
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q239935",
+      "name": "Ciudad de las Artes y las Ciencias",
+      "cityId": "valencia",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Complejo arquitectónico futurista con museos y acuario.",
+      "lat": 39.454528,
+      "lng": -0.350364,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ciudad_de_las_Artes_y_las_Ciencias",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Ciudad de las Artes y las Ciencias (en valenciano: Ciutat de les Arts i les Ciències) es un complejo arquitectónico, cultural y de entretenimiento de la ciudad de Valencia, capital de la Comunidad Valenciana, España.​​ El complejo, de estilo neofuturista, fue diseñado por Santiago Calatrava y Félix Candela.​ Fue…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Valencia-loc.svg/960px-Valencia-loc.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Ciudad_de_las_Artes_y_las_Ciencias"
+      }
+    },
+    {
+      "id": "wd:Q1466926",
+      "name": "Catedral de Valencia",
+      "cityId": "valencia",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Catedral gótica con el Santo Cáliz y torre del Miguelete.",
+      "lat": 39.475611,
+      "lng": -0.375139,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_(Valencia)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La iglesia catedral-basílica metropolitana de la Asunción de Nuestra Señora de Valencia, llamada popularmente la Seu en valenciano, es sede del arzobispado de Valencia y está dedicada por deseo de Jaime I —siguiendo la tradición del siglo XIII— a la Asunción de María.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg/960px-Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_(Valencia)"
+      }
+    },
+    {
+      "id": "wd:Q3331761",
+      "name": "Playa de la Malvarrosa",
+      "cityId": "valencia",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Hermosa playa urbana con paseo marítimo y restaurantes.",
+      "lat": 39.479167,
+      "lng": -0.323056,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Playa_de_la_Malvarrosa",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La playa de la Malvarrosa es una playa de Valencia (España).​",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Playa_de_la_Malvarrosa_%28Valencia%29_01.jpg/960px-Playa_de_la_Malvarrosa_%28Valencia%29_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Playa_de_la_Malvarrosa"
+      }
+    }
+  ]
+}

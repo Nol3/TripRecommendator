@@ -1,0 +1,98 @@
+{
+  "cityId": "barcelona",
+  "name": "Barcelona",
+  "center": {
+    "lat": 41.399563,
+    "lng": 2.166721
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q48435",
+      "name": "Sagrada Familia",
+      "cityId": "barcelona",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Impresionante basílica diseñada por Antoni Gaudí.",
+      "lat": 41.40369,
+      "lng": 2.17433,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Templo Expiatorio de la Sagrada Familia (en catalán: Temple Expiatori de la Sagrada Família), conocido simplemente como la Sagrada Familia, es una basílica católica de Barcelona (España), diseñada por el arquitecto Antoni Gaudí. Iniciada en 1882, todavía está en construcción.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/SF_octubre_26.jpg/960px-SF_octubre_26.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia"
+      }
+    },
+    {
+      "id": "wd:Q212867",
+      "name": "Park Güell",
+      "cityId": "barcelona",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Parque público con obras de Gaudí y vistas panorámicas.",
+      "lat": 41.413611,
+      "lng": 2.152778,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Parque_G%C3%BCell",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El parque Güell (en catalán: parc Güell), en su denominación original: Park Güell, es un parque público con jardines y elementos arquitectónicos situado en la parte superior de la ciudad de Barcelona (España), en las estribaciones de la sierra de Collserola.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/G%C3%BCell_BCN_edited.jpg/960px-G%C3%BCell_BCN_edited.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Parque_G%C3%BCell"
+      }
+    },
+    {
+      "id": "wd:Q850593",
+      "name": "La Rambla",
+      "cityId": "barcelona",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Famosa avenida peatonal con artistas callejeros y mercados.",
+      "lat": 41.381389,
+      "lng": 2.173056,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/La_Rambla",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Rambla, antiguamente también llamada Las Ramblas​​ (en catalán, Les Rambles), es un emblemático paseo de la ciudad de Barcelona que discurre entre la plaza de Cataluña, centro neurálgico de la ciudad, y el puerto antiguo. El paseo está lleno de gente de día y hasta altas horas de la noche.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg/960px-15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/La_Rambla"
+      }
+    }
+  ]
+}

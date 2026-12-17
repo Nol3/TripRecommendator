@@ -1,0 +1,98 @@
+{
+  "cityId": "new-york",
+  "name": "Nueva York",
+  "center": {
+    "lat": 40.744459,
+    "lng": -73.996012
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q160409",
+      "name": "Central Park",
+      "cityId": "new-york",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Pulmón verde de Manhattan con lagos, senderos y el Met.",
+      "lat": 40.7825,
+      "lng": -73.966111,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Central_Park",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Central Park es un parque urbano público situado en el distrito metropolitano de Manhattan, en la ciudad de Nueva York, Estados Unidos.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Manhattan02_ST_07_crop.JPG/960px-Manhattan02_ST_07_crop.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Central_Park"
+      }
+    },
+    {
+      "id": "wd:Q9202",
+      "name": "Estatua de la Libertad",
+      "cityId": "new-york",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Símbolo de libertad en la isla Liberty con vistas a Manhattan.",
+      "lat": 40.689209,
+      "lng": -74.044425,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Estatua_de_la_Libertad",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Libertad iluminando el mundo (en inglés: Liberty Enlightening the World; en francés: La Liberté éclairant le monde), más conocida como la Estatua de la Libertad, es uno de los monumentos más famosos de Nueva York, de los Estados Unidos y de todo el mundo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Statue_of_Liberty_7.jpg/960px-Statue_of_Liberty_7.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Estatua_de_la_Libertad"
+      }
+    },
+    {
+      "id": "wd:Q188740",
+      "name": "MoMA",
+      "cityId": "new-york",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Museo de Arte Moderno con Picasso, Warhol y Klimt.",
+      "lat": 40.761667,
+      "lng": -73.9775,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/MoMA",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Museum of Modern Art, más conocido por su acrónimo MoMA, es un museo de arte situado en el Midtown de Manhattan Estados Unidos), en la intersección de las calles 11 Oeste y 53, y entre la Quinta y la Sexta Avenida.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/MoMa_NY_USA_1.jpg/960px-MoMa_NY_USA_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/MoMA"
+      }
+    }
+  ]
+}

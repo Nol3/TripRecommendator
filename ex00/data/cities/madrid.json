@@ -1,0 +1,98 @@
+{
+  "cityId": "madrid",
+  "name": "Madrid",
+  "center": {
+    "lat": 40.414782,
+    "lng": -3.694497
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1123493",
+      "name": "Plaza Mayor",
+      "cityId": "madrid",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "Histórica plaza central con arquitectura barroca del siglo XVII.",
+      "lat": 40.415456,
+      "lng": -3.707381,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Madrid",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La plaza Mayor está situada en el centro de Madrid, en el barrio de Sol, junto a la calle Mayor y a 300 metros de la Puerta del Sol.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Plaza_Mayor_de_Madrid_06.jpg/960px-Plaza_Mayor_de_Madrid_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Madrid"
+      }
+    },
+    {
+      "id": "wd:Q160112",
+      "name": "Museo del Prado",
+      "cityId": "madrid",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Museo de arte con obras maestras de Goya, Velázquez y El Greco.",
+      "lat": 40.413889,
+      "lng": -3.692222,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_del_Prado",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Museo del Prado, oficialmente Museo Nacional del Prado, es uno de los museos de arte más sobresalientes del mundo,​​ así como uno de los más visitados (el noveno en 2023).​ Con sede en Madrid, España, está asimismo considerado como la institución cultural más importante del país, según el Observatorio de la Cultura…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_del_Prado"
+      }
+    },
+    {
+      "id": "wd:Q1131807",
+      "name": "Parque del Retiro",
+      "cityId": "madrid",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Hermoso parque urbano con lagos, jardines y el Palacio de Cristal.",
+      "lat": 40.415,
+      "lng": -3.683889,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Parque_del_Retiro_de_Madrid",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El parque del Retiro o parque del Buen Retiro, popularmente conocido como el Retiro, es un jardín histórico y parque público situado en Madrid (España).",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Palacio_de_Cristal.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Parque_del_Retiro_de_Madrid"
+      }
+    }
+  ]
+}
