@@ -1,0 +1,7 @@
+# Claude Code (configuración local con posibles variables de entorno)
+.claude/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
