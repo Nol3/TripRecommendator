@@ -6,8 +6,9 @@ Recomendador de lugares para viajar: busca una ciudad y descubre sitios **reales
 
 ## Cómo funciona
 
-- **Catálogo verificado** (`ex00/data/cities/*.json`): **40 ciudades × 5 lugares (200 fichas)**: 3 principales (imprescindibles/populares) y 2 **joyas locales** (`tier: 'nicho'`) por ciudad. Cada ficha tiene coordenadas comprobadas, una fuente (`wikipedia` o `wikidata`) con URL y fecha de verificación, un porqué, una historia breve y una foto con crédito.
-- **Perspectiva de guía local** (`localSignals`): citas breves extraídas de los listados de **Wikivoyage en español** (con enlace y fecha), enlazadas por Wikidata o por nombre exacto. 50 de las 80 joyas locales y 102 fichas en total llevan al menos una. Las citas se normalizan (nombre + fragmento) y se descartan los fragmentos sin sujeto. No se parafrasea ni se inventa: si no hay listado, no hay señal.
+- **Catálogo verificado** (`ex00/data/cities/*.json`): **51 ciudades × 5 lugares (255 fichas)**: 3 principales (imprescindibles/populares) y 2 **joyas locales** (`tier: 'nicho'`) por ciudad. Cada ficha tiene coordenadas comprobadas, una fuente (`wikipedia` o `wikidata`) con URL y fecha de verificación, un porqué, una historia breve y una foto con crédito.
+- **Tiempos a pie reales** (`walkTimes`): matriz 6×6 por ciudad precalculada con **Valhalla peatonal (FOSSGIS)** sobre calles de OpenStreetMap (una petición por ciudad, cacheada). El motor usa la matriz para el modo a pie y cae a su estimación por distancia si falta un par o la ciudad no la trae. 51/51 ciudades la incluyen (`provider: 'valhalla-pedestrian'`).
+- **Perspectiva de guía local** (`localSignals`): citas breves extraídas de los listados de **Wikivoyage en español** (con enlace y fecha), enlazadas por Wikidata o por nombre exacto. 62 de las 102 joyas locales y 123 fichas en total llevan al menos una. Las citas se normalizan (nombre + fragmento) y se descartan los fragmentos sin sujeto. No se parafrasea ni se inventa: si no hay listado, no hay señal.
 - **Conecta con** (`connected`): para cada lugar, hasta 3 lugares del mismo catálogo a ≤15 min a pie (estimación editorial), para encadenar paradas cercanas.
 - **Fuera del catálogo**: la API intenta Nominatim + Overpass (OpenStreetMap). Solo devuelve lugares reales con id y coordenadas de OSM; si no hay resultados, responde `422` con un mensaje honesto. **Nunca** se inventan sitios ni valoraciones.
 - **Motor de plan de día** (`ex00/src/domain/`): dado un lugar, tiempo, movilidad y energía, ordena las paradas y explica cada decisión (`.ts` compilado a `ex00/services/domain/`).
@@ -78,15 +79,19 @@ Respuesta correcta:
 { "city": "madrid", "minutes": 240, "start": "10:00", "energy": "media", "rhythm": "equilibrado", "mode": "walk", "maxLegMinutes": 25, "stepFree": false, "interests": ["historia", "cultura"], "visitedIds": ["wd:Q1123493"] }
 ```
 
-Devuelve `{ data: { stops: [{ place, arriveAt, leaveAt, arriveLabel, leaveLabel, travelMinutes, visitMinutes, reasons }], totalMinutes, energyLeft, warnings }, meta }`. `visitedIds` (opcional, hasta 100 ids del catálogo) excluye del plan los lugares ya visitados. Límite: 30 peticiones/min por IP.
+Devuelve `{ data: { stops: [{ place, arriveAt, leaveAt, arriveLabel, leaveLabel, travelMinutes, visitMinutes, reasons }], totalMinutes, energyLeft, warnings }, meta }`. `visitedIds` (opcional, hasta 100 ids del catálogo) excluye del plan los lugares ya visitados. Límite: 30 peticiones/min por IP. En modo `walk`, los tramos usan la matriz real `walkTimes` de la ciudad (calles OSM) si existe; si no, la estimación por distancia.
 
 ### `GET /api/cities`
 
-Directorio del catálogo para autocompletado y accesos rápidos: `{ data: [{ cityId, name, places }], meta: { version, count } }` (40 ciudades).
+Directorio del catálogo para autocompletado y accesos rápidos: `{ data: [{ cityId, name, places }], meta: { version, count } }` (51 ciudades). 12 accesos rápidos en portada y `<datalist>` con las 51.
 
 ### Interfaz
 
 - **Plan de día**: bajo los resultados, controles progresivos de tiempo (2 h / medio día / día completo), energía (baja/media/alta) y movilidad (andando/bici/transporte/coche) conectados a `/api/plan`; en "Más ajustes", ritmo y hora de inicio. Muestra línea temporal con horas, razones por parada y botón para abrir cada lugar en el mapa. Si has iniciado sesión, excluye los lugares que ya marcaste como visitados. Cuando hay un chip de categoría activo, el plan recibe esa preferencia.
+- **Plan compartible**: el estado (ciudad, tiempo, energía, movilidad, ritmo, hora, categoría) se refleja en la URL (`/?city=Oporto&minutes=480&energy=alta&mode=public...`) y se restaura al abrirla; botón *Copiar enlace*.
+- **Ruta en el mapa**: *Ver ruta en mapa* dibuja una polilínea con marcadores numerados de las paradas del plan (Leaflet, sin backend).
+- **Imágenes adaptativas**: `srcset` 330/500/960 px y `sizes` en las tarjetas (miniaturas permitidas por Wikimedia); `loading="lazy"` y `decoding="async"`. Contraste de texto secundario corregido a WCAG AA (axe-core: 0 infracciones).
+- **E2E**: Playwright (Chromium) contra el servidor real en CI: portada, búsqueda, deep link, chips del plan, ruta en mapa, filtros, 422 honesto y mapa de lugar.
 - **Accesos rápidos** de ciudades destacadas y autocompletado con las 40 ciudades del catálogo (`GET /api/cities`).
 
 ## Scripts (`ex00/`)
@@ -94,10 +99,11 @@ Directorio del catálogo para autocompletado y accesos rápidos: `{ data: [{ cit
 | Comando | Qué hace |
 |---|---|
 | `npm run dev` | Servidor con recarga |
-| `npm test` | Vitest: categorías, motor, guardia de LLM, rate limit y validación del catálogo |
+| `npm test` | Vitest: categorías, motor (incluye matriz real), guardia de LLM, rate limit y validación del catálogo |
+| `npm run e2e` | Playwright (Chromium): flujo real buscar → plan → chips → ruta en mapa → filtros → 422 |
 | `npm run lint` | ESLint sobre `public`, `services`, `routes`, `server.js` |
 | `npm run build:domain` | Compila `src/domain/*.ts` → `services/domain/*.js` |
-| `npm run catalog` | Reconstruye el catálogo verificado desde Wikidata/Wikipedia/Wikivoyage (40 ciudades; necesita red). Acepta `CATALOG_ONLY=slug,slug`, `CATALOG_OUT=dir` y `CATALOG_CACHE_DIR=dir` (caché HTTP para reintentos) |
+| `npm run catalog` | Reconstruye el catálogo verificado desde Wikidata/Wikipedia/Wikivoyage y los tiempos a pie Valhalla (51 ciudades; necesita red). Acepta `CATALOG_ONLY=slug,slug`, `CATALOG_OUT=dir`, `CATALOG_CACHE_DIR=dir` (caché HTTP) y `CATALOG_SKIP_WALKTIMES=1` |
 
 Si tocas `src/domain/*.ts`, ejecuta `npm run build:domain` y commitea también `services/domain/*.js` (CI comprueba que están sincronizados).
 
@@ -113,9 +119,10 @@ ex00/
 ├── data/cities/*.json          # catálogo verificado (generado)
 ├── scripts/build-catalog.mjs
 ├── public/                     # front estático
+├── e2e/ + playwright.config.js # pruebas e2e
 └── tests/                      # vitest
 ```
 
 ## Roadmap
 
-Ver `TODO.md`. Sprints 0–3 hechos: catálogo verificado de 40 ciudades con joyas locales, guía local citada, "Conecta con" y planificador de día en la interfaz. Pendiente: accesibilidad verificada (`stepFree`), tiempos reales con OSRM/GTFS, sesiones persistentes, `maxDuration` en preview y e2e con Playwright.
+Ver `TODO.md`. Hecho: catálogo verificado de 51 ciudades (255 fichas) con joyas locales, guía local citada, «Conecta con», planificador de día, tiempos a pie reales (Valhalla/OSM), plan compartible, ruta en mapa, imágenes `srcset` y e2e Playwright. Pendiente: accesibilidad verificada (`stepFree`), transporte público real (GTFS), sesiones persistentes y `maxDuration` en preview.

@@ -11,6 +11,16 @@ const ENERGY = ['baja', 'media', 'alta'];
 const RHYTHM = ['tranquilo', 'equilibrado', 'intensivo'];
 const MODES = ['walk', 'public', 'car', 'bike'];
 
+function walkTimesFor(cityData) {
+    const wt = cityData?.walkTimes;
+    if (!wt || !Array.isArray(wt.minutes) || !Array.isArray(wt.placeIds)) return undefined;
+    const orderOk = wt.placeIds.length === cityData.places.length
+        && wt.placeIds.every((id, i) => cityData.places[i] && cityData.places[i].id === id);
+    if (!orderOk) return undefined;
+    const coords = [cityData.center, ...cityData.places.map(p => ({ lat: p.lat, lng: p.lng }))];
+    return { provider: wt.provider, checkedAt: wt.checkedAt, coords, minutes: wt.minutes };
+}
+
 function parseStart(value) {
     if (typeof value !== 'string' || !/^\d{1,2}:\d{2}$/.test(value)) return null;
     const [h, m] = value.split(':').map(Number);
@@ -76,6 +86,7 @@ router.post('/', planRateLimit, (req, res) => {
         energy: { level: energy, rhythm },
         interests: safeInterests && safeInterests.length ? safeInterests : undefined,
         visitedIds: safeVisited,
+        walkTimes: walkTimesFor(cityData),
     }, cityData.places);
 
     res.json({

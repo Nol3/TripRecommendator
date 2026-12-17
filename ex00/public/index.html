@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TripRecommendator — Descubre tu próximo destino</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <meta name="description" content="Descubre lugares reales y verificados en 40 ciudades: imprescindibles y joyas locales, con su porqué, su historia, una fuente citada y un plan de día a tu medida.">
+    <meta name="description" content="Descubre lugares reales y verificados en 51 ciudades: imprescindibles y joyas locales, con su porqué, su historia, una fuente citada y un plan de día a tu medida.">
     <meta property="og:title" content="TripRecommendator — Lugares reales, con el porqué">
     <meta property="og:description" content="Imprescindibles y joyas locales verificadas, con historia, fuente y un plan de día según tiempo, energía y movilidad.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#080810">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📍%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css?v=2.3.0">
+    <link rel="stylesheet" href="styles.css?v=2.4.0">
 </head>
 <body>
 
@@ -46,7 +46,7 @@
             <div class="hero-badge">✈️ Descubre el mundo</div>
             <h1>Tu próximo destino<br><span class="gradient-text">te está esperando</span></h1>
             <p>Busca una ciudad y descubre lugares reales: imprescindibles y joyas locales, con el porqué, su historia y una fuente</p>
-            <p class="hero-note">40 ciudades · 200 lugares verificados</p>
+            <p class="hero-note">51 ciudades · 255 lugares verificados</p>
 
             <form id="search-form" role="search">
                 <div class="search-container">
@@ -81,9 +81,16 @@
         </section>
 
         <section id="day-plan" class="day-plan" hidden aria-labelledby="plan-title">
-            <div class="plan-intro">
-                <h2 id="plan-title" class="plan-title">Plan de día</h2>
-                <p class="plan-hint">Reglas explicables sobre lugares verificados: elige tiempo, energía y movilidad y el plan se recalcula.</p>
+            <div class="plan-head">
+                <div class="plan-intro">
+                    <h2 id="plan-title" class="plan-title">Plan de día</h2>
+                    <p class="plan-hint">Reglas explicables sobre lugares verificados: elige tiempo, energía y movilidad y el plan se recalcula.</p>
+                </div>
+                <div class="plan-head-actions">
+                    <button type="button" id="plan-route-btn" class="plan-head-btn" hidden>🗺 Ver ruta en mapa</button>
+                    <button type="button" id="plan-share" class="plan-head-btn">🔗 Copiar enlace</button>
+                    <span id="plan-share-status" class="plan-share-status" role="status"></span>
+                </div>
             </div>
             <div class="plan-controls">
                 <div class="plan-group" role="group" aria-label="Tiempo disponible">
@@ -164,6 +171,6 @@
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="app.js?v=2.3.0"></script>
+    <script src="app.js?v=2.4.0"></script>
 </body>
 </html>

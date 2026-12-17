@@ -22,6 +22,13 @@ export interface ConnectedPlace {
   walkMinutes: number; // estimación editorial a pie desde este lugar
 }
 
+export interface WalkTimes {
+  provider: string;             // p. ej. 'valhalla-pedestrian' (matriz precalculada)
+  checkedAt: string;            // ISO date (YYYY-MM-DD)
+  coords: LatLng[];             // índice 0 = centro de la ciudad; 1..n = lugares
+  minutes: (number | null)[][]; // minutos a pie; null = sin dato (se usa la estimación)
+}
+
 export interface LocalSignal {
   text: string;      // parafraseo o cita breve, nunca inventada
   source: SourceRef;
@@ -66,6 +73,7 @@ export interface TripContext {
   energy: { level: EnergyLevel; rhythm: Rhythm };
   interests?: Category[];
   visitedIds?: string[];
+  walkTimes?: WalkTimes;         // matriz real de tiempos a pie (opcional)
 }
 
 export interface ScheduledStop {

@@ -21,6 +21,7 @@ export default [
         clearTimeout: 'readonly',
         L: 'readonly',
         Event: 'readonly',
+        navigator: 'readonly',
         process: 'readonly',
         require: 'readonly',
         module: 'readonly',

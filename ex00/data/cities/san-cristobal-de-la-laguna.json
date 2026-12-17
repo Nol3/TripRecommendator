@@ -1,0 +1,323 @@
+{
+  "cityId": "san-cristobal-de-la-laguna",
+  "name": "San Cristóbal de La Laguna",
+  "center": {
+    "lat": 28.485278,
+    "lng": -16.316667
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q34562",
+      "name": "catedral de San Cristóbal de La Laguna",
+      "cityId": "san-cristobal-de-la-laguna",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Santa Iglesia Catedral de San Cristóbal de La Laguna o Santa Iglesia Catedral de Nuestra Señora de Los Remedios, en la ciudad de San Cristóbal de La Laguna, en la isla de Tenerife, es…",
+      "lat": 28.488889,
+      "lng": -16.316111,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_San_Crist%C3%B3bal_de_La_Laguna",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es, por lo tanto, donde se encuentra la sede episcopal del obispo de esta diócesis, actualmente ocupada por Monseñor Eloy Alberto Santiago Santiago.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/La_Laguna_2022_-_main_facade.jpg/330px-La_Laguna_2022_-_main_facade.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_San_Crist%C3%B3bal_de_La_Laguna"
+      },
+      "localSignals": [
+        {
+          "text": "Esta catedral, de estilo neogótico, fue la primera de este tipo en España. Actualmente está en obras debido a que se desplomó la bóveda. Se prevee que se acabe en el año 2020",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Crist%C3%B3bal_de_La_Laguna",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q6080385",
+          "name": "Plaza del Adelantado",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q1024943",
+          "name": "iglesia de la Concepción",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q63368",
+          "name": "Real Santuario del Cristo de La Laguna",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1024943",
+      "name": "iglesia de la Concepción",
+      "cityId": "san-cristobal-de-la-laguna",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La parroquia matriz de Nuestra Señora de la Concepción es la parroquia matriz de la ciudad de San Cristóbal de La Laguna y de la isla de Tenerife, erigida en 1497.",
+      "lat": 28.490556,
+      "lng": -16.320278,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Parroquia_matriz_de_Nuestra_Se%C3%B1ora_de_la_Concepci%C3%B3n_(San_Crist%C3%B3bal_de_La_Laguna)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Torre_de_la_Concepci%C3%B3n._La_Laguna%2C_Tenerife._Espa%C3%B1a%2C_Spain.jpg/330px-Torre_de_la_Concepci%C3%B3n._La_Laguna%2C_Tenerife._Espa%C3%B1a%2C_Spain.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Parroquia_matriz_de_Nuestra_Se%C3%B1ora_de_la_Concepci%C3%B3n_(San_Crist%C3%B3bal_de_La_Laguna)"
+      },
+      "localSignals": [
+        {
+          "text": "Nuestra Señora de la Concepción es una de las vírgenes más veneradas de Canarias, ya que en las ciudades de Santa Cruz, La Orotava, Los Realejos, Agaete y Valverde tienen una iglesia del mismo nombre. Destaca su campanario desde donde se ven vistas de toda…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Crist%C3%B3bal_de_La_Laguna",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q34562",
+          "name": "catedral de San Cristóbal de La Laguna",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q6080385",
+          "name": "Plaza del Adelantado",
+          "walkMinutes": 14
+        },
+        {
+          "id": "wd:Q63368",
+          "name": "Real Santuario del Cristo de La Laguna",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q6080385",
+      "name": "Plaza del Adelantado",
+      "cityId": "san-cristobal-de-la-laguna",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "La plaza del Adelantado es una céntrica plaza de la ciudad de San Cristóbal de La Laguna en Tenerife.",
+      "lat": 28.4875,
+      "lng": -16.313333,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_del_Adelantado",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/La_Laguna_BW_5.JPG/330px-La_Laguna_BW_5.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_del_Adelantado"
+      },
+      "connected": [
+        {
+          "id": "wd:Q34562",
+          "name": "catedral de San Cristóbal de La Laguna",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q63368",
+          "name": "Real Santuario del Cristo de La Laguna",
+          "walkMinutes": 13
+        },
+        {
+          "id": "wd:Q1024943",
+          "name": "iglesia de la Concepción",
+          "walkMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "wd:Q63368",
+      "name": "Real Santuario del Cristo de La Laguna",
+      "cityId": "san-cristobal-de-la-laguna",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El Real Santuario del Santísimo Cristo de La Laguna es un templo católico situado en la ciudad de San Cristóbal de La Laguna.",
+      "lat": 28.493611,
+      "lng": -16.3125,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Real_Santuario_del_Sant%C3%ADsimo_Cristo_de_La_Laguna",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El Real Santuario es el convento franciscano de San Miguel de las Victorias y tiene la categoría de bien de interés cultural. Junto al Real Santuario se encuentra la plaza del Cristo de La Laguna.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/La_Laguna_BW_1.JPG/330px-La_Laguna_BW_1.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Real_Santuario_del_Sant%C3%ADsimo_Cristo_de_La_Laguna"
+      },
+      "localSignals": [
+        {
+          "text": "Real Santuario del Santísimo Cristo de La Laguna: es el edificio religioso más importante de la ciudad. Situada en la plaza de San Francisco (conocida comúnmente como Plaza del Cristo), en ella se guarda al Santísimo Cristo de La Laguna, una figura de gran…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Crist%C3%B3bal_de_La_Laguna",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q34562",
+          "name": "catedral de San Cristóbal de La Laguna",
+          "walkMinutes": 12
+        },
+        {
+          "id": "wd:Q6080385",
+          "name": "Plaza del Adelantado",
+          "walkMinutes": 13
+        },
+        {
+          "id": "wd:Q1024943",
+          "name": "iglesia de la Concepción",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3867892",
+      "name": "Museo de la Ciencia y el Cosmos",
+      "cityId": "san-cristobal-de-la-laguna",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El museo de las Ciencias y el Cosmos pertenece al Organismo Autónomo de Museos y Centros del Cabildo de Tenerife.",
+      "lat": 28.475556,
+      "lng": -16.308889,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_la_Ciencia_y_el_Cosmos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue inaugurado en 1993 por iniciativa del propio Cabildo y del Instituto de Astrofísica de Canarias (IAC). Se encuentra en la ciudad de San Cristóbal de La Laguna. Su finalidad es la de acercar al público los descubrimientos que está proporcionando el estudio del Universo. Considerado el museo de ciencia y astronomía…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Museo_de_la_Ciencia_y_el_Cosmos.jpg/330px-Museo_de_la_Ciencia_y_el_Cosmos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_la_Ciencia_y_el_Cosmos"
+      },
+      "localSignals": [
+        {
+          "text": "Este museo interactivo permite a los niños y adultos divertirse entre diversas atracciones que ponen en práctica las leyes de la física, como el \"Planetarium\", el \"Viaje interestelar\" con hologramas, el laberinto de espejos y demás atracciones",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Crist%C3%B3bal_de_La_Laguna",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q34562",
+      "wd:Q1024943",
+      "wd:Q6080385",
+      "wd:Q63368",
+      "wd:Q3867892"
+    ],
+    "minutes": [
+      [
+        0,
+        8,
+        11,
+        7,
+        13,
+        19
+      ],
+      [
+        6,
+        0,
+        8,
+        5,
+        8,
+        22
+      ],
+      [
+        10,
+        5,
+        0,
+        10,
+        11,
+        26
+      ],
+      [
+        7,
+        8,
+        11,
+        0,
+        9,
+        19
+      ],
+      [
+        12,
+        11,
+        12,
+        9,
+        0,
+        27
+      ],
+      [
+        22,
+        27,
+        30,
+        23,
+        31,
+        0
+      ]
+    ]
+  }
+}

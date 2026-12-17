@@ -152,5 +152,66 @@
         "sourceUrl": "https://es.wikipedia.org/wiki/Grand_Central_Terminal"
       }
     }
-  ]
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q160409",
+      "wd:Q9202",
+      "wd:Q188740",
+      "wd:Q843869",
+      "wd:Q11290"
+    ],
+    "minutes": [
+      [
+        0,
+        65,
+        108,
+        35,
+        10,
+        30
+      ],
+      [
+        63,
+        0,
+        null,
+        35,
+        68,
+        47
+      ],
+      [
+        null,
+        null,
+        0,
+        null,
+        101,
+        null
+      ],
+      [
+        34,
+        36,
+        null,
+        0,
+        44,
+        17
+      ],
+      [
+        11,
+        71,
+        98,
+        45,
+        0,
+        40
+      ],
+      [
+        29,
+        48,
+        null,
+        17,
+        40,
+        0
+      ]
+    ]
+  }
 }

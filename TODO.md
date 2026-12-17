@@ -42,13 +42,22 @@
 - Limpieza: fuera `visit-tracker.js`, `validate.js` y dos .md heredados obsoletos; Dockerfile en Node 24
 - Tests: 38 (rate limit incluido) + smoke de producción y prueba de navegador del plan
 
+### Sprint 4 — ampliación española, tiempos reales, accesibilidad y e2e ✅
+- **51 ciudades / 255 fichas**: +11 ciudades españolas verificadas (Segovia, Salamanca, Cuenca, Cádiz, Alicante, Palma de Mallorca, Cáceres, San Cristóbal de La Laguna, Ronda, Tarragona, Mérida) con principales curados y 102 nichos
+- **Tiempos a pie reales** (`walkTimes`): matriz 6×6 por ciudad con Valhalla peatonal FOSSGIS en una petición/ciudad (51/51); el motor TS la usa en modo a pie y cae a la estimación si falta; `provider: valhalla-pedestrian`, fecha y `placeIds`
+- **Plan compartible**: deep link `?city=…&minutes=…&energy=…&mode=…&rhythm=…&start=…&category=…`, `history.replaceState`, botón *Copiar enlace* con feedback
+- **Ruta en mapa**: *Ver ruta en mapa* con polilínea y marcadores numerados por parada + popup con horario
+- **Contraste WCAG AA**: `--text-muted` a `#8585ad`; axe-core sin infracciones (antes 2 nodos en portada, 12 con el plan)
+- **Imágenes**: `srcset` 330/500/960 + `sizes`; URLs de 330 px ganan 960 para pantallas retina y las de 960 bajan a 500 por defecto
+- **E2E Playwright** en CI (6 pruebas): portada, búsqueda, deep link/chips/ruta/Escape, filtro, 422, mapa de tarjeta
+- Tests Vitest: 41 (matriz real + catálogo 51/255); lint 0/0
+
 ## 📋 Siguiente
 
 ### Próximos pasos
-- Tiempos reales con OSRM/GraphHopper y transporte público con GTFS/OTP; pasada 2-opt para reordenar paradas
-- `stepFree` verificado con fuente (hoy `null` en las 200 fichas: pedirlo devuelve plan vacío con aviso honesto)
-- Playwright e2e en CI (buscar → filtrar → plan → mapa)
-- Señales de guía local en las 11 ciudades sin listados en Wikivoyage ES (requiere otra fuente citada: guías municipales, prensa local)
+- Transporte público real con GTFS/OTP y pasada 2-opt para reordenar paradas
+- `stepFree` verificado con fuente (hoy `null` en las 255 fichas: pedirlo devuelve plan vacío con aviso honesto)
+- Señales de guía local en las ciudades sin listados en Wikivoyage ES (requiere otra fuente citada: guías municipales, prensa local)
 - Caché/rate-limit compartido (Upstash) entre instancias serverless y sesiones persistentes para login fiable
 - `maxDuration` en `vercel.json` validado en preview (sigue sin tocarse por el `builds` legacy)
 

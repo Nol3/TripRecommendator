@@ -1,0 +1,331 @@
+{
+  "cityId": "salamanca",
+  "name": "Salamanca",
+  "center": {
+    "lat": 40.965,
+    "lng": -5.664167
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2462558",
+      "name": "Catedral Nueva de Salamanca",
+      "cityId": "salamanca",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral de la Asunción de la Virgen, llamada popularmente catedral Nueva, es, junto con la Vieja, una de las dos catedrales de la ciudad de Salamanca, en España.",
+      "lat": 40.96069,
+      "lng": -5.666,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_Nueva_de_Salamanca",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/WLM14ES_-_Catedral_Nueva_de_Salamanca._-_julianrdc_edited.jpg/330px-WLM14ES_-_Catedral_Nueva_de_Salamanca._-_julianrdc_edited.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_Nueva_de_Salamanca"
+      },
+      "localSignals": [
+        {
+          "text": "Plaza de Anaya. +34 923217476. Diario 9:00 - 13:00 y 16:00 a 18:00. Una gran catedral gótica, algunos de cuyos elementos más interesantes lo constituyen los relieves situados encima y a los laterales de las puertas de entrada en la Plaza de Anaya y la…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Salamanca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q3047420",
+          "name": "Catedral Vieja de Salamanca",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q5561955",
+          "name": "Museo de Art Nouveau y Art Déco",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q1046564",
+          "name": "Casa de las Conchas",
+          "walkMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1561555",
+      "name": "Plaza Mayor de Salamanca",
+      "cityId": "salamanca",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La plaza Mayor de Salamanca es un espacio urbano construido como plaza mayor que, con el tiempo, se ha convertido en el centro de la vida social de la ciudad española de Salamanca.",
+      "lat": 40.965,
+      "lng": -5.6641,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Salamanca",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construida entre los años 1729 y 1756, en estilo barroco. El diseño es del arquitecto Alberto Churriguera, quien también realizó los pabellones Real y de San Martín.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Salamanca_-_Plaza_Mayor_%2813347610863%29_edited.jpg/330px-Salamanca_-_Plaza_Mayor_%2813347610863%29_edited.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Salamanca"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1046564",
+          "name": "Casa de las Conchas",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2462558",
+          "name": "Catedral Nueva de Salamanca",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q3047420",
+          "name": "Catedral Vieja de Salamanca",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5561955",
+      "name": "Museo de Art Nouveau y Art Déco",
+      "cityId": "salamanca",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Museo de Art Nouveau y Art Déco de Salamanca, en la Casa Lis, es un museo que guarda una colección de muebles y objetos representativos de las artes decorativas.",
+      "lat": 40.95965,
+      "lng": -5.666839,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Art_Nouveau_y_Art_D%C3%A9co",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue inaugurado en la primavera de 1995 con fondos de la donación que el coleccionista Manuel Ramos Andrade hizo a la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Fachada_sur_en_la_noche%2C_Casa_Lis%2C_Salamanca.jpg/330px-Fachada_sur_en_la_noche%2C_Casa_Lis%2C_Salamanca.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Art_Nouveau_y_Art_D%C3%A9co"
+      },
+      "connected": [
+        {
+          "id": "wd:Q3047420",
+          "name": "Catedral Vieja de Salamanca",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q2462558",
+          "name": "Catedral Nueva de Salamanca",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q1046564",
+          "name": "Casa de las Conchas",
+          "walkMinutes": 7
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3047420",
+      "name": "Catedral Vieja de Salamanca",
+      "cityId": "salamanca",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La catedral de Santa María de la Sede, conocida como catedral Vieja, es una de las dos catedrales que hay en Salamanca.",
+      "lat": 40.96045,
+      "lng": -5.66646,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_Vieja_de_Salamanca",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fundada por el obispo Jerónimo de Perigord, se empezó a construir en el primer tercio del siglo XII y se terminó a finales del siglo XIV, en estilo románico y gótico. Se terminó gracias al impulso que dio a las obras el obispo Alfonso Barasaque. Está dedicada a Santa María de la Sede.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Salamanca_Capital_-_042_%2831370774816%29.jpg/330px-Salamanca_Capital_-_042_%2831370774816%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_Vieja_de_Salamanca"
+      },
+      "localSignals": [
+        {
+          "text": "Plaza Anaya. De estilo Románico, se encuentra adosada a la Catedral Nueva. €4.25, €3.50 (grupos +20), €2.75 (escolares españoles), entrada gratuita Martes hasta las 12",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Salamanca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2462558",
+          "name": "Catedral Nueva de Salamanca",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q5561955",
+          "name": "Museo de Art Nouveau y Art Déco",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q1046564",
+          "name": "Casa de las Conchas",
+          "walkMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1046564",
+      "name": "Casa de las Conchas",
+      "cityId": "salamanca",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Casa de las Conchas de Salamanca es un antiguo palacio urbano de estilo gótico y elementos platerescos.",
+      "lat": 40.962931,
+      "lng": -5.665814,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Casa_de_las_Conchas_(Salamanca)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Su construcción se inicia en 1493 y concluyó en 1517. En el interior destacan el patio con arcos mixtilíneos, la escalera y el artesonado.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/BSA_Edificio.jpg/330px-BSA_Edificio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Casa_de_las_Conchas_(Salamanca)"
+      },
+      "localSignals": [
+        {
+          "text": "Calle Compañía, 2. +34 923269317. Presenta una llamativa fachada que le da nombre. Entrada Gratuita",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Salamanca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2462558",
+          "name": "Catedral Nueva de Salamanca",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q1561555",
+          "name": "Plaza Mayor de Salamanca",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q3047420",
+          "name": "Catedral Vieja de Salamanca",
+          "walkMinutes": 5
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q2462558",
+      "wd:Q1561555",
+      "wd:Q5561955",
+      "wd:Q3047420",
+      "wd:Q1046564"
+    ],
+    "minutes": [
+      [
+        0,
+        9,
+        1,
+        10,
+        10,
+        4
+      ],
+      [
+        8,
+        0,
+        8,
+        6,
+        1,
+        5
+      ],
+      [
+        1,
+        9,
+        0,
+        10,
+        10,
+        4
+      ],
+      [
+        11,
+        8,
+        11,
+        0,
+        9,
+        8
+      ],
+      [
+        10,
+        1,
+        10,
+        7,
+        0,
+        6
+      ],
+      [
+        4,
+        6,
+        4,
+        7,
+        7,
+        0
+      ]
+    ]
+  }
+}

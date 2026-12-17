@@ -31,7 +31,30 @@ function haversineKm(a, b) {
         + Math.cos(a.lat * DEG) * Math.cos(b.lat * DEG) * Math.sin(dLng / 2) ** 2;
     return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
-function travelMinutes(from, to, mode) {
+// Índice de la matriz real de tiempos a pie por coordenadas (6 decimales)
+function walkLookup(ctx) {
+    const wt = ctx.walkTimes;
+    if (!wt || !wt.coords?.length || !wt.minutes?.length)
+        return undefined;
+    const key = (p) => `${p.lat.toFixed(6)},${p.lng.toFixed(6)}`;
+    const index = new Map();
+    wt.coords.forEach((c, i) => { index.set(key(c), i); });
+    return (from, to) => {
+        const i = index.get(key(from));
+        const j = index.get(key(to));
+        if (i === undefined || j === undefined || i === j)
+            return null;
+        const value = wt.minutes[i]?.[j];
+        return typeof value === 'number' && value > 0 ? value : null;
+    };
+}
+function travelMinutes(from, to, mode, getWalk) {
+    // A pie con matriz real (calles OSM) si existe el par; si no, estimación por distancia
+    if (mode === 'walk' && getWalk) {
+        const real = getWalk(from, to);
+        if (real !== null)
+            return Math.max(1, Math.round(real));
+    }
     const km = haversineKm(from, to) * DETOUR[mode];
     return Math.max(1, Math.round((km / SPEED_KMH[mode]) * 60 + OVERHEAD_MIN[mode]));
 }
@@ -76,13 +99,13 @@ function slotFit(p, slot) {
     return p.bestSlots.includes(slot) ? 1 : 0.6;
 }
 // Filtros duros: nada entra al plan si incumple movilidad, tiempo, energía o preferencias
-function isFeasible(p, ctx, from, minutesLeft, energyLeft) {
+function isFeasible(p, ctx, from, minutesLeft, energyLeft, getWalk) {
     if (ctx.visitedIds?.includes(p.id))
         return false;
     // Quien pide accesibilidad solo ve lugares confirmados como sin escalones
     if (ctx.mobility.stepFree && p.stepFree !== true)
         return false;
-    const travel = travelMinutes(from, p, ctx.mobility.mode);
+    const travel = travelMinutes(from, p, ctx.mobility.mode, getWalk);
     if (travel > ctx.mobility.maxLegMinutes)
         return false;
     const vmin = visitMinutes(p);
@@ -90,9 +113,9 @@ function isFeasible(p, ctx, from, minutesLeft, energyLeft) {
         return false;
     return energyCost(p, vmin) <= energyLeft;
 }
-function scorePlace(p, ctx, from, clock, minutesLeft, chosen) {
+function scorePlace(p, ctx, from, clock, minutesLeft, chosen, getWalk) {
     const vmin = visitMinutes(p);
-    const travel = travelMinutes(from, p, ctx.mobility.mode);
+    const travel = travelMinutes(from, p, ctx.mobility.mode, getWalk);
     const slot = slotAt(clock + travel);
     const utility = 0.35 * affinity(p, ctx) + 0.25 * quality(p)
         + 0.20 * tierFit(p, chosen) + 0.20 * slotFit(p, slot);
@@ -119,21 +142,22 @@ function buildDay(ctx, places) {
     const chosen = [];
     const stops = [];
     const warnings = [];
+    const getWalk = walkLookup(ctx);
     while (stops.length < MAX_STOPS[ctx.energy.rhythm]) {
         const pool = places.filter(p => !chosen.includes(p)
-            && isFeasible(p, ctx, cursor, minutesLeft, energyLeft));
+            && isFeasible(p, ctx, cursor, minutesLeft, energyLeft, getWalk));
         if (pool.length === 0)
             break;
         let best = null;
         for (const p of pool) {
-            const s = scorePlace(p, ctx, cursor, clock, minutesLeft, chosen);
+            const s = scorePlace(p, ctx, cursor, clock, minutesLeft, chosen, getWalk);
             if (!best || s.score > best.s.score)
                 best = { p, s };
         }
         if (!best || best.s.score < MIN_SCORE)
             break;
         const p = best.p;
-        const travel = travelMinutes(cursor, p, ctx.mobility.mode);
+        const travel = travelMinutes(cursor, p, ctx.mobility.mode, getWalk);
         const vmin = visitMinutes(p);
         const arriveAt = clock + travel;
         stops.push({

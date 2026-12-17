@@ -4,6 +4,7 @@ let allPlaces = [];
 let lastQuery = '';
 let mapInstance = null;
 let mapMarkers = [];
+let mapRouteLayer = null;
 let lastFocused = null;
 
 const defaultPlaces = [
@@ -38,6 +39,24 @@ function placeWhy(place) { return place.whyVisit || place.description || ''; }
 function placeImage(place) {
     if (!place.image) return '';
     return typeof place.image === 'string' ? place.image : (place.image.url || '');
+}
+
+// Variantes de miniatura permitidas por Wikimedia: 330, 500 y 960 px
+function imageVariants(url) {
+    if (!url || typeof url !== 'string' || !/\/\d+px-/.test(url)) return null;
+    const make = (width) => url.replace(/\/\d+px-/, `/${width}px-`);
+    return {
+        src: make(500),
+        srcset: `${make(330)} 330w, ${make(500)} 500w, ${make(960)} 960w`,
+    };
+}
+
+function cardImageMarkup(url) {
+    const variants = imageVariants(url);
+    if (!variants) {
+        return `<img class="card-image" src="${esc(url)}" alt="" loading="lazy" decoding="async">`;
+    }
+    return `<img class="card-image" src="${esc(variants.src)}" srcset="${esc(variants.srcset)}" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 360px" alt="" loading="lazy" decoding="async">`;
 }
 
 function signalsMarkup(place) {
@@ -120,7 +139,7 @@ function updateNavForLoggedOutState() {
             Iniciar sesión
         </a>
     `;
-    displayRecommendations(defaultPlaces);
+    if (!lastQuery) displayRecommendations(defaultPlaces);
 }
 
 function updateNavForLoggedInState(user) {
@@ -246,7 +265,7 @@ function renderFilteredPlaces() {
         card.innerHTML = `
             <div class="card-image-wrapper">
                 <div class="card-noimg" aria-hidden="true"><span>${CATEGORY_ICONS[category] || '🗺️'}</span></div>
-                ${img ? `<img class="card-image" src="${esc(img)}" alt="" loading="lazy">` : ''}
+                ${img ? cardImageMarkup(img) : ''}
                 ${categoryLabel ? `<span class="card-category">${esc(categoryLabel)}</span>` : ''}
                 ${TIER_LABELS[place.tier] ? `<span class="card-tier">${esc(TIER_LABELS[place.tier])}</span>` : ''}
             </div>
@@ -338,6 +357,64 @@ function updateVisitedBtnCount() {
 const planState = { minutes: 240, energy: 'media', mode: 'walk', rhythm: 'equilibrado', start: '10:00' };
 let planSeq = 0;
 let planPlaces = {};
+let lastPlanStops = [];
+
+// Enlace compartible del plan (solo incluye lo que difiere de los valores por defecto)
+function planShareUrl() {
+    if (!lastQuery) return '';
+    const params = new URLSearchParams();
+    params.set('city', lastQuery);
+    if (planState.minutes !== 240) params.set('minutes', String(planState.minutes));
+    if (planState.energy !== 'media') params.set('energy', planState.energy);
+    if (planState.mode !== 'walk') params.set('mode', planState.mode);
+    if (planState.rhythm !== 'equilibrado') params.set('rhythm', planState.rhythm);
+    if (planState.start !== '10:00') params.set('start', planState.start);
+    if (activeCategory) params.set('category', activeCategory);
+    return `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+}
+
+function syncUrl() {
+    if (!lastQuery) return;
+    try {
+        window.history.replaceState(null, '', planShareUrl());
+    } catch { /* URL no modificable: seguimos sin enlace */ }
+}
+
+function clearUrlState() {
+    if (!window.location.search) return;
+    try {
+        window.history.replaceState(null, '', window.location.pathname);
+    } catch { /* ignore */ }
+}
+
+function updatePlanRouteButton() {
+    const btn = document.getElementById('plan-route-btn');
+    if (btn) btn.hidden = !(lastPlanStops.length > 0);
+}
+
+function readUrlState() {
+    const params = new URLSearchParams(window.location.search);
+    const city = (params.get('city') || '').trim();
+    if (!city) return null;
+    const minutes = Number(params.get('minutes'));
+    if ([120, 240, 480].includes(minutes)) planState.minutes = minutes;
+    const energy = params.get('energy');
+    if (['baja', 'media', 'alta'].includes(energy)) planState.energy = energy;
+    const mode = params.get('mode');
+    if (['walk', 'bike', 'public', 'car'].includes(mode)) planState.mode = mode;
+    const rhythm = params.get('rhythm');
+    if (['tranquilo', 'equilibrado', 'intensivo'].includes(rhythm)) planState.rhythm = rhythm;
+    const start = params.get('start');
+    if (/^([01]\d|2[0-3]):[0-5]\d$/.test(start || '')) planState.start = start;
+    const category = params.get('category');
+    if (['cultura', 'gastronomia', 'naturaleza', 'historia', 'ocio'].includes(category)) {
+        activeCategory = category;
+        document.querySelectorAll('.filter-chip').forEach(chip => {
+            chip.classList.toggle('active', (chip.dataset.category || '') === category);
+        });
+    }
+    return { city };
+}
 
 function syncPlanChips() {
     document.querySelectorAll('#day-plan .plan-chip').forEach(btn => {
@@ -352,8 +429,11 @@ function hidePlan() {
     if (!panel) return;
     planSeq += 1;
     panel.hidden = true;
+    lastPlanStops = [];
+    updatePlanRouteButton();
     const box = document.getElementById('plan-result');
     if (box) box.innerHTML = '';
+    clearUrlState();
 }
 
 function initPlan() {
@@ -374,12 +454,44 @@ function initPlan() {
             loadPlan();
         });
     }
+    const shareBtn = document.getElementById('plan-share');
+    if (shareBtn) {
+        shareBtn.addEventListener('click', async () => {
+            const url = planShareUrl();
+            if (!url) return;
+            syncUrl();
+            let copied = false;
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(url);
+                    copied = true;
+                }
+            } catch { copied = false; }
+            if (!copied) {
+                const tmp = document.createElement('textarea');
+                tmp.value = url;
+                tmp.setAttribute('readonly', '');
+                tmp.style.position = 'absolute';
+                tmp.style.left = '-9999px';
+                document.body.appendChild(tmp);
+                tmp.select();
+                try { copied = document.execCommand('copy'); } catch { copied = false; }
+                tmp.remove();
+            }
+            const status = document.getElementById('plan-share-status');
+            if (status) status.textContent = copied ? 'Enlace copiado ✓' : 'No se pudo copiar; copia la barra de direcciones';
+            window.setTimeout(() => { if (status) status.textContent = ''; }, 2600);
+        });
+    }
+    const routeBtn = document.getElementById('plan-route-btn');
+    if (routeBtn) routeBtn.addEventListener('click', () => showPlanRoute());
 }
 
 async function loadPlan() {
     const panel = document.getElementById('day-plan');
     if (!panel || !lastQuery) return;
     panel.hidden = false;
+    syncUrl();
     const box = document.getElementById('plan-result');
     const seq = ++planSeq;
     box.innerHTML = '<p class="plan-loading" role="status">Calculando plan…</p>';
@@ -424,6 +536,8 @@ function renderPlan(plan, visitedCount) {
     if (!box) return;
     const stops = Array.isArray(plan.stops) ? plan.stops : [];
     planPlaces = {};
+    lastPlanStops = [];
+    updatePlanRouteButton();
     stops.forEach(stop => {
         if (stop && stop.place && stop.place.id) planPlaces[stop.place.id] = stop.place;
     });
@@ -435,6 +549,8 @@ function renderPlan(plan, visitedCount) {
         box.innerHTML = `<p class="plan-empty" role="status">${esc(warning)}</p>`;
         return;
     }
+    lastPlanStops = stops;
+    updatePlanRouteButton();
 
     const summary = [
         `${stops.length} ${stops.length === 1 ? 'parada' : 'paradas'}`,
@@ -490,7 +606,7 @@ function renderPlan(plan, visitedCount) {
 }
 
 // ─── Directorio de ciudades (autocompletado y accesos rápidos) ───
-const FEATURED_CITIES = ['madrid', 'barcelona', 'rome', 'paris', 'oporto', 'florencia', 'bangkok', 'tokyo', 'new-york', 'ciudad-de-mexico'];
+const FEATURED_CITIES = ['madrid', 'barcelona', 'rome', 'paris', 'oporto', 'florencia', 'segovia', 'salamanca', 'bangkok', 'tokyo', 'new-york', 'ciudad-de-mexico'];
 
 async function loadCityDirectory() {
     try {
@@ -515,7 +631,7 @@ async function loadCityDirectory() {
             quick.querySelectorAll('.quick-chip').forEach(btn => {
                 btn.addEventListener('click', () => {
                     document.getElementById('search-input').value = btn.dataset.city;
-                    document.getElementById('search-form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+                    runSearch(btn.dataset.city);
                 });
             });
         }
@@ -525,6 +641,25 @@ async function loadCityDirectory() {
 }
 
 // ─── Map ──────────────────────────────────────────────
+function ensureMap(center, zoom) {
+    if (!mapInstance) {
+        mapInstance = L.map('map').setView(center, zoom);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(mapInstance);
+    }
+    return mapInstance;
+}
+
+function clearMapLayers() {
+    mapMarkers.forEach(m => m.remove());
+    mapMarkers = [];
+    if (mapRouteLayer) {
+        mapRouteLayer.remove();
+        mapRouteLayer = null;
+    }
+}
+
 function showMap(place) {
     const modal = document.getElementById('map-modal');
     const title = document.getElementById('modal-title');
@@ -532,16 +667,9 @@ function showMap(place) {
     title.textContent = name;
     openModal(modal);
 
-    if (!mapInstance) {
-        mapInstance = L.map('map').setView([place.lat, place.lng], 13);
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            attribution: '&copy; OpenStreetMap contributors'
-        }).addTo(mapInstance);
-    } else {
-        mapMarkers.forEach(m => m.remove());
-        mapMarkers = [];
-        mapInstance.setView([place.lat, place.lng], 13);
-    }
+    ensureMap([place.lat, place.lng], 13);
+    clearMapLayers();
+    mapInstance.setView([place.lat, place.lng], 13);
 
     const category = normCategory(place.category);
     const popup = `<strong>${esc(name)}</strong>${category ? `<br><small>${esc(CATEGORY_LABELS[category] || place.category)}</small>` : ''}`;
@@ -551,6 +679,42 @@ function showMap(place) {
         .openPopup();
     mapMarkers.push(marker);
 
+    setTimeout(() => mapInstance.invalidateSize(), 100);
+}
+
+// Ruta del plan: marcadores numerados + polilínea con las paradas en orden
+function showPlanRoute() {
+    if (!lastPlanStops.length) return;
+    const modal = document.getElementById('map-modal');
+    const title = document.getElementById('modal-title');
+    title.textContent = `Ruta del plan · ${capFirst(lastQuery)}`;
+    openModal(modal);
+
+    const stops = lastPlanStops.filter(stop => stop && stop.place && Number.isFinite(stop.place.lat));
+    const pts = stops.map(stop => [stop.place.lat, stop.place.lng]);
+    if (!pts.length) return;
+
+    ensureMap(pts[0], 14);
+    clearMapLayers();
+    if (pts.length > 1) {
+        mapRouteLayer = L.polyline(pts, {
+            color: '#9f67ff', weight: 4, opacity: 0.9, dashArray: '6 8',
+        }).addTo(mapInstance);
+    }
+    stops.forEach((stop, index) => {
+        const place = stop.place;
+        const icon = L.divIcon({
+            className: 'plan-map-marker',
+            html: `<span>${index + 1}</span>`,
+            iconSize: [26, 26],
+            iconAnchor: [13, 13],
+        });
+        const marker = L.marker([place.lat, place.lng], { icon })
+            .addTo(mapInstance)
+            .bindPopup(`<strong>${esc(capFirst(place.name || ''))}</strong><br><small>${esc(stop.arriveLabel || '')} → ${esc(stop.leaveLabel || '')}</small>`);
+        mapMarkers.push(marker);
+    });
+    mapInstance.fitBounds(L.latLngBounds(pts), { padding: [34, 34] });
     setTimeout(() => mapInstance.invalidateSize(), 100);
 }
 
@@ -637,6 +801,17 @@ async function searchPlaces(query) {
     }
 }
 
+async function runSearch(query) {
+    const results = await searchPlaces(query);
+    if (results.length > 0) {
+        displayRecommendations(results, query);
+        document.getElementById('recommendations')
+            .scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+        hidePlan();
+    }
+}
+
 // ─── Auth ─────────────────────────────────────────────
 async function checkAuthStatus() {
     try {
@@ -645,7 +820,7 @@ async function checkAuthStatus() {
             const user = JSON.parse(decodeURIComponent(urlParams.get('user')));
             updateNavForLoggedInState(user);
             window.history.replaceState({}, document.title, '/');
-            displayRecommendations(defaultPlaces);
+            if (!lastQuery) displayRecommendations(defaultPlaces);
             return;
         }
 
@@ -655,7 +830,7 @@ async function checkAuthStatus() {
 
         if (data.authenticated && data.user) {
             updateNavForLoggedInState(data.user);
-            displayRecommendations(defaultPlaces);
+            if (!lastQuery) displayRecommendations(defaultPlaces);
         } else {
             updateNavForLoggedOutState();
         }
@@ -673,14 +848,7 @@ document.addEventListener('DOMContentLoaded', () => {
         e.preventDefault();
         const query = document.getElementById('search-input').value.trim();
         if (!query) return;
-        const results = await searchPlaces(query);
-        if (results.length > 0) {
-            displayRecommendations(results, query);
-            document.getElementById('recommendations')
-                .scrollIntoView({ behavior: 'smooth', block: 'start' });
-        } else {
-            hidePlan();
-        }
+        await runSearch(query);
     });
 
     // Category filters
@@ -728,9 +896,21 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Deep link compartible: ?city=Oporto&minutes=480&energy=media&mode=public&rhythm=equilibrado&start=09:00&category=historia
+    const initial = readUrlState();
+    syncPlanChips();
+    const startInput = document.getElementById('plan-start');
+    if (startInput) startInput.value = planState.start;
+
     // Plan de día y directorio de ciudades (si la API responde)
     initPlan();
     loadCityDirectory();
+
+    if (initial) {
+        const input = document.getElementById('search-input');
+        if (input) input.value = initial.city;
+        runSearch(initial.city);
+    }
 
     // Expose for nav updates
     window.displayRecommendations = displayRecommendations;

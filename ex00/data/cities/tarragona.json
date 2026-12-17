@@ -1,0 +1,243 @@
+{
+  "cityId": "tarragona",
+  "name": "Tarragona",
+  "center": {
+    "lat": 41.1175,
+    "lng": 1.252778
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q974716",
+      "name": "Catedral Basílica Metropolitana y Primada de Santa Tecla",
+      "cityId": "tarragona",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Catedral Basílica Metropolitana y Primada de Santa Tecla, comúnmente conocida como catedral de Tarragona, es una catedral construida en el estilo gótico temprano, existente en la ciudad…",
+      "lat": 41.1192,
+      "lng": 1.25806,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Tecla_(Tarragona)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra situada en la parte más alta de la ciudad, sobre un lugar que ya ocuparon con anterioridad un templo dedicado al culto imperial romano, una catedral visigótica y una mezquita árabe.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/FP_Tarragona_Cathedral_2026_-_West_Fa%C3%A7ade.jpg/330px-FP_Tarragona_Cathedral_2026_-_West_Fa%C3%A7ade.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Tecla_(Tarragona)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2746482",
+          "name": "Anfiteatro de Tarraco",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2746482",
+      "name": "Anfiteatro de Tarraco",
+      "cityId": "tarragona",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El anfiteatro de Tarraco es un edificio romano construido muy cerca del mar, tras la muralla de la ciudad de Tarraco, capital de la provincia romana Hispania Citerior Tarraconensis.",
+      "lat": 41.11457,
+      "lng": 1.2588,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Anfiteatro_de_Tarraco",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una de las localizaciones del lugar Patrimonio de la Humanidad llamado «Conjunto arqueológico en Tarraco», en concreto con el código 875-007, en España.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/FP_Tarragona_Cathedral_2026_-_Amphitheatre.jpg/330px-FP_Tarragona_Cathedral_2026_-_Amphitheatre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Anfiteatro_de_Tarraco"
+      },
+      "connected": [
+        {
+          "id": "wd:Q974716",
+          "name": "Catedral Basílica Metropolitana y Primada de Santa Tecla",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q3079841",
+          "name": "teatro romano de Tarraco",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q623448",
+      "name": "Acueducto de les Ferreres",
+      "cityId": "tarragona",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El acueducto de Ferreres, también conocido como Puente del Diablo, es una arquería romana que forma parte del acueducto que suministraba agua desde el unas fuentes cercanas y discurría…",
+      "lat": 41.145556,
+      "lng": 1.243889,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Acueducto_de_les_Ferreres",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La arquería está situada en las afueras de la ciudad de Tarragona, cuyo conjunto arqueológico de época romana ha sido designado Patrimonio de la Humanidad por la Unesco debido a su extraordinario estado de conservación. El acueducto fue declarado monumento nacional en 1905, por lo que es bien de interés cultural con…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Les_Ferreres_Aqueduct%2C_built_in_the_1st_century_AD_to_supply_water_to_the_ancient_city_of_Tarraco%2C_Spain_-_52635720275.jpg/330px-Les_Ferreres_Aqueduct%2C_built_in_the_1st_century_AD_to_supply_water_to_the_ancient_city_of_Tarraco%2C_Spain_-_52635720275.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Acueducto_de_les_Ferreres"
+      }
+    },
+    {
+      "id": "wd:Q1053521",
+      "name": "Villa-mausoleo de Centcelles",
+      "cityId": "tarragona",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Villa-mausoleo de Centcelles, está ubicada en el actual término municipal de Constantí, a 7 kilómetros de la ciudad de Tarragona, muy cerca del río Francolí.",
+      "lat": 41.155781,
+      "lng": 1.226134,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Villa-mausoleo_de_Centcelles",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es uno de los monumentos romanos, conservados, más importantes de España, con una cúpula recubierta de mosaicos de excepcional valor. Es una de las localizaciones del Lugar Patrimonio de la Humanidad denominado Conjunto arqueológico de Tarraco, en concreto identificado con el código 875-012.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mausoleu_de_Centcelles.jpg/330px-Mausoleu_de_Centcelles.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Villa-mausoleo_de_Centcelles"
+      }
+    },
+    {
+      "id": "wd:Q3079841",
+      "name": "teatro romano de Tarraco",
+      "cityId": "tarragona",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El teatro romano de Tarraco es un edificio romano ubicado en los alrededores del complejo del foro de la colonia, en la ciudad de Tarraco, capital de la provincia Hispania Citerior…",
+      "lat": 41.1128,
+      "lng": 1.2494,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_romano_de_Tarraco",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una de las localizaciones del lugar Patrimonio de la Humanidad de la Unesco denominado «Conjunto arqueológico de Tarraco», en concreto el que lleva como código de identificación 875-006.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Teatre_Rom%C3%A0_de_Tarragona-4.JPG/330px-Teatre_Rom%C3%A0_de_Tarragona-4.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_romano_de_Tarraco"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2746482",
+          "name": "Anfiteatro de Tarraco",
+          "walkMinutes": 15
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q974716",
+      "wd:Q2746482",
+      "wd:Q623448",
+      "wd:Q1053521",
+      "wd:Q3079841"
+    ],
+    "minutes": [
+      [
+        0,
+        9,
+        9,
+        49,
+        79,
+        9
+      ],
+      [
+        8,
+        0,
+        9,
+        57,
+        87,
+        15
+      ],
+      [
+        9,
+        9,
+        0,
+        57,
+        88,
+        14
+      ],
+      [
+        48,
+        57,
+        57,
+        0,
+        38,
+        56
+      ],
+      [
+        83,
+        92,
+        92,
+        37,
+        0,
+        83
+      ],
+      [
+        11,
+        20,
+        16,
+        59,
+        87,
+        0
+      ]
+    ]
+  }
+}

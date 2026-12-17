@@ -162,6 +162,56 @@ describe('plan de día con Madrid real', () => {
     }
   });
 
+  it('usa la matriz real a pie cuando el contexto trae walkTimes y cae a la estimación si falta', () => {
+    const center = { lat: 40.4168, lng: -3.7038 };
+    const plaza = { lat: 40.415456, lng: -3.707381 };
+    const prado = { lat: 40.413702, lng: -3.693978 };
+    const matrix: (number | null)[][] = [
+      [0, 42, 7],
+      [42, 0, 99],
+      [7, 99, 0],
+    ];
+    const walkTimes = {
+      provider: 'test', checkedAt: '2026-12-17',
+      coords: [center, plaza, prado], minutes: matrix,
+    };
+    const p1 = place({ id: 't:plaza', name: 'Plaza de prueba', lat: plaza.lat, lng: plaza.lng, visitMinutes: [10, 10] });
+    const p2 = place({ id: 't:prado', name: 'Prado de prueba', lat: prado.lat, lng: prado.lng, visitMinutes: [10, 10] });
+    const c = ctx({
+      base: center, walkTimes, availableMinutes: 200,
+      mobility: { mode: 'walk', maxLegMinutes: 120, stepFree: false },
+    });
+    // La función pura sin matriz sigue estimando por distancia
+    expect(travelMinutes(center, plaza, 'walk')).toBeGreaterThan(1);
+    expect(travelMinutes(center, plaza, 'walk')).toBeLessThan(20);
+    const plan = buildDay(c, [p1, p2]);
+    // Elige primero el más cercano (Prado, 7 min desde el centro) y luego Plaza (99 min desde Prado)
+    expect(plan.stops.map(s => s.travelMinutes)).toEqual([7, 99]);
+    // Y un tramo de 99 min no es factible con máximo de 50
+    expect(isFeasible(p2, { ...c, mobility: { mode: 'walk', maxLegMinutes: 50, stepFree: false } }, plaza, 200, 10,
+      (from, to) => (from.lat === plaza.lat && to.lat === prado.lat ? 99 : null))).toBe(false);
+  });
+
+  it('con la matriz real de Madrid el plan sigue siendo válido y respeta la matriz', () => {
+    const raw = (madrid as unknown as { walkTimes: { provider: string; checkedAt: string; minutes: number[][] } }).walkTimes;
+    const realCtx = ctx({
+      walkTimes: {
+        provider: raw.provider, checkedAt: raw.checkedAt,
+        coords: [base, ...places.map(p => ({ lat: p.lat, lng: p.lng }))],
+        minutes: raw.minutes,
+      },
+    });
+    const plan = buildDay(realCtx, places);
+    expect(plan.stops.length).toBeGreaterThanOrEqual(2);
+    const first = plan.stops[0];
+    const idx = places.findIndex(p => p.id === first.place.id) + 1;
+    expect(first.travelMinutes).toBe(raw.minutes[0][idx]);
+    for (const stop of plan.stops) {
+      expect(stop.leaveAt).toBeGreaterThan(stop.arriveAt);
+      expect(stop.arriveAt + stop.visitMinutes).toBe(stop.leaveAt);
+    }
+  });
+
   it('es determinista', () => {
     expect(buildDay(ctx(), places)).toEqual(buildDay(ctx(), places));
   });

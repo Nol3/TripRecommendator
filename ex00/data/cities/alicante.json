@@ -1,0 +1,280 @@
+{
+  "cityId": "alicante",
+  "name": "Alicante",
+  "center": {
+    "lat": 38.345278,
+    "lng": -0.483056
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q429562",
+      "name": "Castillo de Santa Bárbara",
+      "cityId": "alicante",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El castillo de Santa Bárbara es un castillo ubicado en el centro de la ciudad española de Alicante, sobre el monte Benacantil.",
+      "lat": 38.349,
+      "lng": -0.478,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Santa_B%C3%A1rbara",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Castello_de_Santa_B%C3%A0rbara_Alicante.jpg/330px-Castello_de_Santa_B%C3%A0rbara_Alicante.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Santa_B%C3%A1rbara"
+      },
+      "localSignals": [
+        {
+          "text": "Entrada gratuita y una vista espectacular de Alicante. También se puede acceder desde la Playa del Postiguet mediante un ascensor cuyo precio ronda los 2.40€ (jubilados gratis) y que merece la pena pagar si visitamos la ciudad sin ningún medio de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Alicante",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1241471",
+          "name": "Playa del Postiguet",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q3821731",
+          "name": "Museo de Bellas Artes Gravina",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1241471",
+      "name": "Playa del Postiguet",
+      "cityId": "alicante",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "La playa del Postiguet, o simplemente El Postiguet, está situada en la ciudad española de Alicante, en el barrio de Ensanche Diputación, lindando con los barrios de Santa Cruz y de Raval…",
+      "lat": 38.34658,
+      "lng": -0.47588,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Playa_del_Postiguet",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Playa_del_Postiguet_4.jpg/330px-Playa_del_Postiguet_4.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Playa_del_Postiguet"
+      },
+      "localSignals": [
+        {
+          "text": "Aunque no es la mejor playa de Alicante, es la más cercana. Es algo sucia de algas y muy calma",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Alicante",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q429562",
+          "name": "Castillo de Santa Bárbara",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q3821731",
+          "name": "Museo de Bellas Artes Gravina",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3821731",
+      "name": "Museo de Bellas Artes Gravina",
+      "cityId": "alicante",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El museo de Bellas Artes Gravina se sitúa en la ciudad de Alicante .",
+      "lat": 38.345556,
+      "lng": -0.479667,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Bellas_Artes_Gravina",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Ocupa el palacio Gravina, edificio de cuatro plantas construido entre 1748 y 1808 y declarado monumento local de interés histórico-artístico, por lo que es bien de interés cultural con categoría de monumento.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Museu_de_Belles_Arts_d%27Alacant%2C_exterior.JPG/330px-Museu_de_Belles_Arts_d%27Alacant%2C_exterior.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Bellas_Artes_Gravina"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1241471",
+          "name": "Playa del Postiguet",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q429562",
+          "name": "Castillo de Santa Bárbara",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q4977239",
+      "name": "Monasterio de la Santa Faz",
+      "cityId": "alicante",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El monasterio de la Santa Faz, también conocido como monasterio de la Verónica, es un monasterio de monjas Canónigas Regulares Lateranenses de San Agustín de clausura ubicado en la ciudad…",
+      "lat": 38.3895,
+      "lng": -0.442664,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Monasterio_de_la_Santa_Faz_(Alicante)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Monasterio_de_la_Santa_Faz_%28Alicante%29.jpg/330px-Monasterio_de_la_Santa_Faz_%28Alicante%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Monasterio_de_la_Santa_Faz_(Alicante)"
+      },
+      "localSignals": [
+        {
+          "text": "Esta romería, celebrada siempre el siguiente jueves después de Semana Santa,sale desde Alicante y termina en el monasterio de la Santa Faz donde se encuentra un lienzo con la cara de Cristo. Es un evento muy popular, donde participan más de 300 mil…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Alicante",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q9060753",
+      "name": "Playa de la Albufereta",
+      "cityId": "alicante",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "La playa de la Albufereta es una playa de arena oscura y aguas tranquilas.",
+      "lat": 38.362083,
+      "lng": -0.447006,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Playa_de_la_Albufereta",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se sitúa al noroeste de la ciudad de Alicante, en una zona urbana y dispone de servicios a lo largo de la época estival. También hay vertido de aguas pluviales por la desembocadura del barranco del Joncaret.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Alicante_-_Playa_de_la_Albufereta_02.jpg/330px-Alicante_-_Playa_de_la_Albufereta_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Playa_de_la_Albufereta"
+      }
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q429562",
+      "wd:Q1241471",
+      "wd:Q3821731",
+      "wd:Q4977239",
+      "wd:Q9060753"
+    ],
+    "minutes": [
+      [
+        0,
+        19,
+        10,
+        5,
+        83,
+        53
+      ],
+      [
+        17,
+        0,
+        9,
+        12,
+        83,
+        51
+      ],
+      [
+        11,
+        11,
+        0,
+        6,
+        76,
+        43
+      ],
+      [
+        5,
+        15,
+        6,
+        0,
+        82,
+        49
+      ],
+      [
+        83,
+        85,
+        76,
+        80,
+        0,
+        51
+      ],
+      [
+        51,
+        51,
+        41,
+        46,
+        51,
+        0
+      ]
+    ]
+  }
+}

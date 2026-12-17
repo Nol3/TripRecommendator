@@ -42,6 +42,17 @@ module.exports = {
     "sidney": require('./sidney.json'),
     "san-francisco": require('./san-francisco.json'),
     "zaragoza": require('./zaragoza.json'),
-    "santiago-de-compostela": require('./santiago-de-compostela.json')
+    "santiago-de-compostela": require('./santiago-de-compostela.json'),
+    "segovia": require('./segovia.json'),
+    "salamanca": require('./salamanca.json'),
+    "cuenca": require('./cuenca.json'),
+    "cadiz": require('./cadiz.json'),
+    "alicante": require('./alicante.json'),
+    "palma-de-mallorca": require('./palma-de-mallorca.json'),
+    "caceres": require('./caceres.json'),
+    "san-cristobal-de-la-laguna": require('./san-cristobal-de-la-laguna.json'),
+    "ronda": require('./ronda.json'),
+    "tarragona": require('./tarragona.json'),
+    "merida": require('./merida.json')
   },
 };

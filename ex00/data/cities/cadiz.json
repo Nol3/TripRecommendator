@@ -1,0 +1,251 @@
+{
+  "cityId": "cadiz",
+  "name": "Cádiz",
+  "center": {
+    "lat": 36.535,
+    "lng": -6.2975
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q650007",
+      "name": "Catedral de Santa Cruz de Cádiz",
+      "cityId": "cadiz",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Santa y Apostólica Iglesia Catedral de Cádiz es la sede episcopal de la diócesis de Cádiz y Ceuta, en España.",
+      "lat": 36.529,
+      "lng": -6.2952,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_la_Santa_Cruz_(C%C3%A1diz)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es un edificio de estilo barroco y neoclásico. Se empezó a construir en 1722 y se da por terminada el 28 de noviembre de 1838 aunque con obras aún pendientes, como el coro, el presbiterio y las torres. Las crisis económicas provocaron que la catedral tenga un estilo variado, a causa de las invasiones francesas y la…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Catedral_de_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_56.JPG/330px-Catedral_de_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_56.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_la_Santa_Cruz_(C%C3%A1diz)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q11694568",
+          "name": "Museo de Cádiz",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q6464357",
+      "name": "puente de la Constitución de 1812",
+      "cityId": "cadiz",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El puente de la Constitución de 1812 es un puente atirantado que cruza la bahía de Cádiz, dando acceso a Cádiz desde el continente, siendo el tercer acceso a la ciudad, después del enlace…",
+      "lat": 36.524167,
+      "lng": -6.259722,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_la_Constituci%C3%B3n_de_1812",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El puente es la continuación de la autopista del Sur, formando parte integrante de la autovía de Acceso a Cádiz, siendo responsable de esta el Ministerio de Transportes y Movilidad Sostenible. El tablero se reparte entre la autovía de doble calzada y otra calzada reservada para el transporte público.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Puente_de_la_Constituci%C3%B3n_de_1812%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_21-24_HDR.JPG/330px-Puente_de_la_Constituci%C3%B3n_de_1812%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_21-24_HDR.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_la_Constituci%C3%B3n_de_1812"
+      }
+    },
+    {
+      "id": "wd:Q11694568",
+      "name": "Museo de Cádiz",
+      "cityId": "cadiz",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Museo de Cádiz está situado en la plaza de Mina de la ciudad de Cádiz .",
+      "lat": 36.535378,
+      "lng": -6.296529,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_C%C3%A1diz",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Conoció distintas sedes a lo largo de su historia, como el callejón del Tinte o el paseo de Canalejas, estableciéndose en su sede actual en 1935.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Museo_de_C%C3%A1diz_%2831513249300%29.jpg/330px-Museo_de_C%C3%A1diz_%2831513249300%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_C%C3%A1diz"
+      },
+      "connected": [
+        {
+          "id": "wd:Q650007",
+          "name": "Catedral de Santa Cruz de Cádiz",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5050414",
+      "name": "Castillo de San Sebastián",
+      "cityId": "cadiz",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El castillo de San Sebastián es una fortaleza de la ciudad española de Cádiz, ubicada en uno de los extremos de la playa de La Caleta, sobre un pequeño islote.",
+      "lat": 36.528245,
+      "lng": -6.315978,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_San_Sebasti%C3%A1n_(C%C3%A1diz)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En su interior se encuentra un Laboratorio de Investigación Marina de la Universidad de Cádiz.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Castillo_de_San_Sebastian%2C_Cadiz_-_52343613292.jpg/330px-Castillo_de_San_Sebastian%2C_Cadiz_-_52343613292.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_San_Sebasti%C3%A1n_(C%C3%A1diz)"
+      },
+      "localSignals": [
+        {
+          "text": "Visita gratuita hasta media hora después de la caída del sol",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/C%C3%A1diz",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q24022072",
+      "name": "Playa de La Caleta",
+      "cityId": "cadiz",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "La Caleta es una playa situada en el centro histórico de la ciudad de Cádiz.",
+      "lat": 36.53128,
+      "lng": -6.30585,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Playa_de_La_Caleta_(C%C3%A1diz)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue puerto natural en el que fondearon barcos de fenicios, cartagineses y romanos junto al canal que separaba el archipiélago de las islas que conformaban Cádiz entonces.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Playa_de_la_Caleta%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_53.JPG/330px-Playa_de_la_Caleta%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_53.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Playa_de_La_Caleta_(C%C3%A1diz)"
+      },
+      "localSignals": [
+        {
+          "text": "Playa de la Caleta: la más mítica de Cádiz. Las mejores puestas de sol del Sur. Es muy interesante su antiguo balneario, y por supuesto que no se les olvide la foto junto al Ficus centenario situado enfrente de la playa de la Caleta",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/C%C3%A1diz",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q650007",
+      "wd:Q6464357",
+      "wd:Q11694568",
+      "wd:Q5050414",
+      "wd:Q24022072"
+    ],
+    "minutes": [
+      [
+        0,
+        10,
+        null,
+        2,
+        27,
+        15
+      ],
+      [
+        11,
+        0,
+        null,
+        11,
+        26,
+        16
+      ],
+      [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null
+      ],
+      [
+        2,
+        11,
+        null,
+        0,
+        28,
+        17
+      ],
+      [
+        28,
+        27,
+        null,
+        29,
+        0,
+        17
+      ],
+      [
+        16,
+        17,
+        null,
+        18,
+        18,
+        0
+      ]
+    ]
+  }
+}

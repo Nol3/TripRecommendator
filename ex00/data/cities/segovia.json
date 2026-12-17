@@ -1,0 +1,285 @@
+{
+  "cityId": "segovia",
+  "name": "Segovia",
+  "center": {
+    "lat": 40.948056,
+    "lng": -4.118333
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q244947",
+      "name": "Acueducto de Segovia",
+      "cityId": "segovia",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El Acueducto de Segovia es un acueducto que llevaba agua a la ciudad española de Segovia hasta 1973.",
+      "lat": 40.947889,
+      "lng": -4.117806,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Acueducto_de_Segovia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Su construcción data de principios del siglo II d. C., a finales del reinado del emperador Trajano o principios del de Adriano, durante el imperio romano. La parte más visible, y por lo tanto famosa, es la arquería que cruza la plaza del Azoguejo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Aqueduct_of_Segovia_02.jpg/330px-Aqueduct_of_Segovia_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Acueducto_de_Segovia"
+      },
+      "localSignals": [
+        {
+          "text": "Uno de los acueductos mejor conservados del Imperio Romano. Construido a finales del s.I o principios del s. II d.C",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Segovia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q7085486",
+          "name": "Convento del Corpus Christi",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q1499912",
+          "name": "Catedral de Santa María de Segovia",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1499912",
+      "name": "Catedral de Santa María de Segovia",
+      "cityId": "segovia",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Santa Iglesia Catedral de Nuestra Señora de la Asunción y de San Frutos de Segovia, conocida como la Dama de las Catedrales por sus dimensiones y su elegancia,[cita requerida] es una…",
+      "lat": 40.950181,
+      "lng": -4.125623,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Segovia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La catedral de Segovia es una de las catedrales góticas más tardías de España y de Europa, erigida en pleno siglo XVI (1525-1577), cuando en la mayor parte de Europa se difundía la arquitectura renacentista.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/La-catedral-de-Segovia-desde-el-aire.jpg/330px-La-catedral-de-Segovia-desde-el-aire.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Segovia"
+      },
+      "connected": [
+        {
+          "id": "wd:Q7085486",
+          "name": "Convento del Corpus Christi",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q557337",
+          "name": "Real Alcázar de Segovia",
+          "walkMinutes": 12
+        },
+        {
+          "id": "wd:Q244947",
+          "name": "Acueducto de Segovia",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q557337",
+      "name": "Real Alcázar de Segovia",
+      "cityId": "segovia",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Real Alcázar de Segovia, que data de principios del siglo XII, es uno de los castillos medievales más famosos del mundo y uno de los monumentos más visitados de España.",
+      "lat": 40.9525,
+      "lng": -4.1325,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Segovia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En su milenaria existencia, el Alcázar ha sido castro romano, fortaleza medieval, palacio real, custodio del tesoro real, prisión de estado, colegio de artillería y archivo general militar. Su imponente perfil se levanta, majestuoso, sobre el valle del Eresma y es símbolo de la ciudad vieja de Segovia, declarada…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg/330px-Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Segovia"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1499912",
+          "name": "Catedral de Santa María de Segovia",
+          "walkMinutes": 12
+        },
+        {
+          "id": "wd:Q7085486",
+          "name": "Convento del Corpus Christi",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1972987",
+      "name": "Palacio Real de Riofrío",
+      "cityId": "segovia",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Palacio Real de Riofrío es una de las residencias de la familia real española, gestionada por el organismo Patrimonio Nacional, que administra los bienes del Estado al servicio de la…",
+      "lat": 40.873611,
+      "lng": -4.150833,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Real_de_Riofr%C3%ADo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra en Riofrío, un enclave del término municipal de Real Sitio de San Ildefonso, en Segovia, a 11 kilómetros de la localidad de San Ildefonso. Se encuentra próximo a las localidades de Navas de Riofrío y La Losa.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Palacio_de_Riofr%C3%ADo_1.jpg/330px-Palacio_de_Riofr%C3%ADo_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Real_de_Riofr%C3%ADo"
+      }
+    },
+    {
+      "id": "wd:Q7085486",
+      "name": "Convento del Corpus Christi",
+      "cityId": "segovia",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Antigua Sinagoga Mayor de Segovia fue un edificio religioso de Segovia, España.",
+      "lat": 40.949417,
+      "lng": -4.123722,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Convento_del_Corpus_Christi_(Segovia)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La construcción de la antigua sinagoga principal tuvo lugar a mediados del siglo XIV. A partir del siglo XV, fue confiscado por las autoridades y convertido en un convento de monjas de la orden de Santa Clara en 1419. El edificio fue completamente destruido por el fuego en 1899, y luego reconstruido.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Old_main_synagogue_Segovia10.JPG/330px-Old_main_synagogue_Segovia10.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Convento_del_Corpus_Christi_(Segovia)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1499912",
+          "name": "Catedral de Santa María de Segovia",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q244947",
+          "name": "Acueducto de Segovia",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q557337",
+          "name": "Real Alcázar de Segovia",
+          "walkMinutes": 15
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q244947",
+      "wd:Q1499912",
+      "wd:Q557337",
+      "wd:Q1972987",
+      "wd:Q7085486"
+    ],
+    "minutes": [
+      [
+        0,
+        1,
+        11,
+        21,
+        134,
+        9
+      ],
+      [
+        2,
+        0,
+        10,
+        22,
+        133,
+        8
+      ],
+      [
+        9,
+        9,
+        0,
+        11,
+        141,
+        2
+      ],
+      [
+        22,
+        22,
+        13,
+        0,
+        151,
+        21
+      ],
+      [
+        126,
+        125,
+        134,
+        141,
+        0,
+        132
+      ],
+      [
+        7,
+        6,
+        3,
+        19,
+        139,
+        0
+      ]
+    ]
+  }
+}

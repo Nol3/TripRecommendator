@@ -1,0 +1,341 @@
+{
+  "cityId": "ronda",
+  "name": "Ronda",
+  "center": {
+    "lat": 36.737222,
+    "lng": -5.164722
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2004707",
+      "name": "puente Nuevo",
+      "cityId": "ronda",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El puente Nuevo es el monumento más emblemático de la ciudad de Ronda.",
+      "lat": 36.740633,
+      "lng": -5.165853,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Nuevo_(Ronda)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Construido entre 1751-1793, con una altura de 98 metros. Une las zonas histórica y moderna de la ciudad salvando el tajo de Ronda, una garganta excavada por el río Guadalevín.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%22Puente_Nuevo%22_de_Ronda.jpg/330px-%22Puente_Nuevo%22_de_Ronda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Nuevo_(Ronda)"
+      },
+      "localSignals": [
+        {
+          "text": "Este gran e increíble puente sobre el desfiladero del Tajo, terminado en 1793, es la principal atracción de Ronda. El puente mide 70 m de largo y 98 m de alto, lo que equivale a un edificio de 30 plantas, y conecta el barrio de La Ciudad con el Mercadillo.…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Ronda",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q97633149",
+          "name": "Real Maestranza de Ronda",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q2002728",
+          "name": "puente Viejo",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q6058120",
+          "name": "Palacio de Mondragón",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q97633149",
+      "name": "Real Maestranza de Ronda",
+      "cityId": "ronda",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La plaza de toros de Ronda es un edificio histórico de la ciudad de Ronda , declarada bien de interés cultural en su categoría de monumento, y que es propiedad de la Real Maestranza de…",
+      "lat": 36.742367,
+      "lng": -5.167066,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Ronda",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El edificio inicia sus obras en 1780 y tras una suspensión temporal de las obras, se concluye en 1785, bajo el proyecto del arquitecto Martín de Aldehuela; siendo considerada como una de las más antiguas de España.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/PlazaDeTorosDeRonda.jpg/330px-PlazaDeTorosDeRonda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Ronda"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2004707",
+          "name": "puente Nuevo",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q2002728",
+          "name": "puente Viejo",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q6058120",
+          "name": "Palacio de Mondragón",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q6058120",
+      "name": "Palacio de Mondragón",
+      "cityId": "ronda",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El palacio de Mondragón, también conocido como palacio del marqués de Villasierra, es un edificio mudéjar-renacentista situado en el casco antiguo de la ciudad de Ronda, España.",
+      "lat": 36.737763,
+      "lng": -5.166762,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Mondrag%C3%B3n",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Palacio_de_Mondragon_-_Plaza_Mondrag%C3%B3n%2C_Ronda_%2814661139774%29.jpg/330px-Palacio_de_Mondragon_-_Plaza_Mondrag%C3%B3n%2C_Ronda_%2814661139774%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Mondrag%C3%B3n"
+      },
+      "localSignals": [
+        {
+          "text": "Un antiguo palacio árabe con hermosos patios, una terraza y unas vistas fantásticas. Hoy alberga un pequeño museo dedicado a la historia de la ciudad",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Ronda",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2004707",
+          "name": "puente Nuevo",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q2002728",
+          "name": "puente Viejo",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q6091748",
+          "name": "Puerta de Almocábar",
+          "walkMinutes": 7
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2002728",
+      "name": "puente Viejo",
+      "cityId": "ronda",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El puente Viejo de Ronda se encuentra en la ciudad homónima.",
+      "lat": 36.739722,
+      "lng": -5.163303,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Viejo_(Ronda)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Hasta la construcción del Puente Nuevo, en el siglo XVIII, fue llamado La Puente Nueva; a partir de ahí empezó a denominarse \"Puente Viejo\". Ponía en comunicación a la ciudad con el incipiente barrio del Mercadillo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ronda_Puente_Viejo_1.jpg/330px-Ronda_Puente_Viejo_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Viejo_(Ronda)"
+      },
+      "localSignals": [
+        {
+          "text": "Este pequeño puente servía para cruzar el Tajo antes de que se construyera el nuevo, más grande",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Ronda",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2004707",
+          "name": "puente Nuevo",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q6058120",
+          "name": "Palacio de Mondragón",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q97633149",
+          "name": "Real Maestranza de Ronda",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q6091748",
+      "name": "Puerta de Almocábar",
+      "cityId": "ronda",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La puerta del Almocábar se encuentra ubicada en la parte sur de Ronda conectada con el casco histórico.",
+      "lat": 36.734575,
+      "lng": -5.164624,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puerta_del_Almoc%C3%A1bar",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se construyó en el siglo XIII y fue modificada en tiempos de Carlos V. Se compone de tres puertas sucesivas además de dos torres semicirculares laterales. Estas sirvieron de alojamiento para la guardia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Puerta_de_Carlos_V_y_puerta_del_Almoc%C3%A1bar.JPG/330px-Puerta_de_Carlos_V_y_puerta_del_Almoc%C3%A1bar.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puerta_del_Almoc%C3%A1bar"
+      },
+      "localSignals": [
+        {
+          "text": "La principal puerta árabe de Ronda separa La Ciudad del Barrio de San Francisco. Hay un par de escaleras que conducen a la parte superior de la muralla y a las torres de vigilancia, que ofrecen excelentes vistas de los alrededores",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Ronda",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q6058120",
+          "name": "Palacio de Mondragón",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q2002728",
+          "name": "puente Viejo",
+          "walkMinutes": 11
+        },
+        {
+          "id": "wd:Q2004707",
+          "name": "puente Nuevo",
+          "walkMinutes": 13
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q2004707",
+      "wd:Q97633149",
+      "wd:Q6058120",
+      "wd:Q2002728",
+      "wd:Q6091748"
+    ],
+    "minutes": [
+      [
+        0,
+        5,
+        8,
+        4,
+        6,
+        4
+      ],
+      [
+        6,
+        0,
+        3,
+        6,
+        6,
+        10
+      ],
+      [
+        9,
+        3,
+        0,
+        9,
+        8,
+        13
+      ],
+      [
+        4,
+        5,
+        8,
+        0,
+        8,
+        6
+      ],
+      [
+        6,
+        7,
+        10,
+        10,
+        0,
+        11
+      ],
+      [
+        5,
+        10,
+        13,
+        8,
+        9,
+        0
+      ]
+    ]
+  }
+}

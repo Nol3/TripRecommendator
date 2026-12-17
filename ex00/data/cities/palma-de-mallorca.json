@@ -1,0 +1,251 @@
+{
+  "cityId": "palma-de-mallorca",
+  "name": "Palma de Mallorca",
+  "center": {
+    "lat": 39.566667,
+    "lng": 2.649722
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1298819",
+      "name": "Catedral de Santa María de Palma de Mallorca",
+      "cityId": "palma-de-mallorca",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral-basílica de Santa María en Palma, también llamada catedral de Mallorca, es el principal edificio religioso de la isla de Mallorca.",
+      "lat": 39.5675,
+      "lng": 2.648056,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Palma_de_Mallorca",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En mallorquín, se la conoce como La Seu. Consiste en un templo de estilo gótico levantino construido a la orilla de la bahía de Palma. Se asoma al mar sobre las murallas romanas y renacentistas que protegían a la ciudad, siendo la única catedral gótica que cumple con esta peculiaridad. Consiste también en la sede de…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kathedrale_von_Palma_II.jpg/330px-Kathedrale_von_Palma_II.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Palma_de_Mallorca"
+      },
+      "connected": [
+        {
+          "id": "wd:Q3176377",
+          "name": "Palacio Real de la Almudaina",
+          "walkMinutes": 1
+        }
+      ]
+    },
+    {
+      "id": "wd:Q261707",
+      "name": "Castillo de Bellver",
+      "cityId": "palma-de-mallorca",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El castillo de Bellver es una fortificación de estilo gótico situada a unos tres kilómetros de la ciudad española de Palma de Mallorca, en Baleares.",
+      "lat": 39.56375,
+      "lng": 2.619339,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Bellver",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construido a principios del siglo XIV por orden del rey Jaime II de Mallorca. Se encuentra sobre un monte de 112 metros sobre el nivel del mar, en una zona rodeada de bosque, desde donde se puede contemplar la ciudad, el puerto, la sierra de Tramontana y el Llano de Mallorca; de hecho, su nombre viene del catalán…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Castillo_de_Bellver.jpg/330px-Castillo_de_Bellver.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Bellver"
+      }
+    },
+    {
+      "id": "wd:Q3176377",
+      "name": "Palacio Real de la Almudaina",
+      "cityId": "palma-de-mallorca",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Palacio Real de la Almudaina es el palacio real o alcázar real de la ciudad de Palma de Mallorca, en España, y una de las residencias de la familia real española, gestionada por el…",
+      "lat": 39.5675,
+      "lng": 2.64722,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Real_de_la_Almudaina",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Recoge en sus muros la historia de las islas desde los asentamientos megalíticos.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Almudaina_catedral.jpg/330px-Almudaina_catedral.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Real_de_la_Almudaina"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1298819",
+          "name": "Catedral de Santa María de Palma de Mallorca",
+          "walkMinutes": 1
+        }
+      ]
+    },
+    {
+      "id": "wd:Q510498",
+      "name": "plaza de toros de Palma de Mallorca",
+      "cityId": "palma-de-mallorca",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La plaza de toros de Palma de Mallorca, conocida popularmente como Coliseo balear,, es una plaza de toros de Palma de Mallorca.",
+      "lat": 39.583611,
+      "lng": 2.658333,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Palma_de_Mallorca",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada en la Avenida Gaspar Bennassar del barrio homónimo en el Distrito Norte de la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Panor%C3%A1mica_de_los_tendidos_de_la_plaza_de_toros_de_Palma_de_Mallorca.jpg/330px-Panor%C3%A1mica_de_los_tendidos_de_la_plaza_de_toros_de_Palma_de_Mallorca.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Palma_de_Mallorca"
+      },
+      "localSignals": [
+        {
+          "text": "Plaza de Toros: ubicada en la Avinguda de Gaspar Bennazar. Si no te gusta la crueldad animal, echa un vistazo a la arena. Está abierto cuando no hay eventos. Es una estructura bastante impresionante",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Palma_de_Mallorca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5412136",
+      "name": "Ciudad Jardín",
+      "cityId": "palma-de-mallorca",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "Ciudad Jardín es una playa situada en el distrito Playa de Palma de la ciudad de Palma de Mallorca.",
+      "lat": 39.5525,
+      "lng": 2.689167,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ciudad_Jard%C3%ADn_(Palma_de_Mallorca)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se enclava en la zona central de la bahía de Palma, a escasos kilómetros del centro de la ciudad. Mide 450 metros de longitud por 35 metros de ancho. Su ocupación es elevada, sobre todo durante los meses de julio y agosto. En 2008 la playa fue galardonada con la bandera azul por su limpieza y por poseer acceso para…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Platja_de_Ciutat_Jard%C3%AD.JPG/330px-Platja_de_Ciutat_Jard%C3%AD.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Ciudad_Jard%C3%ADn_(Palma_de_Mallorca)"
+      },
+      "localSignals": [
+        {
+          "text": "Ciudad Jardín: es una playa de arena blanca, de 450 m de largo y 45 m de ancho, protegida del mal tiempo por una serie de muelles. Esta playa tiene oleaje moderado y está ubicada en la zona residencial de Ciudad Jardín, un barrio agradable que está rodeado…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Palma_de_Mallorca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q1298819",
+      "wd:Q261707",
+      "wd:Q3176377",
+      "wd:Q510498",
+      "wd:Q5412136"
+    ],
+    "minutes": [
+      [
+        0,
+        4,
+        50,
+        4,
+        35,
+        49
+      ],
+      [
+        4,
+        0,
+        48,
+        1,
+        29,
+        53
+      ],
+      [
+        45,
+        42,
+        0,
+        42,
+        61,
+        93
+      ],
+      [
+        4,
+        1,
+        48,
+        0,
+        28,
+        53
+      ],
+      [
+        36,
+        29,
+        65,
+        29,
+        0,
+        65
+      ],
+      [
+        50,
+        53,
+        98,
+        53,
+        67,
+        0
+      ]
+    ]
+  }
+}

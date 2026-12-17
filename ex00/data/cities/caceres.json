@@ -1,0 +1,284 @@
+{
+  "cityId": "caceres",
+  "name": "Cáceres",
+  "center": {
+    "lat": 39.473056,
+    "lng": -6.371111
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2942653",
+      "name": "Concatedral de Santa María de Cáceres",
+      "cityId": "caceres",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Santa Iglesia Concatedral de Santa María, más conocida como la concatedral de Santa María de Cáceres, es el más importante templo cristiano de la ciudad española de Cáceres.",
+      "lat": 39.4747,
+      "lng": -6.36998,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Concatedral_de_Santa_Mar%C3%ADa_(C%C3%A1ceres)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El edificio fue construido en la época medieval como una de las cuatro iglesias parroquiales de la villa histórica. Desde 1957 pasó a ser la concatedral de la diócesis católica de Coria-Cáceres, compartiendo desde entonces la sede episcopal con la catedral de Coria.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/C%C3%A1ceres_Co-Cathedral_2023_-_West_fa%C3%A7ade.jpg/330px-C%C3%A1ceres_Co-Cathedral_2023_-_West_fa%C3%A7ade.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Concatedral_de_Santa_Mar%C3%ADa_(C%C3%A1ceres)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q5666264",
+          "name": "Palacio de los Golfines de Abajo",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q6079690",
+          "name": "Plaza Mayor de Cáceres",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q18176780",
+          "name": "plaza de toros de Cáceres",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q6079690",
+      "name": "Plaza Mayor de Cáceres",
+      "cityId": "caceres",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Plaza Mayor es un barrio y espacio público monumental de Cáceres, punto principal de entrada a la ciudad monumental.",
+      "lat": 39.475091,
+      "lng": -6.371542,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_C%C3%A1ceres",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Plaza_mayor_de_C%C3%A1ceres.jpg/330px-Plaza_mayor_de_C%C3%A1ceres.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_C%C3%A1ceres"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2942653",
+          "name": "Concatedral de Santa María de Cáceres",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q5666264",
+          "name": "Palacio de los Golfines de Abajo",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q18176780",
+          "name": "plaza de toros de Cáceres",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5666264",
+      "name": "Palacio de los Golfines de Abajo",
+      "cityId": "caceres",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El palacio de los Golfines de Abajo es un edificio situado en el recinto monumental de la ciudad de Cáceres, España.",
+      "lat": 39.474028,
+      "lng": -6.369958,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_los_Golfines_de_Abajo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construido por la rama de los Golfín que se instaló en la ciudad inmediatamente tras su reconquista.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Caceres_ventana_palacio_de_los_Golfines_de_Abajo.jpg/330px-Caceres_ventana_palacio_de_los_Golfines_de_Abajo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_los_Golfines_de_Abajo"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2942653",
+          "name": "Concatedral de Santa María de Cáceres",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q6079690",
+          "name": "Plaza Mayor de Cáceres",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q18176780",
+      "name": "plaza de toros de Cáceres",
+      "cityId": "caceres",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La plaza de toros de Cáceres, también conocida como Era de los Mártires, es un inmueble histórico de la ciudad de Cáceres , donde se celebran corridas de toros y también otros espectáculos…",
+      "lat": 39.480286,
+      "lng": -6.375611,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_C%C3%A1ceres",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El edificio fue construido entre 1844 y 1846 por el arquitecto Secundino Pelilla.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/C%C3%A1ceres_-_Plaza_de_toros_-_DSC_2007_W.jpg/330px-C%C3%A1ceres_-_Plaza_de_toros_-_DSC_2007_W.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_C%C3%A1ceres"
+      },
+      "localSignals": [
+        {
+          "text": "Plaza de toros: declarada bien de interés cultural data del año 1846",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/C%C3%A1ceres",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q6079690",
+          "name": "Plaza Mayor de Cáceres",
+          "walkMinutes": 13
+        },
+        {
+          "id": "wd:Q2942653",
+          "name": "Concatedral de Santa María de Cáceres",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3813753",
+      "name": "Cueva de Maltravieso",
+      "cityId": "caceres",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La cueva de Maltravieso es una cueva situada en la ciudad de Cáceres, España, concretamente en la avenida de Cervantes, y curiosamente hoy integrada en el casco urbano de esta localidad…",
+      "lat": 39.457449,
+      "lng": -6.370893,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Cueva_de_Maltravieso",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue ocupada por el hombre en distintos momentos de la Prehistoria. Se encuentra en el área caliza del sur de la capital cacereña, conocida popularmente como El Calerizo. Otras cuevas próximas son las de El Conejar y Santa Ana.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EntradaMaltravieso.JPG/330px-EntradaMaltravieso.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Cueva_de_Maltravieso"
+      }
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q2942653",
+      "wd:Q6079690",
+      "wd:Q5666264",
+      "wd:Q18176780",
+      "wd:Q3813753"
+    ],
+    "minutes": [
+      [
+        0,
+        3,
+        6,
+        2,
+        22,
+        30
+      ],
+      [
+        7,
+        0,
+        17,
+        4,
+        25,
+        32
+      ],
+      [
+        6,
+        3,
+        0,
+        6,
+        11,
+        34
+      ],
+      [
+        3,
+        3,
+        8,
+        0,
+        18,
+        31
+      ],
+      [
+        16,
+        13,
+        11,
+        16,
+        0,
+        40
+      ],
+      [
+        31,
+        35,
+        33,
+        33,
+        40,
+        0
+      ]
+    ]
+  }
+}

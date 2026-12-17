@@ -1,0 +1,253 @@
+{
+  "cityId": "merida",
+  "name": "Mérida",
+  "center": {
+    "lat": 38.915833,
+    "lng": -6.333333
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1583842",
+      "name": "Augusta Emerita",
+      "cityId": "merida",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Colonia Iulia Augusta Emerita fue una antigua ciudad romana fundada en el año 25 a.",
+      "lat": 38.91667,
+      "lng": -6.33333,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Augusta_Emerita",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "C. por el legado Publio Carisio por orden de Augusto para asentar a los soldados licenciados (eméritos) de las legiones X Gemina y V Alaudae que habían combatido en las guerras cántabras. Desde ca. 15 a. C. fue la capital de la nueva provincia hispana de Lusitania, y, desde fines del siglo III, la capital de la…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Iberian_Peninsula_location_map.svg/langes-330px-Iberian_Peninsula_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Augusta_Emerita"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2360379",
+          "name": "Anfiteatro de Mérida",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q2700544",
+          "name": "teatro romano de Mérida",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2700544",
+      "name": "teatro romano de Mérida",
+      "cityId": "merida",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El teatro romano de Mérida es un teatro histórico levantado por la Antigua Roma en la colonia Augusta Emerita, actual Mérida .",
+      "lat": 38.915363,
+      "lng": -6.338661,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_romano_de_M%C3%A9rida",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Su creación fue promovida por el cónsul Marco Vipsanio Agripa y, según una fecha inscrita en el propio teatro, su inauguración se produjo hacia los años 16-15 a. C. «Príncipe entre los monumentos emeritenses», como lo denominó el arquitecto José Menéndez-Pidal, el teatro es Patrimonio de la Humanidad por la Unesco…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg/330px-Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_romano_de_M%C3%A9rida"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2360379",
+          "name": "Anfiteatro de Mérida",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q1583842",
+          "name": "Augusta Emerita",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q588535",
+      "name": "Puente Romano de Mérida",
+      "cityId": "merida",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El puente romano de la ciudad de Mérida es una obra de ingeniería civil que cruza el río Guadiana.",
+      "lat": 38.91306,
+      "lng": -6.35083,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_romano_de_M%C3%A9rida",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Construido por el Imperio Romano a finales del siglo I a. C., la obra se elevaba en la antigüedad sobre el río a lo largo de dos tramos separados por un tajamar. Hoy en día, el puente tiene una longitud de 790 m y descansa sobre sesenta arcos, de los cuales tres permanecieron ocultos hasta finales de los años 1990,…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Roman_Bridge_of_M%C3%A9rida_2023.jpg/330px-Roman_Bridge_of_M%C3%A9rida_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_romano_de_M%C3%A9rida"
+      }
+    },
+    {
+      "id": "wd:Q3774528",
+      "name": "Acueducto de los Milagros",
+      "cityId": "merida",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El acueducto de los Milagros es una construcción de ingeniería civil para el transporte de agua para abastecer a la ciudad romana de Emérita Augusta, actual ciudad de Mérida.",
+      "lat": 38.924444,
+      "lng": -6.348056,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Acueducto_de_los_Milagros",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Emerita Augusta fue la capital de la provincia Lusitania en el Imperio Romano en el siglo I, perdurando su uso durante varios siglos.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/El_acueducto_de_Los_Milagros.jpg/330px-El_acueducto_de_Los_Milagros.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Acueducto_de_los_Milagros"
+      }
+    },
+    {
+      "id": "wd:Q2360379",
+      "name": "Anfiteatro de Mérida",
+      "cityId": "merida",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El anfiteatro de Mérida es un antiguo recinto para espectáculos de luchas de gladiadores que fue construido por el imperio romano en la colonia de Augusta Emerita, actual Mérida , a finales…",
+      "lat": 38.916194,
+      "lng": -6.337722,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Anfiteatro_de_M%C3%A9rida",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "C.. Su construcción se planificó junto a la del adyacente y famoso teatro romano, con el que conformaba la gran área pública de espectáculos de la capital de la Lusitania. Fue abandonado hacia el siglo IV d. C. y hasta principios del siglo XX permaneció parcialmente enterrado.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/VR_Merida_02-Amphitheatre.jpg/330px-VR_Merida_02-Amphitheatre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Anfiteatro_de_M%C3%A9rida"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2700544",
+          "name": "teatro romano de Mérida",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q1583842",
+          "name": "Augusta Emerita",
+          "walkMinutes": 7
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q1583842",
+      "wd:Q2700544",
+      "wd:Q588535",
+      "wd:Q3774528",
+      "wd:Q2360379"
+    ],
+    "minutes": [
+      [
+        0,
+        2,
+        10,
+        22,
+        26,
+        11
+      ],
+      [
+        3,
+        0,
+        11,
+        22,
+        26,
+        11
+      ],
+      [
+        11,
+        11,
+        0,
+        17,
+        23,
+        3
+      ],
+      [
+        23,
+        23,
+        18,
+        0,
+        21,
+        19
+      ],
+      [
+        28,
+        27,
+        24,
+        21,
+        0,
+        24
+      ],
+      [
+        11,
+        11,
+        2,
+        17,
+        23,
+        0
+      ]
+    ]
+  }
+}

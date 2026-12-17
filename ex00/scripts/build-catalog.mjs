@@ -79,6 +79,18 @@ const NEW_CITIES = [
   { slug: 'san-francisco', name: 'San Francisco',       qid: 'Q62',     wv: 'San Francisco' },
   { slug: 'zaragoza',      name: 'Zaragoza',            qid: 'Q10305',  wv: 'Zaragoza' },
   { slug: 'santiago-de-compostela', name: 'Santiago de Compostela', qid: 'Q14314', wv: 'Santiago de Compostela' },
+  // Ampliación (11 ciudades españolas verificadas: QID + página en Wikivoyage ES)
+  { slug: 'segovia', name: 'Segovia', qid: 'Q15684', wv: 'Segovia' },
+  { slug: 'salamanca', name: 'Salamanca', qid: 'Q15695', wv: 'Salamanca' },
+  { slug: 'cuenca', name: 'Cuenca', qid: 'Q15098', wv: 'Cuenca' },
+  { slug: 'cadiz', name: 'Cádiz', qid: 'Q15682', wv: 'Cádiz' },
+  { slug: 'alicante', name: 'Alicante', qid: 'Q11959', wv: 'Alicante' },
+  { slug: 'palma-de-mallorca', name: 'Palma de Mallorca', qid: 'Q8826', wv: 'Palma de Mallorca' },
+  { slug: 'caceres', name: 'Cáceres', qid: 'Q15678', wv: 'Cáceres' },
+  { slug: 'san-cristobal-de-la-laguna', name: 'San Cristóbal de La Laguna', qid: 'Q54898', wv: 'San Cristóbal de La Laguna' },
+  { slug: 'ronda', name: 'Ronda', qid: 'Q13153', wv: 'Ronda' },
+  { slug: 'tarragona', name: 'Tarragona', qid: 'Q15088', wv: 'Tarragona' },
+  { slug: 'merida', name: 'Mérida', qid: 'Q14323', wv: 'Mérida (España)' },
 ];
 
 // Objetivo verificado por lugar original (elegido a mano tras revisar búsquedas)
@@ -171,6 +183,12 @@ const MAIN_QIDS = {
   singapur: ['Q630135', 'Q3046409'],
   viena: ['Q131330', 'Q5943'],
   zaragoza: ['Q810684', 'Q1354033', 'Q2196869'],
+  // Ampliación española: principales curados donde la automática fallaba
+  caceres: ['Q6079690', 'Q5666264', 'Q2942653'],            // Plaza Mayor, Palacio Golfines, Concatedral
+  'palma-de-mallorca': ['Q261707', 'Q1298819', 'Q3176377'], // Bellver, Catedral, Almudaina
+  ronda: ['Q97633149', 'Q2004707', 'Q6058120'],             // Plaza de Toros, Puente Nuevo, Palacio Mondragón
+  'san-cristobal-de-la-laguna': ['Q34562', 'Q1024943', 'Q6080385'], // Catedral, Concepción, Plaza del Adelantado
+  segovia: ['Q244947', 'Q557337', 'Q1499912'],              // Acueducto, Alcázar, Catedral
 };
 
 // Nichos elegidos a mano cuando la selección automática no daba una buena joya local
@@ -810,6 +828,54 @@ async function verifyPlace(place, cityKey) {
   };
 }
 
+// ─── Tiempos a pie reales (Valhalla peatonal FOSSGIS), matriz precalculada ──
+// Una sola petición matrix 6×6 por ciudad (centro + 5 lugares). Se ejecuta en una
+// pasada secuencial con pausa para respetar el servicio público; si falla, el motor
+// usa su estimación por distancia. Resultado cacheado por CATALOG_CACHE_DIR.
+const VALHALLA_MATRIX = 'https://valhalla1.openstreetmap.de/sources_to_targets';
+const WALK_PROVIDER = 'valhalla-pedestrian';
+
+async function buildWalkTimes(center, places) {
+  if (process.env.CATALOG_SKIP_WALKTIMES === '1') return null;
+  const pts = [center, ...places.map(p => ({ lat: p.lat, lng: p.lng }))];
+  const n = pts.length;
+  const body = JSON.stringify({
+    sources: pts.map(p => ({ lat: p.lat, lon: p.lng })),
+    targets: pts.map(p => ({ lat: p.lat, lon: p.lng })),
+    costing: 'pedestrian',
+    units: 'kilometers',
+  });
+  try {
+    const data = await getJson(VALHALLA_MATRIX, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body,
+      timeout: 25000,
+    }, 2);
+    const table = data?.sources_to_targets;
+    if (!Array.isArray(table) || table.length !== n) throw new Error('matriz incompleta');
+    const minutes = Array.from({ length: n }, () => Array.from({ length: n }, () => null));
+    let ok = 0;
+    let total = 0;
+    for (let i = 0; i < n; i++) {
+      for (let j = 0; j < n; j++) {
+        if (i === j) { minutes[i][j] = 0; continue; }
+        total++;
+        const sec = table[i]?.[j]?.time;
+        if (typeof sec === 'number' && Number.isFinite(sec)) {
+          minutes[i][j] = Math.max(1, Math.round(sec / 60));
+          ok++;
+        }
+      }
+    }
+    if (!total || ok / total < 0.6) return null;
+    return { provider: WALK_PROVIDER, checkedAt: TODAY, placeIds: places.map(p => p.id), minutes };
+  } catch (err) {
+    console.warn(`    Valhalla sin matriz: ${err.message}`);
+    return null;
+  }
+}
+
 // ─── "Conecta con": vecinos a ≤15 min andando (estimación) ────────────
 function addConnected(places) {
   const walkMin = (a, b) => Math.max(1, Math.round((km(a, b) * 1.3 / 4.2) * 60));
@@ -1020,15 +1086,27 @@ async function main() {
   });
   results.push(...newResults.filter(Boolean));
 
-  // 3) Orden, "Conecta con" y escritura
+  // 3) Orden, tiempos a pie reales, "Conecta con" y escritura
   const ordered = [
     ...Object.values(CITIES).map(c => results.find(r => r.cityId === c.slug)).filter(Boolean),
     ...NEW_CITIES.map(c => results.find(r => r.cityId === c.slug)).filter(Boolean),
   ];
-  let totalPlaces = 0, totalStory = 0, totalImage = 0, totalSignal = 0, totalNiche = 0, totalNicheSignal = 0, totalConnected = 0;
+  if (process.env.CATALOG_SKIP_WALKTIMES !== '1') {
+    let done = 0;
+    const candidates = ordered.filter(c => c.places.length && c.center);
+    for (const city of candidates) {
+      if (city.walkTimes) { done++; continue; }
+      const wt = await buildWalkTimes(city.center, city.places);
+      if (wt) { city.walkTimes = wt; done++; }
+      await sleep(250);
+    }
+    console.log(`🚶 Tiempos a pie reales: ${done}/${candidates.length} ciudades`);
+  }
+  let totalPlaces = 0, totalStory = 0, totalImage = 0, totalSignal = 0, totalNiche = 0, totalNicheSignal = 0, totalConnected = 0, totalWalkCities = 0;
   for (const city of ordered) {
     if (city.places.length && city.center) {
       addConnected(city.places);
+      if (city.walkTimes) totalWalkCities++;
     }
     for (const p of city.places) {
       if (p.tier === 'nicho') { totalNiche++; if (p.localSignals?.length) totalNicheSignal++; }
@@ -1042,6 +1120,7 @@ async function main() {
       const payload = {
         cityId: city.cityId, name: city.name, center: city.center,
         catalogVersion: TODAY, places: city.places,
+        ...(city.walkTimes ? { walkTimes: city.walkTimes } : {}),
       };
       fs.writeFileSync(path.join(OUT_DIR, `${city.cityId}.json`), JSON.stringify(payload, null, 2) + '\n');
     }
@@ -1060,7 +1139,7 @@ async function main() {
   }
 
   const problems = ordered.filter(c => c.problem);
-  console.log(`\n📦 ${slugs.length} ciudades · ${totalPlaces} lugares · ${totalNiche} nichos (${totalNicheSignal} con señal local) · ${totalSignal} con fuente de guía · ${totalStory} con historia · ${totalImage} con imagen · ${totalConnected} con "Conecta con"`);
+  console.log(`\n📦 ${slugs.length} ciudades · ${totalPlaces} lugares · ${totalNiche} nichos (${totalNicheSignal} con señal local) · ${totalSignal} con fuente de guía · ${totalStory} con historia · ${totalImage} con imagen · ${totalConnected} con "Conecta con" · ${totalWalkCities} con tiempos a pie reales`);
   if (problems.length) {
     console.log('❌ Ciudades incompletas:');
     for (const p of problems) console.log(`   - ${p.cityId}: ${p.problem}`);

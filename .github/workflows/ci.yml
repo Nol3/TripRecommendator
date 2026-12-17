@@ -33,3 +33,8 @@ jobs:
 
       - name: Tests
         run: npm test
+
+      - name: E2E (Playwright)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e

@@ -11,7 +11,7 @@
     --accent-glow-strong: rgba(124, 58, 237, 0.45);
     --text-primary: #f0f0ff;
     --text-secondary: #8888bb;
-    --text-muted: #44445a;
+    --text-muted: #8585ad;
     --border: #1c1c35;
     --border-light: #28284a;
     --rating: #f59e0b;
@@ -1293,5 +1293,80 @@ nav {
     .plan-time-sep {
         display: inline;
         color: var(--text-muted);
+    }
+}
+
+
+/* ─── v2.4: cabecera del plan, ruta en mapa y marcadores ── */
+.plan-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+}
+
+.plan-head-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.plan-head-btn {
+    font: inherit;
+    font-size: 0.76rem;
+    padding: 0.34rem 0.75rem;
+    border-radius: 100px;
+    border: 1px solid var(--border-light);
+    background: var(--bg-input);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.plan-head-btn:hover,
+.plan-head-btn:focus-visible {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    background: rgba(124, 58, 237, 0.16);
+    outline: none;
+}
+
+.plan-head-btn[hidden] {
+    display: none;
+}
+
+.plan-share-status {
+    font-size: 0.74rem;
+    color: var(--success);
+    min-height: 1em;
+    flex-basis: 100%;
+    text-align: right;
+}
+
+.plan-map-marker {
+    background: transparent;
+    border: 0;
+}
+
+.plan-map-marker span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 640px) {
+    .plan-share-status {
+        text-align: left;
     }
 }

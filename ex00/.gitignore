@@ -46,3 +46,8 @@ coverage/
 .tmp/
 .temp/
 data/cities/_unresolved.json
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

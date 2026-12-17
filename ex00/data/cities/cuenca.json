@@ -1,0 +1,309 @@
+{
+  "cityId": "cuenca",
+  "name": "Cuenca",
+  "center": {
+    "lat": 40.071667,
+    "lng": -2.134444
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2942514",
+      "name": "catedral de Cuenca",
+      "cityId": "cuenca",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral de Santa María y San Julián es el templo principal de la ciudad española de Cuenca, sede de la diócesis de Cuenca.",
+      "lat": 40.07849,
+      "lng": -2.12901,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_y_San_Juli%C3%A1n_(Cuenca)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Catedral_cuenca.jpg/330px-Catedral_cuenca.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_y_San_Juli%C3%A1n_(Cuenca)"
+      },
+      "localSignals": [
+        {
+          "text": "Cuenca: nombre que también recibe la localidad argentina de Tres Algarrobos, provincia de Buenos Aires",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Cuenca",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2046601",
+          "name": "Museo de Arte Abstracto Español",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q9064435",
+          "name": "puente de San Pablo",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q8350459",
+          "name": "convento de San Pablo",
+          "walkMinutes": 4
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2046601",
+      "name": "Museo de Arte Abstracto Español",
+      "cityId": "cuenca",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Museo de Arte Abstracto Español es un museo localizado en la ciudad de Cuenca .",
+      "lat": 40.078006,
+      "lng": -2.128694,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Abstracto_Espa%C3%B1ol",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Museo_de_Arte_Abstracto_Espa%C3%B1ol%2C_WLM14ES-11072005_152516_B_0461.jpg/330px-Museo_de_Arte_Abstracto_Espa%C3%B1ol%2C_WLM14ES-11072005_152516_B_0461.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Arte_Abstracto_Espa%C3%B1ol"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2942514",
+          "name": "catedral de Cuenca",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q9064435",
+          "name": "puente de San Pablo",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q8350459",
+          "name": "convento de San Pablo",
+          "walkMinutes": 4
+        }
+      ]
+    },
+    {
+      "id": "wd:Q9064435",
+      "name": "puente de San Pablo",
+      "cityId": "cuenca",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El puente de San Pablo es un puente viga que cruza el río Huécar en la ciudad española de Cuenca.",
+      "lat": 40.078283,
+      "lng": -2.127392,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_San_Pablo_(Cuenca)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cuenca._ST._Paul%27s_Bridge._Castilla_-_La_Mancha._Spain_%284340400077%29.jpg/330px-Cuenca._ST._Paul%27s_Bridge._Castilla_-_La_Mancha._Spain_%284340400077%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_San_Pablo_(Cuenca)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2046601",
+          "name": "Museo de Arte Abstracto Español",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q8350459",
+          "name": "convento de San Pablo",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q2942514",
+          "name": "catedral de Cuenca",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3847961",
+      "name": "Torre de Mangana",
+      "cityId": "cuenca",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La torre de Mangana es un edificio de la ciudad española de Cuenca, con el estatus de bien de interés cultural, en la categoría de monumento, desde 2001.",
+      "lat": 40.076497,
+      "lng": -2.131536,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_Mangana",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Como un monumento de larga historia, ha tenido varias modificaciones a lo largo del tiempo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Torre_de_Mangana%2C_WLM14ES-04072010_132947_B_7077.jpg/330px-Torre_de_Mangana%2C_WLM14ES-04072010_132947_B_7077.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_Mangana"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2046601",
+          "name": "Museo de Arte Abstracto Español",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2942514",
+          "name": "catedral de Cuenca",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q9064435",
+          "name": "puente de San Pablo",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q8350459",
+      "name": "convento de San Pablo",
+      "cityId": "cuenca",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El convento de San Pablo es un edificio de la ciudad española de Cuenca.",
+      "lat": 40.0793,
+      "lng": -2.1266,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Convento_de_San_Pablo_(Cuenca)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Antiguo convento de la orden de los Dominicos, se encuentra fuera del casco urbano, en un paraje de una gran belleza natural, puesto que se levanta en un promontorio sobre la hoz del Huécar, a bastante altura sobre el cauce del río y frente a las Casas Colgadas.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parador_de_Cuenca_%2841488746404%29_%28cropped%29.jpg/330px-Parador_de_Cuenca_%2841488746404%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Convento_de_San_Pablo_(Cuenca)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q9064435",
+          "name": "puente de San Pablo",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q2942514",
+          "name": "catedral de Cuenca",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q2046601",
+          "name": "Museo de Arte Abstracto Español",
+          "walkMinutes": 4
+        }
+      ]
+    }
+  ],
+  "walkTimes": {
+    "provider": "valhalla-pedestrian",
+    "checkedAt": "2026-12-17",
+    "placeIds": [
+      "wd:Q2942514",
+      "wd:Q2046601",
+      "wd:Q9064435",
+      "wd:Q3847961",
+      "wd:Q8350459"
+    ],
+    "minutes": [
+      [
+        0,
+        18,
+        19,
+        19,
+        19,
+        21
+      ],
+      [
+        16,
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      [
+        16,
+        2,
+        0,
+        2,
+        6,
+        4
+      ],
+      [
+        16,
+        4,
+        2,
+        0,
+        8,
+        2
+      ],
+      [
+        17,
+        5,
+        6,
+        8,
+        0,
+        10
+      ],
+      [
+        18,
+        6,
+        5,
+        2,
+        11,
+        0
+      ]
+    ]
+  }
+}
