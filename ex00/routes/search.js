@@ -1,38 +1,18 @@
 const express = require('express');
 const RecommendationService = require('../services/recommendations');
 const { normalizeCategory } = require('../services/categories');
+const { createRateLimit } = require('../services/rateLimit');
 
 const router = express.Router();
 const recommendationService = new RecommendationService();
-
-// Rate limit simple en memoria: 10 peticiones por minuto e IP (por instancia)
-const rateLimitMap = new Map();
-function rateLimit(req, res, next) {
-    const ip = req.ip;
-    const now = Date.now();
-    const windowMs = 60 * 1000;
-    const max = 10;
-
-    const entry = rateLimitMap.get(ip) || { count: 0, start: now };
-    if (now - entry.start > windowMs) {
-        entry.count = 1;
-        entry.start = now;
-    } else {
-        entry.count += 1;
-    }
-    rateLimitMap.set(ip, entry);
-
-    if (entry.count > max) {
-        return res.status(429).json({ error: 'Demasiadas solicitudes. Espera un momento.' });
-    }
-    next();
-}
+const rateLimit = createRateLimit({ windowMs: 60 * 1000, max: 10 });
 
 function withTimeout(promise, ms) {
-    return Promise.race([
-        promise,
-        new Promise((_, reject) => setTimeout(() => reject(new Error(`Timeout after ${ms}ms`)), ms)),
-    ]);
+    let timer;
+    const timeout = new Promise((_, reject) => {
+        timer = setTimeout(() => reject(new Error(`Timeout after ${ms}ms`)), ms);
+    });
+    return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
 }
 
 router.post('/', rateLimit, async (req, res) => {

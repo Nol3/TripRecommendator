@@ -24,20 +24,33 @@
 ### Sprint 2 — contenido y catálogo ✅
 - Catálogo ampliado a **40 ciudades × 5 lugares = 200 fichas** (17 originales + 23 nuevas: Oporto, Florencia, Venecia, Berlín, Praga, Viena, Atenas, Budapest, Copenhague, Dublín, Nápoles, Milán, Estambul, Marrakech, Bangkok, Singapur, Ciudad de México, Buenos Aires, Río de Janeiro, Sídney, San Francisco, Zaragoza, Santiago de Compostela)
 - 3 principales + 2 joyas locales (`tier: 'nicho'`, 80 en total) por ciudad; principales elegidos con objetivos explícitos donde la selección automática no acertaba
-- `localSignals`: 52 joyas locales y 104 fichas con perspectiva de guía local citada de Wikivoyage ES (enlace + fecha); `story` en 174/200 e `image` en 200/200
+- `localSignals`: 50 joyas locales y 102 fichas con perspectiva de guía local citada de Wikivoyage ES (enlace + fecha), ya normalizadas (nombre + fragmento; descartados los fragmentos sin sujeto); `story` en 175/200 e `image` en 200/200
 - `connected[]`: "Conecta con" hasta 3 lugares del mismo catálogo a ≤15 min a pie (125 fichas lo llevan); chips clicables en el front
 - Front: bloque de cita de guía local y "Conecta con" en las tarjetas; tarjeta con `data-place-id`, resalte al saltar; copy y versionado 2.2.0
 - Alias ES/EN para las 40 ciudades (`porto`, `Florence`, `sydney`, `CDMX`, etc.)
 - `scripts/build-catalog.mjs`: validación estricta (40 ciudades, 5 lugares por ciudad; si falta alguno el build sale con error), caché HTTP opcional (`CATALOG_CACHE_DIR`)
 - Tests Vitest (36): catálogo de 40/200, nichos con señal citada, "Conecta con" válido, plan de día con joya local
 
+### Sprint 3 — planificador en la interfaz ✅ (UI) y mejoras de auditoría
+- Panel "Plan de día" bajo los resultados: tiempo (2 h / medio día / día completo), energía (baja/media/alta) y movilidad (andando/bici/transporte/coche) conectados a `/api/plan`; en "Más ajustes", ritmo y hora de inicio
+- Línea temporal accesible (`aria-live`) con horas, razones por parada, aviso honesto único sobre valoraciones y botón "Ver en mapa" por parada; estado vacío/error claro
+- `POST /api/plan` acepta `visitedIds` (hasta 100) y excluye los lugares ya visitados por el usuario; los chips de categoría activos pasan como `interests`
+- `GET /api/cities` (40 ciudades) para autocompletado (`<datalist>`) y accesos rápidos de ciudades destacadas
+- Rate limit compartido (`services/rateLimit.js`): 10/min en búsqueda y 30/min en plan, con barrido de entradas caducadas; timer del timeout de búsqueda liberado
+- Cabeceras de seguridad (`nosniff`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`); caché correcta: API `no-store`, HTML `no-cache`, JS/CSS 1 h e imágenes 24 h (antes todo `no-store`, también los estáticos)
+- Datos: citas de guía normalizadas (sin fragmentos rotos en minúscula); nombres de lugares capitalizados en la interfaz
+- Limpieza: fuera `visit-tracker.js`, `validate.js` y dos .md heredados obsoletos; Dockerfile en Node 24
+- Tests: 38 (rate limit incluido) + smoke de producción y prueba de navegador del plan
+
 ## 📋 Siguiente
 
-### Sprint 3 — planificador en la interfaz
-- Controles progresivos: tiempo (2 h / medio día / día completo), energía (baja/media/alta), movilidad (andando / transporte público / coche) conectados a `/api/plan`
+### Próximos pasos
 - Tiempos reales con OSRM/GraphHopper y transporte público con GTFS/OTP; pasada 2-opt para reordenar paradas
-- `reasons` visibles en cada parada, pausas sugeridas y "Conecta con…"
-- Tests e2e con Playwright (buscar → filtrar → ver mapa → plan)
+- `stepFree` verificado con fuente (hoy `null` en las 200 fichas: pedirlo devuelve plan vacío con aviso honesto)
+- Playwright e2e en CI (buscar → filtrar → plan → mapa)
+- Señales de guía local en las 11 ciudades sin listados en Wikivoyage ES (requiere otra fuente citada: guías municipales, prensa local)
+- Caché/rate-limit compartido (Upstash) entre instancias serverless y sesiones persistentes para login fiable
+- `maxDuration` en `vercel.json` validado en preview (sigue sin tocarse por el `builds` legacy)
 
 ### Deuda técnica / ideas
 - Sesiones en almacén persistente (Upstash/Postgres) para que el login funcione de forma fiable en serverless

@@ -7,6 +7,7 @@ const cookieParser = require('cookie-parser');
 const path = require('path');
 
 const authRouter = require('./routes/auth');
+const citiesRouter = require('./routes/cities');
 const searchRouter = require('./routes/search');
 const planRouter = require('./routes/plan');
 
@@ -22,10 +23,28 @@ app.set('trust proxy', 1);
 app.use(express.json({ limit: '32kb' }));
 app.use(cookieParser());
 app.use((req, res, next) => {
-    res.header('Cache-Control', 'no-store, no-cache, must-revalidate, private');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('X-Frame-Options', 'DENY');
+    res.setHeader('Permissions-Policy', 'geolocation=(self), camera=(), microphone=()');
     next();
 });
-app.use(express.static(path.join(__dirname, 'public')));
+// Solo la API queda sin caché; los estáticos sí se cachean en navegador/CDN
+app.use('/api', (req, res, next) => {
+    res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private');
+    next();
+});
+app.use(express.static(path.join(__dirname, 'public'), {
+    setHeaders(res, filePath) {
+        if (/\.(?:jpe?g|png|gif|svg|webp|ico)$/i.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=86400');
+        } else if (/\.(?:js|css)$/i.test(filePath)) {
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+        } else {
+            res.setHeader('Cache-Control', 'no-cache');
+        }
+    },
+}));
 
 app.use(session({
     secret: process.env.SESSION_SECRET,
@@ -57,6 +76,7 @@ passport.serializeUser((user, done) => done(null, user));
 passport.deserializeUser((user, done) => done(null, user));
 
 app.use('/api/auth', authRouter);
+app.use('/api/cities', citiesRouter);
 app.use('/api/search', searchRouter);
 app.use('/api/plan', planRouter);
 

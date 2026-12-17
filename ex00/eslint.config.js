@@ -20,6 +20,7 @@ export default [
         setTimeout: 'readonly',
         clearTimeout: 'readonly',
         L: 'readonly',
+        Event: 'readonly',
         process: 'readonly',
         require: 'readonly',
         module: 'readonly',

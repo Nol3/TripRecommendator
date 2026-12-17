@@ -1,9 +1,11 @@
 const express = require('express');
 const { resolveCity, getCity } = require('../services/catalog');
 const { normalizeCategory } = require('../services/categories');
+const { createRateLimit } = require('../services/rateLimit');
 const { buildDay, formatClock } = require('../services/domain/engine');
 
 const router = express.Router();
+const planRateLimit = createRateLimit({ windowMs: 60 * 1000, max: 30 });
 
 const ENERGY = ['baja', 'media', 'alta'];
 const RHYTHM = ['tranquilo', 'equilibrado', 'intensivo'];
@@ -17,12 +19,12 @@ function parseStart(value) {
 }
 
 // Plan de día determinista: lugar + tiempo + movilidad + energía
-router.post('/', (req, res) => {
+router.post('/', planRateLimit, (req, res) => {
     const {
         city, minutes = 240, start = '10:00',
         energy = 'media', rhythm = 'equilibrado',
         mode = 'walk', maxLegMinutes = 25, stepFree = false,
-        interests,
+        interests, visitedIds,
     } = req.body ?? {};
 
     if (typeof city !== 'string' || !city.trim()) {
@@ -60,6 +62,10 @@ router.post('/', (req, res) => {
     const safeInterests = Array.isArray(interests)
         ? interests.map(normalizeCategory).filter(Boolean)
         : undefined;
+    // Los lugares ya visitados (ids del catálogo) se excluyen del plan si el cliente los envía
+    const safeVisited = Array.isArray(visitedIds)
+        ? [...new Set(visitedIds.filter(id => typeof id === 'string' && id.length > 0 && id.length <= 64))].slice(0, 100)
+        : [];
 
     const plan = buildDay({
         cityId: slug,
@@ -69,7 +75,7 @@ router.post('/', (req, res) => {
         mobility: { mode, maxLegMinutes: safeLeg, stepFree: Boolean(stepFree) },
         energy: { level: energy, rhythm },
         interests: safeInterests && safeInterests.length ? safeInterests : undefined,
-        visitedIds: [],
+        visitedIds: safeVisited,
     }, cityData.places);
 
     res.json({

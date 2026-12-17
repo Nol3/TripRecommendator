@@ -5,7 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TripRecommendator — Descubre tu próximo destino</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="styles.css?v=2.2.0">
+    <meta name="description" content="Descubre lugares reales y verificados en 40 ciudades: imprescindibles y joyas locales, con su porqué, su historia, una fuente citada y un plan de día a tu medida.">
+    <meta property="og:title" content="TripRecommendator — Lugares reales, con el porqué">
+    <meta property="og:description" content="Imprescindibles y joyas locales verificadas, con historia, fuente y un plan de día según tiempo, energía y movilidad.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#080810">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📍%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css?v=2.3.0">
 </head>
 <body>
 
@@ -51,7 +57,8 @@
                            id="search-input"
                            placeholder="¿A dónde quieres ir? Ej: Tokio, Roma, Nueva York..."
                            aria-label="Buscar destino"
-                           autocomplete="off">
+                           autocomplete="off"
+                           list="city-options">
                     <button type="submit" class="btn btn-search">
                         <span>Buscar</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -60,6 +67,8 @@
                     </button>
                 </div>
             </form>
+            <datalist id="city-options"></datalist>
+            <div class="quick-cities" id="quick-cities" aria-label="Ciudades destacadas del catálogo"></div>
 
             <div class="category-filters" id="category-filters">
                 <button class="filter-chip active" data-category="">Todos</button>
@@ -69,6 +78,58 @@
                 <button class="filter-chip" data-category="historia">🏛️ Historia</button>
                 <button class="filter-chip" data-category="ocio">🎉 Ocio</button>
             </div>
+        </section>
+
+        <section id="day-plan" class="day-plan" hidden aria-labelledby="plan-title">
+            <div class="plan-intro">
+                <h2 id="plan-title" class="plan-title">Plan de día</h2>
+                <p class="plan-hint">Reglas explicables sobre lugares verificados: elige tiempo, energía y movilidad y el plan se recalcula.</p>
+            </div>
+            <div class="plan-controls">
+                <div class="plan-group" role="group" aria-label="Tiempo disponible">
+                    <span class="plan-label">Tiempo</span>
+                    <div class="plan-chips">
+                        <button type="button" class="plan-chip" data-plan="minutes" data-value="120" aria-pressed="false">2 h</button>
+                        <button type="button" class="plan-chip is-active" data-plan="minutes" data-value="240" aria-pressed="true">Medio día</button>
+                        <button type="button" class="plan-chip" data-plan="minutes" data-value="480" aria-pressed="false">Día completo</button>
+                    </div>
+                </div>
+                <div class="plan-group" role="group" aria-label="Energía">
+                    <span class="plan-label">Energía</span>
+                    <div class="plan-chips">
+                        <button type="button" class="plan-chip" data-plan="energy" data-value="baja" aria-pressed="false">Baja</button>
+                        <button type="button" class="plan-chip is-active" data-plan="energy" data-value="media" aria-pressed="true">Media</button>
+                        <button type="button" class="plan-chip" data-plan="energy" data-value="alta" aria-pressed="false">Alta</button>
+                    </div>
+                </div>
+                <div class="plan-group" role="group" aria-label="Movilidad">
+                    <span class="plan-label">Movilidad</span>
+                    <div class="plan-chips">
+                        <button type="button" class="plan-chip is-active" data-plan="mode" data-value="walk" aria-pressed="true">Andando</button>
+                        <button type="button" class="plan-chip" data-plan="mode" data-value="bike" aria-pressed="false">Bici</button>
+                        <button type="button" class="plan-chip" data-plan="mode" data-value="public" aria-pressed="false">Transporte</button>
+                        <button type="button" class="plan-chip" data-plan="mode" data-value="car" aria-pressed="false">Coche</button>
+                    </div>
+                </div>
+            </div>
+            <details class="plan-more">
+                <summary>Más ajustes: ritmo y hora de inicio</summary>
+                <div class="plan-controls plan-controls-secondary">
+                    <div class="plan-group" role="group" aria-label="Ritmo">
+                        <span class="plan-label">Ritmo</span>
+                        <div class="plan-chips">
+                            <button type="button" class="plan-chip" data-plan="rhythm" data-value="tranquilo" aria-pressed="false">Tranquilo</button>
+                            <button type="button" class="plan-chip is-active" data-plan="rhythm" data-value="equilibrado" aria-pressed="true">Equilibrado</button>
+                            <button type="button" class="plan-chip" data-plan="rhythm" data-value="intensivo" aria-pressed="false">Intensivo</button>
+                        </div>
+                    </div>
+                    <div class="plan-group">
+                        <label class="plan-label" for="plan-start">Hora de inicio</label>
+                        <input type="time" id="plan-start" class="plan-time" value="10:00">
+                    </div>
+                </div>
+            </details>
+            <div id="plan-result" class="plan-result" aria-live="polite"></div>
         </section>
 
         <section id="recommendations" class="recommendations" aria-label="Recomendaciones"></section>
@@ -103,6 +164,6 @@
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="app.js?v=2.2.0"></script>
+    <script src="app.js?v=2.3.0"></script>
 </body>
 </html>

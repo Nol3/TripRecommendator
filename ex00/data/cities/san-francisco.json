@@ -37,7 +37,7 @@
       },
       "localSignals": [
         {
-          "text": "abarca el Golden Gate, ha sido llamado uno de las Siete Maravillas del Mundo Moderno y es lo primero que se ve de San Francisco si vas en coche desde el norte, ya que es una de las rutas principales carreteras de entrada y salida de la ciudad",
+          "text": "puente Golden Gate: abarca el Golden Gate, ha sido llamado uno de las Siete Maravillas del Mundo Moderno y es lo primero que se ve de San Francisco si vas en coche desde el norte, ya que es una de las rutas principales carreteras de entrada y salida de la…",
           "source": {
             "source": "wikivoyage",
             "url": "https://es.wikivoyage.org/wiki/San_Francisco",
@@ -104,60 +104,53 @@
       }
     },
     {
-      "id": "wd:Q965731",
-      "name": "Academia de Ciencias de California",
+      "id": "wd:Q1107297",
+      "name": "Coit Tower",
       "cityId": "san-francisco",
-      "category": "cultura",
+      "category": "historia",
       "tier": "nicho",
-      "whyVisit": "La Academia de Ciencias de California es uno de los mayores museos de historia natural del mundo.",
-      "lat": 37.77,
-      "lng": -122.466389,
+      "whyVisit": "La Torre Coit, también conocida como Lillian Coit Memorial Tower, es una torre monumental de 64 m de altura situada en el barrio Telegraph Hill de San Francisco, California, Estados Unidos.",
+      "lat": 37.8025,
+      "lng": -122.405833,
       "visitMinutes": [
-        45,
-        90
+        60,
+        120
       ],
-      "effort": 1,
-      "indoor": true,
+      "effort": 2,
+      "indoor": false,
       "stepFree": null,
-      "priceTier": 0,
+      "priceTier": 1,
       "verified": {
         "source": "wikipedia",
-        "url": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_California",
+        "url": "https://es.wikipedia.org/wiki/Torre_Coit",
         "checkedAt": "2026-12-17"
       },
-      "story": "La Academia fue fundada en 1853 como una sociedad para la educación y todavía realiza una importante labor de investigación original, así como exhibiciones y labores pedagógicas.",
+      "story": "La torre, situada en el Parque Pioneer, se construyó en 1933 usando el legado de Lillie Hitchcock Coit para embellecer la ciudad de San Francisco; al morir en 1929 Coit dejó un tercio de sus propiedades a la ciudad para su embellecimiento. La torre se propuso en 1931 como un uso apropiado del regalo de Coit. Se añadió…",
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/CaliforniaAcademyofSciences.jpg/330px-CaliforniaAcademyofSciences.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Coittower1.jpg/330px-Coittower1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
-        "sourceUrl": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_California"
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_Coit"
       },
       "localSignals": [
         {
-          "text": "que tiene una enorme variedad de exposiciones científicas, incluyendo un acuario y un museo de historia natural",
+          "text": "Telegraph Hill: una torre blanca y reluciente dedicado a los bomberos de San Francisco, la colina es una caminata saludable de los barrios cercanos justo abajo",
           "source": {
             "source": "wikivoyage",
             "url": "https://es.wikivoyage.org/wiki/San_Francisco",
             "checkedAt": "2026-12-17"
           }
         }
-      ],
-      "connected": [
-        {
-          "id": "wd:Q1470276",
-          "name": "M. H. de Young Memorial Museum",
-          "walkMinutes": 5
-        }
       ]
     },
     {
-      "id": "wd:Q1470276",
-      "name": "M. H. de Young Memorial Museum",
+      "id": "wd:Q727277",
+      "name": "Museo de Arte Asiático de San Francisco",
       "cityId": "san-francisco",
       "category": "cultura",
       "tier": "nicho",
-      "whyVisit": "El de Young Museum, también conocido simplemente como de Young, es un museo de arte ubicado en el parque del Golden Gate en San Francisco.",
-      "lat": 37.771469,
-      "lng": -122.468676,
+      "whyVisit": "El Museo de Arte Asiático de San Francisco - Centro Chong-Moon Lee para el Arte y la Cultura de Asia es un museo en San Francisco, California, que está especializado en arte asiático.",
+      "lat": 37.780164,
+      "lng": -122.416199,
       "visitMinutes": [
         90,
         150
@@ -168,30 +161,23 @@
       "priceTier": 1,
       "verified": {
         "source": "wikipedia",
-        "url": "https://es.wikipedia.org/wiki/De_Young_Museum",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Asi%C3%A1tico_de_San_Francisco",
         "checkedAt": "2026-12-17"
       },
-      "story": "Fue nombrado en honor al periodista Michael H. de Young, cofundador del San Francisco Chronicle.",
+      "story": "Fue fundado por el atleta olímpico Avery Brundage en la década de 1960 y tiene más de 18 000 obras de arte en su colección permanente, algunas con una antigüedad de hasta 6000 años. Su logotipo es una letra A invertida, que también parece una letra V con una línea que la atraviesa.",
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/M._H._de_Young_Memorial_Museum.jpg/330px-M._H._de_Young_Memorial_Museum.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Terracotta_Warriors_Exhibition_San_Francisco_2013.jpg/330px-Terracotta_Warriors_Exhibition_San_Francisco_2013.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
-        "sourceUrl": "https://es.wikipedia.org/wiki/De_Young_Museum"
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Arte_Asi%C3%A1tico_de_San_Francisco"
       },
       "localSignals": [
         {
-          "text": "que alberga una impresionante colección de arte contemporáneo e indígenas",
+          "text": "Aquí admiraras lo mejor del arte oriental",
           "source": {
             "source": "wikivoyage",
             "url": "https://es.wikivoyage.org/wiki/San_Francisco",
             "checkedAt": "2026-12-17"
           }
-        }
-      ],
-      "connected": [
-        {
-          "id": "wd:Q965731",
-          "name": "Academia de Ciencias de California",
-          "walkMinutes": 5
         }
       ]
     }

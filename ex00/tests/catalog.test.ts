@@ -120,6 +120,9 @@ describe('catálogo verificado', () => {
         expect(sig.text.length).toBeGreaterThanOrEqual(40);
         expect(sig.text.length).toBeLessThanOrEqual(260);
         expect(sig.text).not.toBe(p.whyVisit);
+        // Sin fragmentos sin sujeto: una cita empieza por mayúscula o por "Nombre: …"
+        expect(sig.text).not.toMatch(/^(que|y|donde|cuando|mientras|tras|pero|aunque|también|además)\b/i);
+        expect(sig.text).toMatch(/^[A-ZÁÉÍÓÚÜÑ0-9¿¡«"']|^[^:]{2,}: /);
         expect(sig.source.source).toBe('wikivoyage');
         expect(sig.source.url).toMatch(/^https:\/\/es\.wikivoyage\.org\/wiki\//);
         expect(sig.source.checkedAt).toMatch(CHECKED_AT);

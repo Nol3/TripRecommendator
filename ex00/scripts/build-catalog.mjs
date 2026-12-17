@@ -378,6 +378,17 @@ function extractTemplates(text) {
 
 const WV_LISTING_NAMES = new Set(['ver', 'see', 'hacer', 'do', 'comer', 'eat', 'beber', 'drink', 'comprar', 'buy', 'listado', 'listing']);
 
+// Una cita debe leerse sola: si el listado empieza en minúscula, se le antepone el
+// nombre del lugar («Rijksmuseum: una visita obligada…»); si es una continuación sin
+// sujeto («que…», «y…»), se descarta. Así ninguna tarjeta enseña fragmentos rotos.
+const SIGNAL_CONNECTOR_RE = /^(que|y|donde|cuando|mientras|tras|pero|aunque|también|además)\b/i;
+function normalizeSignalText(name, desc) {
+  if (!desc) return null;
+  if (/^[A-ZÁÉÍÓÚÜÑ0-9¿¡«"']/.test(desc)) return desc;
+  if (SIGNAL_CONNECTOR_RE.test(desc)) return null;
+  return name ? `${name}: ${desc}` : null;
+}
+
 function parseWvEntries(text) {
   const byQid = new Map();
   const entries = [];
@@ -393,12 +404,14 @@ function parseWvEntries(text) {
       fields[part.slice(0, idx).trim().toLowerCase()] = part.slice(idx + 1).trim();
     }
     const qm = (fields.wikidata || '').match(/Q\d+/);
+    const nm = cleanWiki(fields.nombre || fields.name || '');
     const desc = cleanWiki(fields.descripción || fields.descripcion || fields.description || fields.contenido || fields.texto || fields.content || '');
-    if (desc.length < 40) continue;
-    const textDesc = desc.length > 260 ? desc.slice(0, 257).replace(/\s+\S*$/, '') + '…' : desc;
+    const norm = normalizeSignalText(nm, desc);
+    if (!norm || norm.length < 40) continue;
+    const textDesc = norm.length > 260 ? norm.slice(0, 257).replace(/\s+\S*$/, '') + '…' : norm;
     const entry = {
       qid: qm ? qm[0] : null,
-      name: cleanWiki(fields.nombre || fields.name || ''),
+      name: nm,
       desc: textDesc,
     };
     if (entry.qid) {
@@ -412,8 +425,9 @@ function parseWvEntries(text) {
     if (!m) continue;
     const name = cleanWiki(m[1]);
     const desc = cleanWiki(m[2]);
-    if (!name || desc.length < 40) continue;
-    entries.push({ qid: null, name, desc: desc.length > 260 ? desc.slice(0, 257).replace(/\s+\S*$/, '') + '…' : desc });
+    const norm = normalizeSignalText(name, desc);
+    if (!name || !norm || norm.length < 40) continue;
+    entries.push({ qid: null, name, desc: norm.length > 260 ? norm.slice(0, 257).replace(/\s+\S*$/, '') + '…' : norm });
   }
   return { byQid, entries };
 }

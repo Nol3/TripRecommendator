@@ -100,7 +100,7 @@ function scorePlace(p, ctx, from, clock, minutesLeft, chosen) {
     const timePressure = clamp((travel + vmin) / Math.max(minutesLeft, 1), 0, 1);
     const score = 100 * (utility - 0.20 * timePressure - 0.12 * (energyCost(p, vmin) / budget));
     const reasons = [
-        `A ${travel} min ${MODE_LABEL[ctx.mobility.mode]} de tu parada anterior`,
+        `A ${travel} min ${MODE_LABEL[ctx.mobility.mode]} ${chosen.length === 0 ? 'desde tu punto de partida' : 'de tu parada anterior'}`,
         `${vmin} min de visita · esfuerzo ${p.effort}/5`,
         p.bestSlots?.includes(slot) ? `Mejor franja: ${SLOT_LABEL[slot]}` : `Encaja en la franja de ${SLOT_LABEL[slot]}`,
     ];

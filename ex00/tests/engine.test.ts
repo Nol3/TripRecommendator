@@ -115,6 +115,8 @@ describe('plan de día con Madrid real', () => {
   it('medio día (240 min): imprescindibles y una joya local cercana, sin pasarse del tiempo', () => {
     const plan = buildDay(ctx(), places);
     expect(plan.stops.map(s => s.place.name)).toEqual(['Plaza Mayor', 'Puerta del Sol', 'Museo del Prado']);
+    expect(plan.stops[0].reasons.join(' ')).toContain('punto de partida');
+    expect(plan.stops[1].reasons.join(' ')).toContain('parada anterior');
     expect(plan.stops[1].place.tier).toBe('nicho');
     expect(plan.stops[1].reasons.join(' ')).toContain('Joya local');
     expect(plan.totalMinutes).toBeLessThanOrEqual(240);

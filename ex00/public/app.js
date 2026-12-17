@@ -29,7 +29,11 @@ function normCategory(value) {
     return CATEGORY_ALIASES[k] || k;
 }
 
-function placeName(place) { return place.name || place.title || ''; }
+function capFirst(value) {
+    const str = String(value ?? '');
+    return str ? str.charAt(0).toUpperCase() + str.slice(1) : str;
+}
+function placeName(place) { return capFirst(place.name || place.title || ''); }
 function placeWhy(place) { return place.whyVisit || place.description || ''; }
 function placeImage(place) {
     if (!place.image) return '';
@@ -51,7 +55,7 @@ function signalsMarkup(place) {
 function connectedMarkup(place) {
     const list = Array.isArray(place.connected) ? place.connected.filter(c => c && c.id && c.name) : [];
     if (!list.length) return '';
-    const chips = list.map(c => `<button type="button" class="connected-chip" data-id="${esc(c.id)}" title="Ir a ${esc(c.name)}">${esc(c.name)} · ${esc(c.walkMinutes)} min a pie</button>`).join('');
+    const chips = list.map(c => { const label = capFirst(c.name); return `<button type="button" class="connected-chip" data-id="${esc(c.id)}" title="Ir a ${esc(label)}">${esc(label)} · ${esc(c.walkMinutes)} min a pie</button>`; }).join('');
     return `<div class="card-connected"><span class="card-connected-label">Conecta con</span>${chips}</div>`;
 }
 
@@ -79,7 +83,12 @@ function formatMeta(place) {
 
 // ─── Visit tracking ───────────────────────────────────
 function getVisited(username) {
-    return JSON.parse(localStorage.getItem('visited:' + username) || '[]');
+    try {
+        const list = JSON.parse(localStorage.getItem('visited:' + username) || '[]');
+        return Array.isArray(list) ? list : [];
+    } catch {
+        return [];
+    }
 }
 
 function saveVisited(username, arr) {
@@ -185,6 +194,8 @@ function displayRecommendations(places, query = '') {
     allPlaces = Array.isArray(places) ? places : [];
     lastQuery = query;
     renderFilteredPlaces();
+    if (query) loadPlan();
+    else hidePlan();
 }
 
 function renderFilteredPlaces() {
@@ -311,6 +322,8 @@ function toggleVisited(place, btn) {
     }
 
     updateVisitedBtnCount();
+    const planPanel = document.getElementById('day-plan');
+    if (planPanel && !planPanel.hidden && lastQuery) loadPlan();
 }
 
 function updateVisitedBtnCount() {
@@ -319,6 +332,196 @@ function updateVisitedBtnCount() {
     if (!btn) return;
     const count = getVisited(currentUser.username).length;
     btn.textContent = count > 0 ? `✓ Visitados (${count})` : '☑ Visitados';
+}
+
+// ─── Plan de día (Sprint 3) ───────────────────────────
+const planState = { minutes: 240, energy: 'media', mode: 'walk', rhythm: 'equilibrado', start: '10:00' };
+let planSeq = 0;
+let planPlaces = {};
+
+function syncPlanChips() {
+    document.querySelectorAll('#day-plan .plan-chip').forEach(btn => {
+        const on = String(planState[btn.dataset.plan]) === String(btn.dataset.value);
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+}
+
+function hidePlan() {
+    const panel = document.getElementById('day-plan');
+    if (!panel) return;
+    planSeq += 1;
+    panel.hidden = true;
+    const box = document.getElementById('plan-result');
+    if (box) box.innerHTML = '';
+}
+
+function initPlan() {
+    const panel = document.getElementById('day-plan');
+    if (!panel) return;
+    panel.querySelectorAll('.plan-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const key = btn.dataset.plan;
+            planState[key] = key === 'minutes' ? Number(btn.dataset.value) : btn.dataset.value;
+            syncPlanChips();
+            loadPlan();
+        });
+    });
+    const start = document.getElementById('plan-start');
+    if (start) {
+        start.addEventListener('change', () => {
+            planState.start = start.value || '10:00';
+            loadPlan();
+        });
+    }
+}
+
+async function loadPlan() {
+    const panel = document.getElementById('day-plan');
+    if (!panel || !lastQuery) return;
+    panel.hidden = false;
+    const box = document.getElementById('plan-result');
+    const seq = ++planSeq;
+    box.innerHTML = '<p class="plan-loading" role="status">Calculando plan…</p>';
+
+    const visited = currentUser
+        ? getVisited(currentUser.username).map(v => v && v.id).filter(id => typeof id === 'string')
+        : [];
+    const payload = {
+        city: lastQuery,
+        minutes: planState.minutes,
+        start: planState.start,
+        energy: planState.energy,
+        rhythm: planState.rhythm,
+        mode: planState.mode,
+        visitedIds: visited,
+    };
+    if (activeCategory) payload.interests = [normCategory(activeCategory)];
+
+    try {
+        const res = await fetch('/api/plan', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (seq !== planSeq) return;
+        if (!res.ok) {
+            box.innerHTML = `<p class="plan-error" role="status">${esc(data.error || 'No se pudo generar el plan.')}</p>`;
+            return;
+        }
+        renderPlan(data.data || {}, visited.length);
+    } catch (err) {
+        if (seq === planSeq) {
+            console.error('Plan error:', err);
+            box.innerHTML = '<p class="plan-error" role="status">No se pudo generar el plan. Inténtalo de nuevo.</p>';
+        }
+    }
+}
+
+function renderPlan(plan, visitedCount) {
+    const box = document.getElementById('plan-result');
+    if (!box) return;
+    const stops = Array.isArray(plan.stops) ? plan.stops : [];
+    planPlaces = {};
+    stops.forEach(stop => {
+        if (stop && stop.place && stop.place.id) planPlaces[stop.place.id] = stop.place;
+    });
+
+    if (stops.length === 0) {
+        const warning = Array.isArray(plan.warnings) && plan.warnings.length
+            ? plan.warnings.join(' ')
+            : 'No hay ningún lugar verificado que encaje con estos ajustes.';
+        box.innerHTML = `<p class="plan-empty" role="status">${esc(warning)}</p>`;
+        return;
+    }
+
+    const summary = [
+        `${stops.length} ${stops.length === 1 ? 'parada' : 'paradas'}`,
+        `${esc(plan.totalMinutes)} min en total`,
+        `energía restante ${esc(plan.energyLeft)}`,
+    ];
+    if (visitedCount > 0) {
+        summary.push(`sin ${esc(visitedCount)} ${visitedCount === 1 ? 'lugar ya visitado' : 'lugares ya visitados'}`);
+    }
+
+    const items = stops.map((stop, index) => {
+        const place = stop.place || {};
+        const tier = TIER_LABELS[place.tier] || '';
+        const reasons = (Array.isArray(stop.reasons) ? stop.reasons : [])
+            .filter(reason => typeof reason === 'string' && !reason.startsWith('Sin valoración verificada'))
+            .map(reason => `<li>${esc(reason)}</li>`)
+            .join('');
+        return `<li class="plan-stop">
+            <div class="plan-times">
+                <span class="plan-time-arrive">${esc(stop.arriveLabel || '')}</span>
+                <span class="plan-time-sep" aria-hidden="true">→</span>
+                <span class="plan-time-leave">${esc(stop.leaveLabel || '')}</span>
+            </div>
+            <div class="plan-stop-body">
+                <div class="plan-stop-head">
+                    <span class="plan-step" aria-hidden="true">${index + 1}</span>
+                    <h3 class="plan-stop-name">${esc(capFirst(place.name || ''))}</h3>
+                    ${tier ? `<span class="plan-tier">${esc(tier)}</span>` : ''}
+                </div>
+                <ul class="plan-reasons">${reasons}</ul>
+                <button type="button" class="plan-map-btn" data-place="${esc(place.id || '')}">🗺 Ver en mapa</button>
+            </div>
+        </li>`;
+    }).join('');
+
+    const warnings = (Array.isArray(plan.warnings) ? plan.warnings : [])
+        .map(warning => `<p class="plan-warning">⚠️ ${esc(warning)}</p>`)
+        .join('');
+
+    box.innerHTML = `
+        <p class="plan-summary">${summary.join(' · ')}</p>
+        <p class="plan-honesty">Horas y trayectos son estimaciones según el modo elegido · sin valoraciones inventadas.</p>
+        <ol class="plan-timeline">${items}</ol>
+        ${warnings}
+    `;
+
+    box.querySelectorAll('.plan-map-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const place = planPlaces[btn.dataset.place];
+            if (place) showMap(place);
+        });
+    });
+}
+
+// ─── Directorio de ciudades (autocompletado y accesos rápidos) ───
+const FEATURED_CITIES = ['madrid', 'barcelona', 'rome', 'paris', 'oporto', 'florencia', 'bangkok', 'tokyo', 'new-york', 'ciudad-de-mexico'];
+
+async function loadCityDirectory() {
+    try {
+        const res = await fetch('/api/cities');
+        if (!res.ok) return;
+        const payload = await res.json();
+        const list = Array.isArray(payload.data) ? payload.data : [];
+
+        const datalist = document.getElementById('city-options');
+        if (datalist) {
+            datalist.innerHTML = list.map(city => `<option value="${esc(city.name)}"></option>`).join('');
+        }
+
+        const quick = document.getElementById('quick-cities');
+        if (quick) {
+            const bySlug = new Map(list.map(city => [city.cityId, city]));
+            const picks = FEATURED_CITIES.map(slug => bySlug.get(slug)).filter(Boolean);
+            if (!picks.length) return;
+            quick.innerHTML = '<span class="quick-label">Prueba con</span>' + picks.map(city =>
+                `<button type="button" class="quick-chip" data-city="${esc(city.name)}">${esc(city.name)}</button>`
+            ).join('');
+            quick.querySelectorAll('.quick-chip').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.getElementById('search-input').value = btn.dataset.city;
+                    document.getElementById('search-form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+                });
+            });
+        }
+    } catch (err) {
+        console.debug('Sin directorio de ciudades:', err);
+    }
 }
 
 // ─── Map ──────────────────────────────────────────────
@@ -429,6 +632,7 @@ async function searchPlaces(query) {
             err.message || 'Error al buscar lugares. Inténtalo de nuevo.',
             err.code === 'NO_VERIFIED_DATA' ? '🔎' : '⚠️'
         );
+        hidePlan();
         return [];
     }
 }
@@ -474,6 +678,8 @@ document.addEventListener('DOMContentLoaded', () => {
             displayRecommendations(results, query);
             document.getElementById('recommendations')
                 .scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+            hidePlan();
         }
     });
 
@@ -485,6 +691,8 @@ document.addEventListener('DOMContentLoaded', () => {
         chip.classList.add('active');
         activeCategory = chip.dataset.category;
         renderFilteredPlaces();
+        const planPanel = document.getElementById('day-plan');
+        if (planPanel && !planPanel.hidden) loadPlan();
     });
 
     // Map modal close
@@ -519,6 +727,10 @@ document.addEventListener('DOMContentLoaded', () => {
             first.focus();
         }
     });
+
+    // Plan de día y directorio de ciudades (si la API responde)
+    initPlan();
+    loadCityDirectory();
 
     // Expose for nav updates
     window.displayRecommendations = displayRecommendations;

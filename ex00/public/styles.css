@@ -952,3 +952,346 @@ nav {
     color: var(--text-muted);
     letter-spacing: 0.01em;
 }
+
+
+/* ─── v2.3: plan de día y acceso rápido a ciudades ───── */
+.quick-cities {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 1rem;
+}
+
+.quick-cities:empty {
+    display: none;
+}
+
+.quick-label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.quick-chip {
+    font: inherit;
+    font-size: 0.78rem;
+    padding: 0.28rem 0.7rem;
+    border-radius: 100px;
+    border: 1px solid var(--border-light);
+    background: rgba(124, 58, 237, 0.08);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.quick-chip:hover,
+.quick-chip:focus-visible {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    background: rgba(124, 58, 237, 0.2);
+    outline: none;
+}
+
+.day-plan {
+    max-width: 1200px;
+    margin: 0 auto 0.5rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, rgba(17, 17, 34, 0.92), rgba(13, 13, 26, 0.92));
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 84px;
+}
+
+.day-plan[hidden] {
+    display: none;
+}
+
+.plan-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+}
+
+.plan-hint {
+    margin-top: 0.25rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    max-width: 62ch;
+}
+
+.plan-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    align-items: flex-start;
+}
+
+.plan-controls-secondary {
+    margin-top: 0.75rem;
+}
+
+.plan-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.plan-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.plan-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.plan-chip {
+    font: inherit;
+    font-size: 0.78rem;
+    padding: 0.34rem 0.75rem;
+    border-radius: 100px;
+    border: 1px solid var(--border-light);
+    background: var(--bg-input);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.plan-chip:hover,
+.plan-chip:focus-visible {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    outline: none;
+}
+
+.plan-chip.is-active {
+    background: rgba(124, 58, 237, 0.22);
+    border-color: var(--accent);
+    color: var(--accent-light);
+    box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.25);
+}
+
+.plan-time {
+    font: inherit;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.55rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-light);
+    background: var(--bg-input);
+    color: var(--text-primary);
+    color-scheme: dark;
+}
+
+.plan-more {
+    margin-top: 0.9rem;
+}
+
+.plan-more summary {
+    cursor: pointer;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    width: fit-content;
+}
+
+.plan-more summary:hover,
+.plan-more summary:focus-visible {
+    color: var(--accent-light);
+    outline: none;
+}
+
+.plan-result {
+    margin-top: 1rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    min-height: 2rem;
+}
+
+.plan-loading,
+.plan-empty,
+.plan-error {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.plan-error {
+    color: var(--danger);
+}
+
+.plan-summary {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+}
+
+.plan-honesty {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.plan-timeline {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 0 0 0.25rem;
+    padding: 0;
+}
+
+.plan-stop {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.plan-times {
+    flex: 0 0 5.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent-light);
+}
+
+.plan-time-sep {
+    display: none;
+}
+
+.plan-times .plan-time-arrive,
+.plan-times span:last-child {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.plan-stop-body {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.plan-stop-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.55rem;
+}
+
+.plan-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    border-radius: 50%;
+    background: rgba(124, 58, 237, 0.22);
+    color: var(--accent-light);
+    font-size: 0.72rem;
+    font-weight: 700;
+    flex: 0 0 auto;
+}
+
+.plan-stop-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.plan-tier {
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.16rem 0.5rem;
+    border-radius: 100px;
+    background: rgba(6, 60, 46, 0.85);
+    border: 1px solid rgba(16, 185, 129, 0.55);
+    color: #a7f3d0;
+}
+
+.plan-reasons {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.45rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+}
+
+.plan-reasons li {
+    font-size: 0.74rem;
+    line-height: 1.4;
+    padding: 0.2rem 0.5rem;
+    border-radius: 100px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.02);
+    color: var(--text-secondary);
+}
+
+.plan-map-btn {
+    font: inherit;
+    font-size: 0.74rem;
+    margin-top: 0.55rem;
+    padding: 0.28rem 0.65rem;
+    border-radius: 100px;
+    border: 1px solid var(--border-light);
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.plan-map-btn:hover,
+.plan-map-btn:focus-visible {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    outline: none;
+}
+
+.plan-warning {
+    margin-top: 0.6rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: #fbbf24;
+}
+
+@media (max-width: 640px) {
+    .day-plan {
+        margin: 0 1rem 0.5rem;
+        padding: 1rem;
+    }
+
+    .plan-controls {
+        gap: 0.7rem 1rem;
+    }
+
+    .plan-stop {
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    .plan-times {
+        flex-direction: row;
+        gap: 0.4rem;
+        align-items: center;
+    }
+
+    .plan-time-sep {
+        display: inline;
+        color: var(--text-muted);
+    }
+}
