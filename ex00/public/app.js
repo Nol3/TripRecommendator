@@ -7,9 +7,9 @@ let mapMarkers = [];
 let lastFocused = null;
 
 const defaultPlaces = [
-    { id: 1, title: 'Barcelona', description: 'Ciudad cosmopolita con arquitectura única de Gaudí', image: './assets/barcelona.jpg', rating: 4.8, lat: 41.3851, lng: 2.1734, category: 'cultura' },
-    { id: 2, title: 'Madrid', description: 'Capital cultural con museos de clase mundial', image: './assets/madrid.jpg', rating: 4.7, lat: 40.4168, lng: -3.7038, category: 'historia' },
-    { id: 3, title: 'Valencia', description: 'Ciudad de las artes y las ciencias junto al mar', image: './assets/valencia.jpg', rating: 4.6, lat: 39.4699, lng: -0.3763, category: 'ocio' }
+    { id: 1, title: 'Barcelona', description: 'Ciudad cosmopolita con arquitectura única de Gaudí', image: './assets/barcelona.jpg', lat: 41.3851, lng: 2.1734, category: 'cultura' },
+    { id: 2, title: 'Madrid', description: 'Capital cultural con museos de clase mundial', image: './assets/madrid.jpg', lat: 40.4168, lng: -3.7038, category: 'historia' },
+    { id: 3, title: 'Valencia', description: 'Ciudad de las artes y las ciencias junto al mar', image: './assets/valencia.jpg', lat: 39.4699, lng: -0.3763, category: 'ocio' }
 ];
 
 const CATEGORY_LABELS = { cultura: 'Cultura', gastronomia: 'Gastronomía', naturaleza: 'Naturaleza', historia: 'Historia', ocio: 'Ocio' };
@@ -34,6 +34,25 @@ function placeWhy(place) { return place.whyVisit || place.description || ''; }
 function placeImage(place) {
     if (!place.image) return '';
     return typeof place.image === 'string' ? place.image : (place.image.url || '');
+}
+
+function signalsMarkup(place) {
+    const signals = Array.isArray(place.localSignals) ? place.localSignals : [];
+    return signals.filter(sig => sig && sig.text).map(sig => {
+        const src = sig.source || {};
+        const label = SOURCE_LABELS[src.source] || 'guía local';
+        const caption = src.url
+            ? `<a class="card-signal-source" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">Perspectiva de guía local · ${esc(label)}</a>`
+            : '<span class="card-signal-source">Perspectiva de guía local</span>';
+        return `<figure class="card-signal"><blockquote class="card-signal-text">“${esc(sig.text)}”</blockquote><figcaption>${caption}</figcaption></figure>`;
+    }).join('');
+}
+
+function connectedMarkup(place) {
+    const list = Array.isArray(place.connected) ? place.connected.filter(c => c && c.id && c.name) : [];
+    if (!list.length) return '';
+    const chips = list.map(c => `<button type="button" class="connected-chip" data-id="${esc(c.id)}" title="Ir a ${esc(c.name)}">${esc(c.name)} · ${esc(c.walkMinutes)} min a pie</button>`).join('');
+    return `<div class="card-connected"><span class="card-connected-label">Conecta con</span>${chips}</div>`;
 }
 
 function sourceInfo(place) {
@@ -207,9 +226,12 @@ function renderFilteredPlaces() {
         const story = place.story
             ? `<details class="card-story"><summary>Historia</summary><p>${esc(place.story)}</p></details>`
             : '';
+        const connected = connectedMarkup(place);
+        const signals = signalsMarkup(place);
 
         const card = document.createElement('article');
         card.className = 'card';
+        card.dataset.placeId = place.id;
         card.innerHTML = `
             <div class="card-image-wrapper">
                 <div class="card-noimg" aria-hidden="true"><span>${CATEGORY_ICONS[category] || '🗺️'}</span></div>
@@ -221,7 +243,9 @@ function renderFilteredPlaces() {
                 <h3 class="card-title">${esc(name)}</h3>
                 <p class="card-description">${esc(placeWhy(place))}</p>
                 ${meta ? `<div class="card-meta">${meta}</div>` : ''}
+                ${connected}
                 ${story}
+                ${signals}
                 <div class="card-actions">
                     <button class="btn btn-primary show-map" type="button">
                         🗺 Ver en mapa
@@ -238,6 +262,18 @@ function renderFilteredPlaces() {
 
         const imgEl = card.querySelector('.card-image');
         if (imgEl) imgEl.addEventListener('error', () => imgEl.remove());
+
+        card.querySelectorAll('.connected-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                const targetId = chip.dataset.id;
+                const cards = Array.from(document.querySelectorAll('.card[data-place-id]'));
+                const target = cards.find(el => el.dataset.placeId === targetId);
+                if (!target) return;
+                target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                target.classList.add('card-highlight');
+                setTimeout(() => target.classList.remove('card-highlight'), 1600);
+            });
+        });
 
         card.querySelector('.show-map').addEventListener('click', () => showMap(place));
 

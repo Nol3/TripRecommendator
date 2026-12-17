@@ -63,7 +63,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Donostiako_Alde_Zaharra%2C_Euskal_Herria.jpg/960px-Donostiako_Alde_Zaharra%2C_Euskal_Herria.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Parte_Vieja"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q3329346",
+          "name": "Museo San Telmo",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q2030934",
+          "name": "Monte Urgull",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q2349872",
+          "name": "Palacio de Congresos y Auditorio Kursaal",
+          "walkMinutes": 9
+        }
+      ]
     },
     {
       "id": "wd:Q2030934",
@@ -92,7 +109,126 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2018_04_05_donostia_005.jpg/960px-2018_04_05_donostia_005.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Monte_Urgull"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q3329346",
+          "name": "Museo San Telmo",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2265048",
+          "name": "Parte Vieja",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q2349872",
+          "name": "Palacio de Congresos y Auditorio Kursaal",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3329346",
+      "name": "Museo San Telmo",
+      "cityId": "san-sebastian",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo San Telmo es el museo municipal de la ciudad de San Sebastián , consagrado a ilustrar la evolución de la sociedad vasca, mayormente mediante piezas de etnografía y Bellas Artes.",
+      "lat": 43.32477,
+      "lng": -1.985301,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_San_Telmo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se abrió en su actual sede en 1932, si bien se había fundado treinta años antes, en 1902, por lo que es el museo más antiguo de la comunidad autónoma del País Vasco. Tras una prolongada controversia sobre su perfil y futuras funciones, fue sometido a un ambicioso trabajo de ampliación y reforma (2007-2010) que se…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/San_Sebastian_-_San_Telmo_07.jpg/330px-San_Sebastian_-_San_Telmo_07.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_San_Telmo"
+      },
+      "localSignals": [
+        {
+          "text": "que actualmente se emplaza en un antiguo convento dominico de mediados del siglo XVI, cuyo claustro y torreón fueron declarados Monumento Nacional en 1913. Posee una variada colección de esculturas, cuadros, grabados, figuras egipcias, armas, cerámica,…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Sebasti%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2265048",
+          "name": "Parte Vieja",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q2030934",
+          "name": "Monte Urgull",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2349872",
+          "name": "Palacio de Congresos y Auditorio Kursaal",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2349872",
+      "name": "Palacio de Congresos y Auditorio Kursaal",
+      "cityId": "san-sebastian",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Palacio de Congresos y Auditorio Kursaal es un complejo arquitectónico constituido de un gran auditorio, una gran sala de cámara, salas polivalentes y salas de exposiciones proyectado…",
+      "lat": 43.324444,
+      "lng": -1.979082,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_congresos_y_auditorio_Kursaal",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se inauguró en 1999, y es, desde entonces, la sede principal del Festival de Cine de San Sebastián.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Donostia_-_52508974437.jpg/330px-Donostia_-_52508974437.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_congresos_y_auditorio_Kursaal"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2265048",
+          "name": "Parte Vieja",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q3329346",
+          "name": "Museo San Telmo",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q2030934",
+          "name": "Monte Urgull",
+          "walkMinutes": 15
+        }
+      ]
     }
   ]
 }

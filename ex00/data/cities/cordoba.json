@@ -34,7 +34,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mosque_Cordoba_edited.jpg/960px-Mosque_Cordoba_edited.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q9016261",
+          "name": "Barrio de la Judería",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q97625652",
+          "name": "Puente romano de Córdoba",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q212625",
+          "name": "Alcázar de los Reyes Cristianos",
+          "walkMinutes": 6
+        }
+      ]
     },
     {
       "id": "wd:Q9016261",
@@ -63,7 +80,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cordoba%2C_Spain_%2811174916253%29.jpg/960px-Cordoba%2C_Spain_%2811174916253%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Juder%C3%ADa_de_C%C3%B3rdoba"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q33200",
+          "name": "Mezquita-Catedral de Córdoba",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q212625",
+          "name": "Alcázar de los Reyes Cristianos",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q97625652",
+          "name": "Puente romano de Córdoba",
+          "walkMinutes": 8
+        }
+      ]
     },
     {
       "id": "wd:Q212625",
@@ -92,7 +126,116 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Spain_Cordoba_quality_image.jpg/960px-Spain_Cordoba_quality_image.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_los_Reyes_Cristianos"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q9016261",
+          "name": "Barrio de la Judería",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q33200",
+          "name": "Mezquita-Catedral de Córdoba",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q97625652",
+          "name": "Puente romano de Córdoba",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q97625652",
+      "name": "Puente romano de Córdoba",
+      "cityId": "cordoba",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El puente romano de Córdoba cruza sobre el río Guadalquivir a su paso por Córdoba, y une el barrio del Campo de la Verdad con el Barrio de la Catedral.",
+      "lat": 37.876625,
+      "lng": -4.777884,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_romano_de_C%C3%B3rdoba",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es también conocido como el puente Viejo, ya que fue el único puente con que contó la ciudad durante veinte siglos, hasta la construcción del puente de San Rafael a mediados del siglo XX. El 9 de enero de 2008 se inauguró la mayor remodelación que el puente Romano ha tenido en su historia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Puente_Romano_Cordoba.jpg/330px-Puente_Romano_Cordoba.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_romano_de_C%C3%B3rdoba"
+      },
+      "connected": [
+        {
+          "id": "wd:Q97625199",
+          "name": "Torre de la Calahorra",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q33200",
+          "name": "Mezquita-Catedral de Córdoba",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q212625",
+          "name": "Alcázar de los Reyes Cristianos",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q97625199",
+      "name": "Torre de la Calahorra",
+      "cityId": "cordoba",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La torre de la Calahorra es una fortaleza de origen islámico concebida como entrada y protección del puente romano de Córdoba .",
+      "lat": 37.875649,
+      "lng": -4.776589,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_la_Calahorra_(C%C3%B3rdoba)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue declarada conjunto histórico-artístico en 1931, junto con el puente romano y la puerta del puente. Forma parte del centro histórico de Córdoba que fue declarado Patrimonio de la Humanidad por la Unesco en 1994. Alberga la sede del Museo Vivo de al-Ándalus, inaugurado en 1987 y gestionado por la Fundación Paradigma…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Torre_de_la_Calahorra_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/330px-Torre_de_la_Calahorra_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_la_Calahorra_(C%C3%B3rdoba)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q97625652",
+          "name": "Puente romano de Córdoba",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q33200",
+          "name": "Mezquita-Catedral de Córdoba",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q212625",
+          "name": "Alcázar de los Reyes Cristianos",
+          "walkMinutes": 8
+        }
+      ]
     }
   ]
 }

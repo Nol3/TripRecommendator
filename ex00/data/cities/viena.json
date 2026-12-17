@@ -1,0 +1,196 @@
+{
+  "cityId": "viena",
+  "name": "Viena",
+  "center": {
+    "lat": 48.208333,
+    "lng": 16.3725
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q211818",
+      "name": "Palacio Belvedere",
+      "cityId": "viena",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El palacio [del] Belvedere es un conjunto palaciego de estilo barroco situado en la calle Príncipe Eugenio, 27 de Viena .",
+      "lat": 48.1934,
+      "lng": 16.380519,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Belvedere",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El conjunto, uno de los mayores en estilo barroco de la capital, consta de los dos palacios Belvedere, convertidos ahora en museo, y de un tercero, el palacio Schwarzenberg, transformado en hotel. Los dos palacios principales están unidos por unos jardines organizados en tres niveles que representan diversas alegorías.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vienna-_Belvedere_-_52051400437.jpg/330px-Vienna-_Belvedere_-_52051400437.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Belvedere"
+      },
+      "localSignals": [
+        {
+          "text": "Con sus dos palacios es un lugar también atractivo. Si se vas andando desde El Teatro de la Opera en media hora podrás ver algunos edificios y plazas interesantes, la San Carlos, la embajada de Francia, el monumento a los soldados Rusos que intervinieron…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Viena",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5943",
+      "name": "Catedral de San Esteban",
+      "cityId": "viena",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral de San Esteban es la iglesia principal de la arquidiócesis de Viena y la sede de su arzobispo.",
+      "lat": 48.208427,
+      "lng": 16.373256,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_San_Esteban_(Viena)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada en la plaza de San Esteban (Stephansplatz), en pleno centro de la capital austríaca. La obra fue iniciada por Rodolfo IV de Austria y se levanta sobre las ruinas de dos iglesias anteriores, siendo la primera de ellas una parroquia consagrada en 1147. El edificio experimentó también varias reformas y…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Wien_-_Stephansdom.JPG/330px-Wien_-_Stephansdom.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_San_Esteban_(Viena)"
+      },
+      "localSignals": [
+        {
+          "text": "Situado en el mismo centro y donde convergen las calles comerciales del centro. La calle Karntnerstrasse y el Graben donde está el monumento a la peste, tienen su punto de unión en la Plaza donde se encuentra la Catedral gótica más importante de Viena",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Viena",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q131330",
+      "name": "Palacio de Schönbrunn",
+      "cityId": "viena",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Palacio de Schönbrunn fue la principal residencia de verano de los soberanos de la casa de Habsburgo, situada en Hietzing, el 13.º distrito de Viena .",
+      "lat": 48.18479,
+      "lng": 16.31227,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Sch%C3%B6nbrunn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El nombre Schönbrunn tiene sus orígenes en un pozo artesiano del que se obtenía el agua que consumía la corte.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/330px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Sch%C3%B6nbrunn"
+      }
+    },
+    {
+      "id": "wd:Q700751",
+      "name": "Heeresgeschichtliches Museum",
+      "cityId": "viena",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo de Historia Militar de Viena es el museo del ejército austríaco.",
+      "lat": 48.185361,
+      "lng": 16.387389,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Historia_Militar_de_Viena",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es el museo de historia militar más antiguo del mundo y el más grande construido con este propósito. Documenta la historia del ejército austríaco a partir del siglo XVI hasta 1955. El museo se encuentra en el arsenal de Viena, en el barrio de Landstraße, cerca del Belvedere.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Arsenal_Heeresgeschichtliches_Museum_Mittelbau-DSC_8010w.jpg/330px-Arsenal_Heeresgeschichtliches_Museum_Mittelbau-DSC_8010w.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Historia_Militar_de_Viena"
+      },
+      "localSignals": [
+        {
+          "text": "Un enorme museo con armas y mapas militares de diferentes épocas. También se puede ver el coche descapotable en el que el archiduque Francisco Fernando, último príncipe austriaco se transportaba y su chaleco con sangre",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Viena",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q699943",
+      "name": "Museumsquartier",
+      "cityId": "viena",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museumsquartier es un complejo cultural situado en Viena, Austria.",
+      "lat": 48.203333,
+      "lng": 16.358889,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museumsquartier",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Con sus 60,000 m² es el octavo espacio cultural más grande del mundo. Se encuentra ubicado en el séptimo distrito de la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/MuseumsQuartier.png/330px-MuseumsQuartier.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museumsquartier"
+      },
+      "localSignals": [
+        {
+          "text": "una plaza con varios museos, la cual hace parte del palacio imperial: Leopoldmuseum (pintura austríaca de los siglos XIX y XX. Se pueden ver, sobre todo, obras maestras de Gustav Klimt, Richard Gerstl, Koloman Moser y Oskar Kokoschka); MUMOK (arte moderno…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Viena",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

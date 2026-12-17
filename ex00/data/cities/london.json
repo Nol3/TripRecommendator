@@ -34,7 +34,14 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Big_Ben_Tower_October_2026_%28cropped%29.jpg/960px-Big_Ben_Tower_October_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Big_Ben"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q216914",
+          "name": "St. James’s Park",
+          "walkMinutes": 14
+        }
+      ]
     },
     {
       "id": "wd:Q6373",
@@ -63,7 +70,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/960px-British_Museum_from_NE_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Brit%C3%A1nico"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Impresionante museo, centrado principalmente en la Edad Antigua (Egipto, Roma y Grecia). La \"adquisición\" británica es bastante amplia con restos del Partenón Griego, la piedra Roseta y mucho más. Es aconsejable seguir las indicaciones del propio museo que…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Londres",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q83125",
@@ -92,7 +109,114 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tower_Bridge_London_Feb_2006.jpg/960px-Tower_Bridge_London_Feb_2006.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_la_Torre"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "El icónico puente del siglo XIX, ubicado junto a la Torre de Londres, cerca de la City, está decorado con altas torres y un puente levadizo. El público puede acceder al interior del puente a través de la Exposición del Tower Bridge, cuyas entradas se…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Londres",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q216914",
+      "name": "St. James’s Park",
+      "cityId": "london",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "St. James's Park es un parque británico que cuenta con una extensión de 23 hectáreas en la zona de Westminster, en el centro de Londres. Es el más antiguo de los Parques Reales de la ciudad…",
+      "lat": 51.5025,
+      "lng": -0.135,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/St._James's_Park",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "James's Park es un parque británico que cuenta con una extensión de 23 hectáreas en la zona de Westminster, en el centro de Londres. Es el más antiguo de los Parques Reales de la ciudad y se encuentra en el extremo sur de la zona de St. James, que fue nombrado en honor de un hospital de leprosos dedicado a Santiago el…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/St._James%27s_Park_2009.jpg/330px-St._James%27s_Park_2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/St._James's_Park"
+      },
+      "localSignals": [
+        {
+          "text": "está situado entre el Palacio de Buckingham y Horse Guards Parade, cuenta con encantadores y románticos jardines, ideales para hacer picnics y pasear. ver desde lejos Downing St (residencia oficial del primer Ministro)",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Londres",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q41225",
+          "name": "Big Ben",
+          "walkMinutes": 14
+        },
+        {
+          "id": "wd:Q270920",
+          "name": "Real Academia de Artes",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q270920",
+      "name": "Real Academia de Artes",
+      "cityId": "london",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Real Academia de Artes es una institución artística de Londres, con sede en Burlington House, sobre la calle Piccadilly.",
+      "lat": 51.509167,
+      "lng": -0.139444,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Real_Academia_de_Artes",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Promueve el conocimiento, entendimiento y práctica de las artes visuales internacionalmente.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Royal_academy_of_arts_20050523.jpg/330px-Royal_academy_of_arts_20050523.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Real_Academia_de_Artes"
+      },
+      "localSignals": [
+        {
+          "text": "Este museo, que también es el equivalente británico a la Academia de Bellas Artes, alberga las exposiciones temporales más importantes de la ciudad. Domingo a jueves de 10 a 18h; y viernes y sábados, de 10 a 22h",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Londres",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q216914",
+          "name": "St. James’s Park",
+          "walkMinutes": 15
+        }
+      ]
     }
   ]
 }

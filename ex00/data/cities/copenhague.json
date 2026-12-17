@@ -1,0 +1,205 @@
+{
+  "cityId": "copenhague",
+  "name": "Copenhague",
+  "center": {
+    "lat": 55.676111,
+    "lng": 12.568889
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q211053",
+      "name": "Palacio de Amalienborg",
+      "cityId": "copenhague",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Palacio de Amalienborg es la residencia de la familia real danesa en Copenhague.",
+      "lat": 55.684028,
+      "lng": 12.593333,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Amalienborg",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está compuesta por cuatro edificios de estilo rococó, realizados por el arquitecto Nicolai Eigtved entre 1750 y 1768, como residencia de diferentes familias de la nobleza danesa. Se convirtieron en residencia real en 1794 cuando un incendio destruyó el Palacio real de Copenhague. Actualmente, la familia real danesa lo…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Amalienborg_Palace_-_aerial_view.jpg/330px-Amalienborg_Palace_-_aerial_view.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Amalienborg"
+      },
+      "connected": [
+        {
+          "id": "wd:Q943946",
+          "name": "Nyhavn",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q838297",
+          "name": "Ópera de Copenhague",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q110289",
+      "name": "Jardines de Tivoli",
+      "cityId": "copenhague",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Los Jardines Tivoli son una de las mayores atracciones en el centro del actual Copenhague, en Dinamarca.",
+      "lat": 55.673611,
+      "lng": 12.568333,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jardines_Tivoli",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tivoligardens2.jpg/330px-Tivoligardens2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jardines_Tivoli"
+      },
+      "connected": [
+        {
+          "id": "wd:Q648166",
+          "name": "Museo Nacional de Dinamarca",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q943946",
+      "name": "Nyhavn",
+      "cityId": "copenhague",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "Nyhavn es un paseo marítimo, canal y zona de esparcimiento del siglo XVII situado en Copenhague, Dinamarca.",
+      "lat": 55.67987,
+      "lng": 12.59041,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Nyhavn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se extiende desde Kongens Nytorv hasta el puerto, al sur del Skuespilhuset. Dispone de petit hôtels de colores brillantes propios de los siglos XVII y comienzos del XVIII, bares, cafeterías y restaurantes. Sirve como un \"puerto patrimonial\" y muchos barcos históricos de madera.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nyhavn_Copenhagen_2.jpg/330px-Nyhavn_Copenhagen_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Nyhavn"
+      },
+      "connected": [
+        {
+          "id": "wd:Q211053",
+          "name": "Palacio de Amalienborg",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q838297",
+          "name": "Ópera de Copenhague",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q648166",
+      "name": "Museo Nacional de Dinamarca",
+      "cityId": "copenhague",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Nacional de Dinamarca localizado en Copenhague es el mayor museo danés de historia cultural.",
+      "lat": 55.674722,
+      "lng": 12.574722,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Dinamarca",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Aunque su colección se centra en la historia de Dinamarca y del pueblo danés, también exhibe colecciones de varias partes del mundo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nationalmuseet_logo.svg/langes-330px-Nationalmuseet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Dinamarca"
+      },
+      "connected": [
+        {
+          "id": "wd:Q110289",
+          "name": "Jardines de Tivoli",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q838297",
+      "name": "Ópera de Copenhague",
+      "cityId": "copenhague",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Ópera de Copenhague es el teatro nacional de ópera de Dinamarca en Copenhague, considerado uno de los teatros más modernos del mundo.",
+      "lat": 55.681944,
+      "lng": 12.600556,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/%C3%93pera_de_Copenhague",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra también entre las óperas más costosas del planeta con un precio de construcción superior a los 300 millones de dólares. Cuenta con dos sedes, el moderno edificio inaugurado en 2005 y el Teatro Real de Copenhague, antiguo teatro que ha quedado reservado para otras obras.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Copenhagen_Opera_House_2014_04.jpg/330px-Copenhagen_Opera_House_2014_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/%C3%93pera_de_Copenhague"
+      },
+      "connected": [
+        {
+          "id": "wd:Q211053",
+          "name": "Palacio de Amalienborg",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q943946",
+          "name": "Nyhavn",
+          "walkMinutes": 13
+        }
+      ]
+    }
+  ]
+}

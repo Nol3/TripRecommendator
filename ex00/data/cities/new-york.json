@@ -93,6 +93,64 @@
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/MoMA"
       }
+    },
+    {
+      "id": "wd:Q843869",
+      "name": "High Line",
+      "cityId": "new-york",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "El High Line es un parque lineal de 1,45 millas de largo en el distrito de Manhattan en Nueva York.",
+      "lat": 40.7483,
+      "lng": -74.005,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/High_Line_(Nueva_York)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Este parque se encuentra en una sección elevada de la línea West Side Line de la extinta compañía de ferrocarriles New York Central Railroad. Inspirados por el Coulée verte René-Dumont de París, un proyecto similar de 4,7 kilómetros completado en 1993, el High Line se concibió como una pasarela verde elevada y parque…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/High_Line_20th_Street_looking_downtown.jpg/330px-High_Line_20th_Street_looking_downtown.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/High_Line_(Nueva_York)"
+      }
+    },
+    {
+      "id": "wd:Q11290",
+      "name": "Grand Central Terminal",
+      "cityId": "new-york",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Terminal Grand Central es una estación terminal en la Calle 42 y la Avenida Park en Midtown Manhattan en la ciudad de Nueva York.",
+      "lat": 40.752778,
+      "lng": -73.977222,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Grand_Central_Terminal",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Construida y nombrada por el Ferrocarril Central de Nueva York en el apogeo de los trenes de larga distancia de Estados Unidos, es la estación de trenes más grande del mundo por número de andenes: 44, con 67 vías a lo largo de la estación. Hay dos niveles, ambos subterráneos, con 41 vías en el nivel superior y 26 en…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Grand_Central_Station_Main_Concourse_Jan_2006.jpg/330px-Grand_Central_Station_Main_Concourse_Jan_2006.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Grand_Central_Terminal"
+      }
     }
   ]
 }

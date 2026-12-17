@@ -1,0 +1,233 @@
+{
+  "cityId": "praga",
+  "name": "Praga",
+  "center": {
+    "lat": 50.0875,
+    "lng": 14.421389
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q193369",
+      "name": "Castillo de Praga",
+      "cityId": "praga",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El castillo de Praga es un castillo situado en Praga que sirve como la residencia y el lugar de trabajo oficial del presidente de la República Checa.",
+      "lat": 50.09,
+      "lng": 14.4,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Praga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Construido a partir del siglo ix, el castillo ha sido desde entonces la sede del poder de los reyes de Bohemia, los emperadores del Sacro Imperio Romano Germánico y los presidentes de Checoslovaquia. Como tal, el término «castillo de Praga», o simplemente el «castillo» o «hrad», se usa a menudo como metonimia para…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg/330px-Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Praga"
+      },
+      "localSignals": [
+        {
+          "text": "Antigua sede del rey, ahora sede del presidente checo. Es la principal atracción turística de Praga, por lo que se esperan multitudes y largas colas, especialmente durante la temporada alta. Lo mejor es llegar temprano, en cuanto abre el castillo. Al igual…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Praga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q12256",
+          "name": "Petřínská rozhledna",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q729370",
+      "name": "Reloj astronómico de Praga",
+      "cityId": "praga",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El Reloj Astronómico de Praga es un reloj astronómico medieval localizado en Praga, la capital de la República Checa, situado en 50°5′13.23″N 14°25′15.30″E.",
+      "lat": 50.08699,
+      "lng": 14.4207,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Reloj_astron%C3%B3mico_de_Praga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El reloj se encuentra en la pared sur del Ayuntamiento de la Ciudad Vieja de Praga, siendo una popular atracción turística.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Prague_Clock_Tower.jpg/330px-Prague_Clock_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Reloj_astron%C3%B3mico_de_Praga"
+      },
+      "localSignals": [
+        {
+          "text": "Famoso reloj astronómico de 1410. Cada hora en punto se congregan delante del reloj multitud de curiosos para observar una pequeña representación donde aparecen la Muerte con su guadaña, los Apóstoles y un gallo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Praga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q204871",
+          "name": "puente Carlos",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q204871",
+      "name": "puente Carlos",
+      "cityId": "praga",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El puente de Carlos es el puente más viejo de Praga y atraviesa el río Moldava de la Ciudad Vieja a la Ciudad Pequeña.",
+      "lat": 50.086389,
+      "lng": 14.411944,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Carlos",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Karl%C5%AFv_most_z_Kampy.JPG/330px-Karl%C5%AFv_most_z_Kampy.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Carlos"
+      },
+      "localSignals": [
+        {
+          "text": "Conecta la Ciudad Vieja con la Ciudad Pequeña. Encargado por el rey checo y emperador del Sacro Imperio Romano Germánico Carlos IV, construido entre 1357 y 1402, es uno de los puentes de piedra históricos más interesantes de Europa. Tiene 516 metros de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Praga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q729370",
+          "name": "Reloj astronómico de Praga",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1413217",
+      "name": "Torre de Televisión de Žižkov",
+      "cityId": "praga",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Torre de televisión de Žižkov es una singular torre de radiodifusión construida en Praga, República Checa entre 1985 y 1992.",
+      "lat": 50.080833,
+      "lng": 14.451389,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_televisi%C3%B3n_de_%C5%BDi%C5%BEkov",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Diseñada por el arquitecto Václav Aulický y el ingeniero estructural Jiří Kozák, se eleva sobre el skyline tradicional de la ciudad desde su posición en la cima de una colina en el distrito de Žižkov, de la que toma su nombre. Es un ejemplo de arquitectura high-tech.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Prague_07-2016_View_from_Petrinska_Tower_img3.jpg/330px-Prague_07-2016_View_from_Petrinska_Tower_img3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_televisi%C3%B3n_de_%C5%BDi%C5%BEkov"
+      },
+      "localSignals": [
+        {
+          "text": "Con sus 216 metros de altura, es visible desde casi toda la ciudad. En su torre se pueden contemplar unas extrañas esculturas con forma de bebés escalando la torre. Son otras de las esculturas de David Černý llamadas Miminka Babies. Sólo si se dispone de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Praga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q12256",
+      "name": "Petřínská rozhledna",
+      "cityId": "praga",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Torre de Observación de Petřín es una torre de observación realizada con una estructura reticulada metálica de 58,70 metros de altura localizada en Praga, con un parecido muy importante…",
+      "lat": 50.083544,
+      "lng": 14.39505,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_observaci%C3%B3n_de_Pet%C5%99%C3%ADn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra sobre una colina de relativa importancia, por lo que culmina a una altura similar a la de la Torre Eiffel. La torre fue construida en 1891 para la Exposición del Jubileo Nacional de Praga y fue utilizada como torre de observación, así como también como torre de radiotransmisión. Hoy la torre es una…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img5.jpg/330px-Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_observaci%C3%B3n_de_Pet%C5%99%C3%ADn"
+      },
+      "localSignals": [
+        {
+          "text": "Una versión más pequeña de la Torre Eiffel en la cima de la colina de Petrin, con vistas a Praga. Los terrenos cercanos a la torre albergan un jardín de rosas formal, de libre acceso",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Praga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q193369",
+          "name": "Castillo de Praga",
+          "walkMinutes": 15
+        }
+      ]
+    }
+  ]
+}

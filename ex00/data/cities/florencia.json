@@ -1,0 +1,254 @@
+{
+  "cityId": "florencia",
+  "name": "Florencia",
+  "center": {
+    "lat": 43.771389,
+    "lng": 11.254167
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q51252",
+      "name": "Galería Uffizi",
+      "cityId": "florencia",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La Galería Uffizi es un palacio y museo de Florencia que posee una de las más antiguas e importantes colecciones de arte del mundo.",
+      "lat": 43.768333,
+      "lng": 11.255278,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 2,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Galer%C3%ADa_Uffizi",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una de las atracciones turísticas más visitadas de Florencia y la pinacoteca más concurrida de Italia, que en 2019 recibió 2,8 millones de visitantes.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Florence%2C_Italy_Uffizi_Museum_-_panoramio_%285%29.jpg/330px-Florence%2C_Italy_Uffizi_Museum_-_panoramio_%285%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Galer%C3%ADa_Uffizi"
+      },
+      "localSignals": [
+        {
+          "text": "Se encuentra en un palacio de finales del siglo XVI diseñado por Vasari, con dos alas que encierran un patio largo y estrecho. La Galería Uffizi se especializa en el Renacimiento, así que, aunque se representan estilos posteriores, los ejemplos son…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Florencia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q208633",
+          "name": "Ponte Vecchio",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q191739",
+          "name": "Santa María del Fiore",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q191739",
+      "name": "Santa María del Fiore",
+      "cityId": "florencia",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La basílica catedral metropolitana de Santa María de la Flor, es la sede episcopal de la arquidiócesis de Florencia, Italia.",
+      "lat": 43.773056,
+      "lng": 11.256944,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_del_Fiore",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una de las obras maestras de la primera arquitectura renacentista del Renacimiento italiano.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/View_of_Santa_Maria_del_Fiore_in_Florence.jpg/330px-View_of_Santa_Maria_del_Fiore_in_Florence.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_del_Fiore"
+      },
+      "localSignals": [
+        {
+          "text": "La catedral de Florencia \"Duomo\" es una obra maestra de Brunelleschi, por una tarifa extra puede subir al campanario de Giotto o visitar el Baptisterio",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Florencia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q10855544",
+          "name": "Galería de la Academia de Florencia",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q51252",
+          "name": "Galería Uffizi",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q208633",
+          "name": "Ponte Vecchio",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q208633",
+      "name": "Ponte Vecchio",
+      "cityId": "florencia",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Ponte Vecchio es un puente medieval sobre el río Arno en Florencia .",
+      "lat": 43.767989,
+      "lng": 11.253192,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ponte_Vecchio_(Florencia)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es un símbolo de la ciudad y uno de los puentes más famosos del mundo, uno de los pocos puentes habitados que se conservan. Atraviesa el río Arno en su punto más estrecho.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ponte_Vecchio_%28Florencia%29.jpg/330px-Ponte_Vecchio_%28Florencia%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Ponte_Vecchio_(Florencia)"
+      },
+      "localSignals": [
+        {
+          "text": "El puente más antiguo y célebre sobre el Arno, y el único puente florentino que sobrevivió a la Segunda Guerra Mundial. Su diseño es distintivo: se trata de un puente de tres arcos que sostiene una hilera de tiendas que sostienen otro puente. Data de 1345…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Florencia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q51252",
+          "name": "Galería Uffizi",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q191739",
+          "name": "Santa María del Fiore",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q888825",
+      "name": "Jardín de Bóboli",
+      "cityId": "florencia",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Jardín de Bóboli es un famoso jardín situado en la ciudad de Florencia, en la región de Toscana, Italia.",
+      "lat": 43.7618,
+      "lng": 11.24661,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_de_B%C3%B3boli",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentran en la margen sur del río Arno, tras el Palacio Pitti, construido por los Pitti, rivales de los Médici, la familia noble que controlaba Florencia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_26.jpg/330px-Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_26.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jard%C3%ADn_de_B%C3%B3boli"
+      },
+      "localSignals": [
+        {
+          "text": "Con un elaborado paisajismo y numerosas esculturas interesantes, se encuentra detrás del Palacio Pitti",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Florencia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q10855544",
+      "name": "Galería de la Academia de Florencia",
+      "cityId": "florencia",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Galería de la Academia es un museo de Florencia dedicado a obras de escultura y pintura.",
+      "lat": 43.776944,
+      "lng": 11.258889,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Galer%C3%ADa_de_la_Academia_de_Florencia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es el segundo museo con más entradas vendidas de Italia y uno de los más visitados del mundo, principalmente por su obra más destacada, el David, de Miguel Ángel.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Galleria_dell%27Accademia%2C_Florence_%2826651392036%29.jpg/330px-Galleria_dell%27Accademia%2C_Florence_%2826651392036%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Galer%C3%ADa_de_la_Academia_de_Florencia"
+      },
+      "localSignals": [
+        {
+          "text": "es famosa en todo el mundo por la colección de estatuas de Miguel Ángel Buonarroti, incluido el famoso David",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Florencia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q191739",
+          "name": "Santa María del Fiore",
+          "walkMinutes": 9
+        }
+      ]
+    }
+  ]
+}

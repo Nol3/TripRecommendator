@@ -34,7 +34,34 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cathedral_of_Toledo_%287079311505%29.jpg/960px-Cathedral_of_Toledo_%287079311505%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Toledo"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "La Catedral: Construcción que data en 1226 bajo el reinado de Fernando III con mucha influencia en el gótico francés del siglo XIII y dentro de ella se encuentran albergadas varias capillas",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Toledo_(Espa%C3%B1a)",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1326589",
+          "name": "Alcázar de Toledo",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q1811506",
+          "name": "Barrio Judío y Sinagoga del Tránsito",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q1568115",
+          "name": "Sinagoga de Santa María la Blanca",
+          "walkMinutes": 10
+        }
+      ]
     },
     {
       "id": "wd:Q1326589",
@@ -63,7 +90,29 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/FP_Toledo_Alcazar_2025_-_Views.jpg/960px-FP_Toledo_Alcazar_2025_-_Views.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Alc%C3%A1zar_de_Toledo"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Fortificación de tipo militar ubicada en la parte más alta de la ciudad construida por el emperador Carlos V para residir en el. Sin embargo, después de una reconstrucción en 1940 el lugar se volvió un museo de artículos militares que también tiene acceso…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Toledo_(Espa%C3%B1a)",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1123180",
+          "name": "Catedral Primada de Toledo",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q1811506",
+          "name": "Barrio Judío y Sinagoga del Tránsito",
+          "walkMinutes": 15
+        }
+      ]
     },
     {
       "id": "wd:Q1811506",
@@ -92,7 +141,146 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Toledo_-_Sinagoga_El_Transito_01.jpg/960px-Toledo_-_Sinagoga_El_Transito_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Sinagoga_del_Tr%C3%A1nsito"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Con origen en el siglo XIV y museo desde 1964 con ubicación en la Sinagoga de Samuel ha-Leví, siendo el edificio hispanojudío más importante de España en donde se encuentra arte de esta misma cultura, asícomo la exposición de objetos judíos",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Toledo_(Espa%C3%B1a)",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1568115",
+          "name": "Sinagoga de Santa María la Blanca",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q1289106",
+          "name": "monasterio de San Juan de los Reyes",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q1123180",
+          "name": "Catedral Primada de Toledo",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1568115",
+      "name": "Sinagoga de Santa María la Blanca",
+      "cityId": "toledo",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "Santa María la Blanca es un templo ubicado en la ciudad española de Toledo.",
+      "lat": 39.856944,
+      "lng": -4.030444,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Santa_Mar%C3%ADa_la_Blanca_(Toledo)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Construida en el 1180 como sinagoga y, habiendo funcionado como tal durante 211 años, fue expropiada y transformada en iglesia como consecuencia del pogromo de 1391. En la actualidad el edificio pertenece a la Iglesia católica, pero no se realiza culto en él. Se encuentra abierto al público y funciona como museo o…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg/330px-Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Santa_Mar%C3%ADa_la_Blanca_(Toledo)"
+      },
+      "localSignals": [
+        {
+          "text": "Edificación que muestra de gran manera la cultura sefardí de la ciudad. Con jardines a su alrededor e iluminación vuelven esta visita un viaje en el tiempo pero en su máximo esplendor",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Toledo_(Espa%C3%B1a)",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1289106",
+          "name": "monasterio de San Juan de los Reyes",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q1811506",
+          "name": "Barrio Judío y Sinagoga del Tránsito",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q1123180",
+          "name": "Catedral Primada de Toledo",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1289106",
+      "name": "monasterio de San Juan de los Reyes",
+      "cityId": "toledo",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El convento de San Juan de los Reyes es un cenobio de la ciudad española de Toledo perteneciente a la Orden Franciscana, que fue construido bajo el patrocinio de la reina Isabel I de…",
+      "lat": 39.857694,
+      "lng": -4.031583,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Monasterio_de_San_Juan_de_los_Reyes",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se trata de una de las más valiosas muestras del estilo gótico isabelino y el edificio más importante erigido por los Reyes Católicos. El convento es, además, un monumento conmemorativo de los logros de los Reyes Católicos y de su programa político.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Iglesia_del_monasterio_de_San_Juan_de_los_Reyes%2C_Toledo%2C_Espa%C3%B1a.jpg/330px-Iglesia_del_monasterio_de_San_Juan_de_los_Reyes%2C_Toledo%2C_Espa%C3%B1a.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Monasterio_de_San_Juan_de_los_Reyes"
+      },
+      "localSignals": [
+        {
+          "text": "Por la cantidad de 10€ tienes la posibilidad de visitar 7 de los lugares más icónicos de Toledo: Real Colegio de Doncellas Nobles, Iglesia de los Jesuitas, San Juan de los Reyes, antigua mezquita del Cristo de la Luz, Santo Tomé, la Iglesia del Salvador y…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Toledo_(Espa%C3%B1a)",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1568115",
+          "name": "Sinagoga de Santa María la Blanca",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q1811506",
+          "name": "Barrio Judío y Sinagoga del Tránsito",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q1123180",
+          "name": "Catedral Primada de Toledo",
+          "walkMinutes": 12
+        }
+      ]
     }
   ]
 }

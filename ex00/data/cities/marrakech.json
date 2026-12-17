@@ -1,0 +1,231 @@
+{
+  "cityId": "marrakech",
+  "name": "Marrakech",
+  "center": {
+    "lat": 31.62947,
+    "lng": -7.98108
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1137533",
+      "name": "Mezquita Kutubía",
+      "cityId": "marrakech",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La mezquita Kutubía, Koutoubia, Kutubiya, Jami‘ al-Kutubiyah o Kutubiyyin es una mezquita, un edificio para el culto de la religión islámica, edificado en el siglo XII en la ciudad de…",
+      "lat": 31.624124,
+      "lng": -7.993541,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mezquita_Kutub%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MoroccoMarrakech_KoutoubiaMosqueTop.jpg/330px-MoroccoMarrakech_KoutoubiaMosqueTop.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Mezquita_Kutub%C3%ADa"
+      },
+      "localSignals": [
+        {
+          "text": "El nombre del mercado de libreros que solía estar ubicado aquí. Se dice que el minarete de la mezquita Koutoubia es para Marrakech como la Torre Eiffel es para París. El minarete es visible desde Gueliz, que está conectado a la Medina por la Avenida…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Marrakech",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q258348",
+          "name": "Plaza de Yamaa el Fna",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q258348",
+      "name": "Plaza de Yamaa el Fna",
+      "cityId": "marrakech",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La plaza de Yamaa el Fna es la principal plaza y el más famoso lugar de la ciudad marroquí de Marrakech.",
+      "lat": 31.625971,
+      "lng": -7.989098,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_Yamaa_el_Fna",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se levanta a escasos metros de la mezquita Kutubía, por lo que queda dominada por su alminar. Rodeando la plaza hay también varias mezquitas, más modestas, que acompañan a la Kutubía.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/330px-Djemaa_el_Fna.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_Yamaa_el_Fna"
+      },
+      "localSignals": [
+        {
+          "text": "Lo más destacado de cualquier noche de Marrakech. Hay músicos, bailarines y narradores que llenan esta plaza en el corazón de la medina, llenándola de una cacofonía de ritmos de tambores y gritos emocionados. Decenas de puestos venden una amplia variedad…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Marrakech",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1137533",
+          "name": "Mezquita Kutubía",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q2465115",
+          "name": "Bahia Palacio",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2465115",
+      "name": "Bahia Palacio",
+      "cityId": "marrakech",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Palacio de Bahía es un palacio y un conjunto de jardines situados en Marrakech, Marruecos.",
+      "lat": 31.621592,
+      "lng": -7.982231,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Bah%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construido a finales del siglo XIX, primero por Si Musa, gran visir del sultán alauí Mohammed IV, a finales de la década de 1860, y más tarde ampliado por su hijo Bad Ahmed ibn Musa, gran visir del sultán Abd al-Aziz entre 1894 y 1900. Actualmente es un monumento histórico y una atracción turística de la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bahia_Palace_large_court.jpg/330px-Bahia_Palace_large_court.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_la_Bah%C3%ADa"
+      },
+      "localSignals": [
+        {
+          "text": "Un palacio hermoso y ornamentado, construido a finales del siglo XIX para los grandes visires del sultán. Popular entre visitas guiadas y gatos callejeros. El palacio bien merece una visita y da una gran impresión de lo que debe haber sido ser un noble del…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Marrakech",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q258348",
+          "name": "Plaza de Yamaa el Fna",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1395431",
+      "name": "Jardín Majorelle",
+      "cityId": "marrakech",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "El Jardín Majorelle es un jardín botánico de Marrakech .",
+      "lat": 31.6415,
+      "lng": -8.0029,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Majorelle",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue diseñado por el artista expatriado francés Jacques Majorelle en 1924, durante el periodo colonial en el cual Marruecos estuvo administrado por Francia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Le_jardin_des_majorelle_16.JPG/330px-Le_jardin_des_majorelle_16.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Majorelle"
+      },
+      "localSignals": [
+        {
+          "text": "Proporciona un excelente respiro del ajetreo y el bullicio de las calles de la ciudad, si no está lleno de turistas como a veces lo está. El parque fue diseñado por el artista Jacques Majorelle en las décadas de 1920 y 1930. Desde 1980, el jardín es…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Marrakech",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q392057",
+      "name": "Jardines de Agdal",
+      "cityId": "marrakech",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "Los Jardines de Agdal son los jardines más antiguos de Marrakech.",
+      "lat": 31.606111,
+      "lng": -7.979722,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jardines_de_Agdal",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentran al sur de Dar al-Majzén y la medina de Marrakech, en Marruecos. Su nombre deriva del término en la lengua bereber para «prado vallado». Con una superficie de unos 3,4 km2, los jardines incluyen bosquecillos de naranjos, limoneros, higueras, albaricoqueros y granados en parcelas rectangulares, unidas por…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Marrakech%2C_Agdal_Gardens%2C_2007-08-01_retouched.jpg/330px-Marrakech%2C_Agdal_Gardens%2C_2007-08-01_retouched.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jardines_de_Agdal"
+      },
+      "localSignals": [
+        {
+          "text": "Se compone de huertas de naranjos, limoneros, higueras, albaricoqueros y granados en parcelas rectangulares, unidas por pasarelas bordeadas de olivos. Junto con la medina de Marrakech y los Jardines de la Menara, los Jardines Agdal fueron declarados…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Marrakech",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

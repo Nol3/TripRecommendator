@@ -1,0 +1,181 @@
+{
+  "cityId": "singapur",
+  "name": "Singapur",
+  "center": {
+    "lat": 1.3,
+    "lng": 103.8
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q3046409",
+      "name": "Jardín Botánico de Singapur",
+      "cityId": "singapur",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "El Jardín Botánico de Singapur, es un jardín botánico de 63,7 hectáreas en Singapur que incluye el National Orchid Garden que es una colección de más de 3.000 especies de orquídeas.",
+      "lat": 1.3151,
+      "lng": 103.8162,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Singapur",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "También posee una senda a través de una pequeña selva pluvial, y un jardín de especias. Es miembro del BGCI, y su código de identificación internacional como institución botánica, así como las siglas de su herbario es SING.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg/330px-Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Singapur"
+      }
+    },
+    {
+      "id": "wd:Q630135",
+      "name": "Jardines de la Bahía",
+      "cityId": "singapur",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Los Jardines de la Bahía es un parque de Singapur de 105 ha levantadas en tierras ganadas al mar en la región de Singapur Central, adyacente a la reserva marítima.",
+      "lat": 1.283319,
+      "lng": 103.86527,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jardines_de_la_Bah%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/330px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jardines_de_la_Bah%C3%ADa"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2681107",
+          "name": "Helix Bridge",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2681107",
+      "name": "Helix Bridge",
+      "cityId": "singapur",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Helix Bridge, oficialmente The Helix y conocido previamente como Double Helix Bridge, es un puente peatonal que conecta Marina Centre con Marina South en la zona de Marina Bay de…",
+      "lat": 1.28762,
+      "lng": 103.861,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Helix_Bridge",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue inaugurado oficialmente el 24 de abril de 2010, aunque inicialmente solo se abrió la mitad del puente debido a las obras de Marina Bay Sands. El puente fue abierto completamente el 18 de julio de ese mismo año. Está situado junto al Benjamin Sheares Bridge y está acompañado por otro puente para el tráfico rodado,…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Puente_Helix%2C_Marina_Bay%2C_Singapur%2C_2023-08-16%2C_DD_144-146_HDR.jpg/330px-Puente_Helix%2C_Marina_Bay%2C_Singapur%2C_2023-08-16%2C_DD_144-146_HDR.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Helix_Bridge"
+      },
+      "connected": [
+        {
+          "id": "wd:Q630135",
+          "name": "Jardines de la Bahía",
+          "walkMinutes": 13
+        },
+        {
+          "id": "wd:Q559113",
+          "name": "Esplanada - Teatros en la Bahía",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q632689",
+      "name": "Museo Nacional de Singapur",
+      "cityId": "singapur",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Nacional de Singapur es un museo nacional de Singapur y el museo más antiguo de ese país.",
+      "lat": 1.29672,
+      "lng": 103.84864,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Singapur",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Su historia se remonta a 1849, cuando se inició como una sección de la biblioteca en la \"Institución Singapur\". Después de varios traslados, el Museo se estableció en su sede permanente en el camino de Stamford en el Área de Planificación de Museos en 1887.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/NSMLogo.png/330px-NSMLogo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Singapur"
+      }
+    },
+    {
+      "id": "wd:Q559113",
+      "name": "Esplanada - Teatros en la Bahía",
+      "cityId": "singapur",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "Esplanada - Teatros en la Bahía es un edificio situado en la orilla con seis hectáreas de terreno frente al mar junto a Marina Bay, cerca de la desembocadura del río Singapur, especialmente…",
+      "lat": 1.289722,
+      "lng": 103.855278,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Esplanada_-_Teatros_en_la_Bah%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Toma su nombre de la cercana Esplanade (Esplanada), contiene una sala de conciertos con capacidad para alrededor de 1600 personas y un teatro con una capacidad de alrededor de 2000 para las artes escénicas.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg/330px-The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Esplanada_-_Teatros_en_la_Bah%C3%ADa"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2681107",
+          "name": "Helix Bridge",
+          "walkMinutes": 13
+        }
+      ]
+    }
+  ]
+}

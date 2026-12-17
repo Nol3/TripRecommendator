@@ -1,0 +1,189 @@
+{
+  "cityId": "rio-de-janeiro",
+  "name": "Río de Janeiro",
+  "center": {
+    "lat": -22.911111,
+    "lng": -43.205556
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q79961",
+      "name": "Cristo Redentor",
+      "cityId": "rio-de-janeiro",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El Cristo Redentor o Cristo del Corcovado es una estatua art déco que representa a Jesús de Nazaret, con los brazos abiertos, mostrando a la ciudad de Río de Janeiro, Brasil.",
+      "lat": -22.951916,
+      "lng": -43.210464,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Cristo_Redentor",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La estatua situada en la cima del cerro Corcovado se encuentra a 709 metros sobre el nivel del mar, dominando una parte considerable de la ciudad brasileña de Río de Janeiro. Está construido con hormigón armado y piedra jabón.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/330px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Cristo_Redentor"
+      }
+    },
+    {
+      "id": "wd:Q202730",
+      "name": "Bairro de Copacabana",
+      "cityId": "rio-de-janeiro",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "Copacabana es uno de los barrios más famosos de la ciudad de Río de Janeiro, Brasil.",
+      "lat": -22.967033,
+      "lng": -43.180697,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Copacabana_(R%C3%ADo_de_Janeiro)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Antiguamente llamado Sacopenapã, debe su actual nombre a la visita de la Virgen de Copacabana.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Copacabana_06_2016_2377.jpg/330px-Copacabana_06_2016_2377.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Copacabana_(R%C3%ADo_de_Janeiro)"
+      }
+    },
+    {
+      "id": "wd:Q210722",
+      "name": "Pan de Azúcar",
+      "cityId": "rio-de-janeiro",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Pan de Azúcar es un peñasco situado en Río de Janeiro, Brasil, en la boca de la bahía de Guanabara sobre una península que sobresale en el océano Atlántico.",
+      "lat": -22.949444,
+      "lng": -43.156667,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Pan_de_Az%C3%BAcar_(Brasil)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg/330px-P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Pan_de_Az%C3%BAcar_(Brasil)"
+      }
+    },
+    {
+      "id": "wd:Q948882",
+      "name": "Biblioteca Nacional de Brasil",
+      "cityId": "rio-de-janeiro",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Biblioteca Nacional de Brasil es el centro depositario del patrimonio bibliográfico y documental de Brasil, además de ser la biblioteca más grande de Latinoamérica al poseer un acervo de…",
+      "lat": -22.909723,
+      "lng": -43.175501,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Brasil",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Entre sus responsabilidades se encuentran las de actualizar, preservar y divulgar su colección, la cual comenzó con el arribo de la Real Biblioteca de Portugal a Brasil y que ha crecido de una forma constante, a partir de donaciones, adquisiciones o por depósito legal.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bibliotecanacional1.jpg/330px-Bibliotecanacional1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Brasil"
+      },
+      "localSignals": [
+        {
+          "text": "(1910) - Biblioteca Nacional (en la Plaza Cinelândia)",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/R%C3%ADo_de_Janeiro",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1968538",
+          "name": "Teatro Municipal de Río de Janeiro",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1968538",
+      "name": "Teatro Municipal de Río de Janeiro",
+      "cityId": "rio-de-janeiro",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Teatro Municipal de Río de Janeiro es un teatro de ópera situado en Cinelândia, en el Centro de Río de Janeiro .",
+      "lat": -22.908987,
+      "lng": -43.176666,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_R%C3%ADo_de_Janeiro",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Sigue un estilo ecléctico inspirado en la la Ópera de Garnier. Fue construido entre 1905 y 1909. Fue renovado 1934, 1975, 1996 y 2008. Junto con el Teatro Municipal de São Paulo, cuenta con un estilo ecléctico inspirado en la Ópera de París de Charles Garnier. Su aforo es de 2357 localidades. Se encuentra a pocos…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Teatro_Municipal_-_panoramio_%284%29.jpg/330px-Teatro_Municipal_-_panoramio_%284%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_R%C3%ADo_de_Janeiro"
+      },
+      "localSignals": [
+        {
+          "text": "(1909) - Teatro de la Ciudad, inspirado en la Ópera de París (en la Plaza Cinelândia)",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/R%C3%ADo_de_Janeiro",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q948882",
+          "name": "Biblioteca Nacional de Brasil",
+          "walkMinutes": 3
+        }
+      ]
+    }
+  ]
+}

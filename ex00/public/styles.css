@@ -871,3 +871,84 @@ nav {
     flex: 1 1 auto;
     justify-content: center;
 }
+
+/* ─── Sprint 2: conecta con / señal de guía local ───── */
+.card-connected {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.card-connected-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--text-muted);
+}
+
+.connected-chip {
+    font: inherit;
+    font-size: 0.74rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 100px;
+    border: 1px solid var(--border-light);
+    background: rgba(124, 58, 237, 0.08);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.connected-chip:hover,
+.connected-chip:focus-visible {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    background: rgba(124, 58, 237, 0.18);
+    outline: none;
+}
+
+.card-signal {
+    margin: 0;
+    padding: 0.55rem 0.7rem;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    background: rgba(124, 58, 237, 0.07);
+}
+
+.card-signal-text {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.card-signal figcaption {
+    margin-top: 0.35rem;
+}
+
+.card-signal-source {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--border-light);
+}
+
+.card-signal-source:hover,
+.card-signal-source:focus-visible {
+    color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+.card-highlight {
+    box-shadow: 0 0 0 2px var(--accent), 0 12px 32px rgba(124, 58, 237, 0.25);
+    transition: box-shadow 0.3s ease;
+}
+
+
+.hero-note {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    letter-spacing: 0.01em;
+}

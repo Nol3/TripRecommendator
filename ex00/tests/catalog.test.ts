@@ -5,9 +5,12 @@ const require = createRequire(import.meta.url);
 const catalog = require('../data/cities/index.js');
 const { resolveCity, getCity, listCities } = require('../services/catalog.js');
 
+interface ConnectedPlace { id: string; name: string; walkMinutes: number }
+interface LocalSignal { text: string; source: { source: string; url: string; checkedAt: string } }
 interface Place {
   id: string; name: string; cityId: string; category: string; tier: string;
-  whyVisit: string; story?: string; lat: number; lng: number;
+  whyVisit: string; story?: string; localSignals?: LocalSignal[]; connected?: ConnectedPlace[];
+  lat: number; lng: number;
   visitMinutes: [number, number]; effort: number; indoor: boolean;
   stepFree: boolean | null; priceTier: number;
   verified: { source: string; url: string; checkedAt: string };
@@ -15,6 +18,10 @@ interface Place {
 }
 
 interface City { cityId: string; name: string; center: { lat: number; lng: number }; catalogVersion: string; places: Place[] }
+
+const EXPECTED_CITIES = 40;
+const EXPECTED_PLACES = 200;
+const TIERS = ['iconico', 'popular', 'nicho'];
 
 const cities = Object.values(catalog.cities) as City[];
 const all = cities.flatMap(c => c.places);
@@ -30,13 +37,15 @@ function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): n
 }
 
 describe('catálogo verificado', () => {
-  it('cubre 17 ciudades con 3 lugares cada una', () => {
-    expect(cities.length).toBe(17);
-    expect(all.length).toBe(51);
+  it('cubre 40 ciudades con 5 lugares cada una: 3 principales y 2 joyas locales', () => {
+    expect(cities.length).toBe(EXPECTED_CITIES);
+    expect(all.length).toBe(EXPECTED_PLACES);
     expect(CATALOG_VERSION.test(catalog.version)).toBe(true);
     for (const c of cities) {
-      expect(c.places.length).toBe(3);
+      expect(c.places.length).toBe(5);
       expect(c.places.every(p => p.cityId === c.cityId)).toBe(true);
+      expect(c.places.filter(p => p.tier === 'nicho').length).toBe(2);
+      expect(c.places.filter(p => p.tier !== 'nicho').length).toBe(3);
     }
   });
 
@@ -53,7 +62,7 @@ describe('catálogo verificado', () => {
       expect(p.name.length).toBeGreaterThan(2);
       expect(p.whyVisit.length).toBeGreaterThanOrEqual(25);
       expect(p.whyVisit.length).toBeLessThanOrEqual(220);
-      expect(['iconico', 'popular', 'nicho']).toContain(p.tier);
+      expect(TIERS).toContain(p.tier);
       expect(['cultura', 'gastronomia', 'naturaleza', 'historia', 'ocio']).toContain(p.category);
       expect(p.visitMinutes[0]).toBeGreaterThanOrEqual(15);
       expect(p.visitMinutes[1]).toBeLessThanOrEqual(180);
@@ -85,8 +94,8 @@ describe('catálogo verificado', () => {
   });
 
   it('hay historia e imagen en prácticamente todas las fichas, con URLs https', () => {
-    expect(all.filter(p => p.story).length).toBeGreaterThanOrEqual(50);
-    expect(all.filter(p => p.image).length).toBeGreaterThanOrEqual(51);
+    expect(all.filter(p => p.story).length).toBeGreaterThanOrEqual(170);
+    expect(all.filter(p => p.image).length).toBeGreaterThanOrEqual(EXPECTED_PLACES - 5);
     for (const p of all) {
       if (p.story) {
         expect(p.story.length).toBeGreaterThanOrEqual(60);
@@ -100,6 +109,48 @@ describe('catálogo verificado', () => {
     }
   });
 
+  it('las joyas locales llevan perspectiva de guía local citada (Wikivoyage) y no copian el porqué', () => {
+    const niches = all.filter(p => p.tier === 'nicho');
+    const withSignal = all.filter(p => p.localSignals?.length);
+    expect(niches.length).toBe(80);
+    expect(withSignal.length).toBeGreaterThanOrEqual(90);
+    expect(niches.filter(p => p.localSignals?.length).length).toBeGreaterThanOrEqual(48);
+    for (const p of withSignal) {
+      for (const sig of p.localSignals!) {
+        expect(sig.text.length).toBeGreaterThanOrEqual(40);
+        expect(sig.text.length).toBeLessThanOrEqual(260);
+        expect(sig.text).not.toBe(p.whyVisit);
+        expect(sig.source.source).toBe('wikivoyage');
+        expect(sig.source.url).toMatch(/^https:\/\/es\.wikivoyage\.org\/wiki\//);
+        expect(sig.source.checkedAt).toMatch(CHECKED_AT);
+      }
+    }
+  });
+
+  it('"Conecta con" apunta a lugares reales del mismo catálogo a ≤15 min a pie', () => {
+    let withConnected = 0;
+    for (const c of cities) {
+      const byId = new Map(c.places.map(p => [p.id, p]));
+      for (const p of c.places) {
+        if (!p.connected?.length) continue;
+        withConnected++;
+        expect(p.connected.length).toBeLessThanOrEqual(3);
+        const seen = new Set<string>();
+        for (const conn of p.connected) {
+          expect(conn.id).not.toBe(p.id);
+          expect(byId.has(conn.id)).toBe(true);
+          expect(conn.name).toBe(byId.get(conn.id)!.name);
+          expect(Number.isInteger(conn.walkMinutes)).toBe(true);
+          expect(conn.walkMinutes).toBeGreaterThanOrEqual(1);
+          expect(conn.walkMinutes).toBeLessThanOrEqual(15);
+          expect(seen.has(conn.id)).toBe(false);
+          seen.add(conn.id);
+        }
+      }
+    }
+    expect(withConnected).toBeGreaterThanOrEqual(100);
+  });
+
   it('no queda ningún lugar genérico inventado', () => {
     const banned = [/centro histórico$/i, /zona cultural$/i, /parque principal$/i, / — /];
     for (const p of all) {
@@ -108,7 +159,7 @@ describe('catálogo verificado', () => {
     }
   });
 
-  it('resuelve ciudad con alias y acentos, y no inventa para ciudades fuera del catálogo', () => {
+  it('resuelve las 40 ciudades con alias ES/EN, y no inventa para zonas fuera del catálogo', () => {
     expect(resolveCity('madrid')).toBe('madrid');
     expect(resolveCity('Madrid centro')).toBe('madrid');
     expect(resolveCity('Roma')).toBe('rome');
@@ -117,11 +168,25 @@ describe('catálogo verificado', () => {
     expect(resolveCity('Córdoba')).toBe('cordoba');
     expect(resolveCity('san sebastian')).toBe('san-sebastian');
     expect(resolveCity('Lisboa')).toBe('lisbon');
-    expect(resolveCity('florencia')).toBeNull();
-    expect(resolveCity('oporto')).toBeNull();
+    expect(resolveCity('florencia')).toBe('florencia');
+    expect(resolveCity('Florence')).toBe('florencia');
+    expect(resolveCity('oporto')).toBe('oporto');
+    expect(resolveCity('porto')).toBe('oporto');
+    expect(resolveCity('Bangkok')).toBe('bangkok');
+    expect(resolveCity('Sídney')).toBe('sidney');
+    expect(resolveCity('sydney')).toBe('sidney');
+    expect(resolveCity('Ciudad de México')).toBe('ciudad-de-mexico');
+    expect(resolveCity('CDMX')).toBe('ciudad-de-mexico');
+    expect(resolveCity('Viena')).toBe('viena');
+    expect(resolveCity('Prague')).toBe('praga');
+    expect(resolveCity('Nápoles')).toBe('napoles');
+    expect(resolveCity('Santiago de Compostela')).toBe('santiago-de-compostela');
     expect(resolveCity('')).toBeNull();
-    expect(listCities().length).toBe(17);
-    expect(getCity('rome').places.length).toBe(3);
-    expect(getCity('florencia')).toBeNull();
+    expect(resolveCity('xyzzy')).toBeNull();
+    expect(listCities().length).toBe(EXPECTED_CITIES);
+    expect(getCity('rome').places.length).toBe(5);
+    expect(getCity('florencia').places.length).toBe(5);
+    expect((getCity('florencia').places as Place[]).filter(p => p.tier === 'nicho').length).toBe(2);
+    expect(getCity('atlantis')).toBeNull();
   });
 });

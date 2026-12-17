@@ -1,0 +1,174 @@
+{
+  "cityId": "budapest",
+  "name": "Budapest",
+  "center": {
+    "lat": 47.498333,
+    "lng": 19.040833
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q46313",
+      "name": "Castillo de Buda",
+      "cityId": "budapest",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El castillo o palacio de Buda es la residencia histórica de los reyes húngaros en Budapest, Hungría.",
+      "lat": 47.496111,
+      "lng": 19.039722,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Buda",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg/330px-20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Buda"
+      }
+    },
+    {
+      "id": "wd:Q299973",
+      "name": "Plaza de los Héroes",
+      "cityId": "budapest",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La plaza de los Héroes, es uno de los lugares más importantes de Budapest, Hungría.",
+      "lat": 47.51528,
+      "lng": 19.07806,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_los_H%C3%A9roes_(Budapest)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada en un extremo de la avenida Andrássy cerca del parque de la ciudad, con la que conforma parte del conjunto Patrimonio de la Humanidad desde la ampliación de 2002.Helbert es la esencia principal de esta plaza.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/H%C5%91s%C3%B6k_tere_%C3%A9jszaka_-_Budapest.jpg/330px-H%C5%91s%C3%B6k_tere_%C3%A9jszaka_-_Budapest.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_los_H%C3%A9roes_(Budapest)"
+      }
+    },
+    {
+      "id": "wd:Q648716",
+      "name": "Asamblea Nacional",
+      "cityId": "budapest",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "La Asamblea Nacional, antiguamente denominada Dieta es el órgano colegiado unicameral que ejerce el poder legislativo de Hungría, está integrada por 199 miembros electos por período de 4…",
+      "lat": 47.507114,
+      "lng": 19.045786,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Asamblea_Nacional_(Hungr%C3%ADa)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Budapest_Parliament_conference_hall.jpg/330px-Budapest_Parliament_conference_hall.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Asamblea_Nacional_(Hungr%C3%ADa)"
+      }
+    },
+    {
+      "id": "wd:Q915195",
+      "name": "puente de la Libertad",
+      "cityId": "budapest",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El puente de la Libertad de Budapest, Hungría, cruza el río Danubio, conecta Buda y Pest.",
+      "lat": 47.485556,
+      "lng": 19.055,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_la_Libertad_(Budapest)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situado en la parte sur del centro de la ciudad. Se inauguró en 1896, con el nombre de puente Francisco José, en honor al emperador Francisco José I de Austria, que asistió a su inauguración. En sus extremos se encuentran: En la orilla de Buda la Colina Gellért y en el lado de Pest se encuentra el Mercado Central…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Szabads%C3%A1g_h%C3%ADd_Budapest_September_2013.JPG/330px-Szabads%C3%A1g_h%C3%ADd_Budapest_September_2013.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_la_Libertad_(Budapest)"
+      },
+      "localSignals": [
+        {
+          "text": "(Szabadság híd). Elegante y complejo, inaugurado en 1896; conecta los Baños Gellért (Gellért fürdő) en Buda con el Mercado Central (Nagy Vásárcsarnok) en Pest. editar",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Budapest",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q916120",
+      "name": "puente Margarita",
+      "cityId": "budapest",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El puente Margarita es un puente situado en Budapest, Hungría, que conecta Buda y Pest cruzando el Danubio.",
+      "lat": 47.514722,
+      "lng": 19.043611,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Margarita",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es el segundo puente más al norte y el segundo puente público más antiguo de Budapest.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Margithidszigettel.jpg/330px-Margithidszigettel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Margarita"
+      },
+      "localSignals": [
+        {
+          "text": "(Margit híd). Se identifica fácilmente gracias a su forma distintiva: da un giro de aproximadamente 35 grados a la mitad, en el extremo sur de la isla Margarita. Los tranvías 4 y 6 cruzan el Danubio aquí. Cerca del lado de Buda se encuentra el destino más…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Budapest",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "cityId": "estambul",
+  "name": "Estambul",
+  "center": {
+    "lat": 41.01,
+    "lng": 28.960278
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q12506",
+      "name": "Santa Sofía",
+      "cityId": "estambul",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Santa Sofía o Hagia Sophia, oficialmente Gran Mezquita de Santa Sofía, es una antigua basílica cristiana, posteriormente convertida en iglesia ortodoxa, más tarde en mezquita, luego en…",
+      "lat": 41.008333,
+      "lng": 28.98,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Santa_Sof%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/330px-Hagia_Sophia_Mars_2013.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Santa_Sof%C3%ADa"
+      },
+      "localSignals": [
+        {
+          "text": "La Iglesia de la Santa Sabiduría (Hagia Sophia), Patrimonio de la Humanidad de la UNESCO, comenzó como una iglesia bizantina, luego se convirtió en mezquita en 1453 durante la era otomana y para ser convertida en un museo en 1934. Desde 2020 ha vuelto a…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Estambul",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q80541",
+          "name": "Mezquita Azul",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q170495",
+          "name": "palacio de Topkapı",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q80541",
+      "name": "Mezquita Azul",
+      "cityId": "estambul",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La mezquita Azul o mezquita del Sultán Ahmed es una de las grandes mezquitas de Estambul, obra de Sedefkar Mehmet Ağa, discípulo del arquitecto Mimar Sinan.",
+      "lat": 41.005385,
+      "lng": 28.976825,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Mezquita_Azul",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada frente a la Gran Mezquita de Santa Sofía, separadas ambas por un jardín, y fue la única de la ciudad con seis alminares hasta la construcción de la mezquita de Çamlıca, inaugurada en 2016. En latín significaba \"la casa de la luna\" y tardó 4 años desde que mandaron construirla hasta que se empezó a…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/330px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Mezquita_Azul"
+      },
+      "localSignals": [
+        {
+          "text": "La Mezquita recibe su nombre debido a los hermosos azulejos azules que adornan las paredes interiores. Fue construida entre 1609 y 1616 durante el reinado de Ahmed I, quien también está enterrado aquí. El complejo, que es Patrimonio de la Humanidad de la…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Estambul",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q12506",
+          "name": "Santa Sofía",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q170495",
+      "name": "palacio de Topkapı",
+      "cityId": "estambul",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El palacio de Topkapı, situado en Estambul, fue el centro administrativo del Imperio otomano desde 1465 hasta 1853.",
+      "lat": 41.013,
+      "lng": 28.984,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Topkap%C4%B1",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La construcción del palacio fue ordenada por el sultán Mehmed II en 1459 y fue completada en 1465. El palacio está situado sobre el Sarayburnu, entre el Cuerno de Oro y el mar de Mármara, desde él se tiene una espléndida vista del Bósforo. Está formado por muchos pequeños edificios construidos juntos y rodeados por…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Topkap%C4%B1_-_01.jpg/330px-Topkap%C4%B1_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Topkap%C4%B1"
+      },
+      "localSignals": [
+        {
+          "text": "Mehmed el Conquistador comenzó la construcción de su gran palacio, que se completó en 1478 cubriendo 700.000 m² y que fue la residencia real durante casi 400 años y hoy es Patrimonio de la Humanidad de la UNESCO. Tras la Puerta Imperial se llega al primer…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Estambul",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q12506",
+          "name": "Santa Sofía",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q794349",
+      "name": "Palacio Beylerbeyi",
+      "cityId": "estambul",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El Palacio Beylerbeyi es un palacio situado en el barrio Beylerbeyi de Estambul, Turquía, en el lado asiático del Bósforo.",
+      "lat": 41.0426,
+      "lng": 29.0399,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Beylerbeyi",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Antigua residencia de verano de los sultanes del Imperio Otomano construida en la década de los 1860, está situada justo al norte del Puente del Bósforo. El nombre del barrio donde está situado el palacio, Beylerbeyi, significa beylerbey, o \"señor de señores\".",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Beylerbeyi_Palace_%28cropped%29.jpg/330px-Beylerbeyi_Palace_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Beylerbeyi"
+      },
+      "localSignals": [
+        {
+          "text": "El palacio fue construido por el sultán Abdulaziz (1861-1876) como residencia de verano y casa de huéspedes para visitantes extranjeros. Se completó en 1865 y es parte de un complejo palaciego y en su apogeo vio a muchos invitados famosos. Fue el hogar del…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Estambul",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q952924",
+      "name": "Acueducto de Valente",
+      "cityId": "estambul",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El acueducto de Valente es un antiguo acueducto romano situado en la parte europea de Estambul; su construcción finalizó bajo el reinado del emperador romano Valente en el año 368, aunque…",
+      "lat": 41.01603,
+      "lng": 28.95548,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Acueducto_de_Valente",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Unkapan%C4%B1_-%C4%B0stanbul_-_panoramio.jpg/330px-Unkapan%C4%B1_-%C4%B0stanbul_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Acueducto_de_Valente"
+      },
+      "localSignals": [
+        {
+          "text": "Se trata de un conducto de agua de la época romana que llevó agua a Constantinopla durante cientos de años y hoy es Patrimonio de la Humanidad de la UNESCO. El acueducto fue construido originalmente por el emperador romano Adriano en algún momento durante…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Estambul",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -34,7 +34,14 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Alhambra"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q2046808",
+          "name": "Palacio de Carlos V",
+          "walkMinutes": 2
+        }
+      ]
     },
     {
       "id": "wd:Q576339",
@@ -63,7 +70,19 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Albaicin-granada.JPG/960px-Albaicin-granada.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Albaic%C3%ADn"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q5419362",
+          "name": "Catedral de Granada",
+          "walkMinutes": 12
+        },
+        {
+          "id": "wd:Q429192",
+          "name": "Capilla Real de Granada",
+          "walkMinutes": 12
+        }
+      ]
     },
     {
       "id": "wd:Q5419362",
@@ -92,7 +111,96 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Granada_cathedral_from_mirador_San_Cristobal_Spain.jpg/960px-Granada_cathedral_from_mirador_San_Cristobal_Spain.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Granada"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q429192",
+          "name": "Capilla Real de Granada",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q576339",
+          "name": "Albaicín",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q429192",
+      "name": "Capilla Real de Granada",
+      "cityId": "granada",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Capilla Real de Granada es un destacado monumento histórico y religioso situado en el corazón de la ciudad de Granada, España.",
+      "lat": 37.175986,
+      "lng": -3.599036,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Capilla_Real_de_Granada",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue mandada construir por los Reyes Católicos, Isabel I de Castilla y Fernando II de Aragón, a finales del siglo XV como parte de su deseo de establecer una sede real permanente en Granada tras la conquista de la ciudad en 1492, que marcó el final del dominio musulmán en la península ibérica.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Royal_Chapel_of_Granada_%28Spain%29.jpg/330px-Royal_Chapel_of_Granada_%28Spain%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Capilla_Real_de_Granada"
+      },
+      "connected": [
+        {
+          "id": "wd:Q5419362",
+          "name": "Catedral de Granada",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q576339",
+          "name": "Albaicín",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2046808",
+      "name": "Palacio de Carlos V",
+      "cityId": "granada",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El palacio de Carlos V es una construcción renacentista situada en la colina de la Alhambra de la ciudad española de Granada, en Andalucía.",
+      "lat": 37.176944,
+      "lng": -3.589444,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Carlos_V",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Desde 1958, es sede del Museo de Bellas Artes de Granada y, desde 1994, también es sede del Museo de la Alhambra.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Alhambra_-_Palacio_Carlos_V._-_South.jpg/330px-Alhambra_-_Palacio_Carlos_V._-_South.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Carlos_V"
+      },
+      "connected": [
+        {
+          "id": "wd:Q47476",
+          "name": "Alhambra",
+          "walkMinutes": 2
+        }
+      ]
     }
   ]
 }

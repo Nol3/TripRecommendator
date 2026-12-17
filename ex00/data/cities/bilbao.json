@@ -34,7 +34,14 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/960px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q127064",
+          "name": "Museo de Bellas Artes de Bilbao",
+          "walkMinutes": 8
+        }
+      ]
     },
     {
       "id": "wd:Q3121275",
@@ -63,7 +70,19 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Casco_viejo.jpg/960px-Casco_viejo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Casco_viejo_de_Bilbao"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q2350964",
+          "name": "Catedral de Santiago Apóstol",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q8228909",
+          "name": "Mercado de la Ribera",
+          "walkMinutes": 4
+        }
+      ]
     },
     {
       "id": "wd:Q8228909",
@@ -75,10 +94,10 @@
       "lat": 43.255522,
       "lng": -2.924242,
       "visitMinutes": [
-        60,
-        120
+        20,
+        45
       ],
-      "effort": 2,
+      "effort": 1,
       "indoor": false,
       "stepFree": null,
       "priceTier": 0,
@@ -92,7 +111,96 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bilbao_-_Ribera.jpg/960px-Bilbao_-_Ribera.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Mercado_de_la_Ribera"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q2350964",
+          "name": "Catedral de Santiago Apóstol",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q3121275",
+          "name": "Casco Viejo de Bilbao",
+          "walkMinutes": 4
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2350964",
+      "name": "Catedral de Santiago Apóstol",
+      "cityId": "bilbao",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La catedral-basílica de Santiago es el templo católico que desde 1949 alberga la sede de la diócesis de Bilbao en Bilbao (Vizcaya, País Vasco, España.",
+      "lat": 43.256944,
+      "lng": -2.923889,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santiago_(Bilbao)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construida entre el último cuarto del siglo XIV y principios del XVI en estilo gótico, si bien su fachada y torre son el resultado de una profunda reconstrucción acometida en el siglo XIX en estilo neogótico. La catedral toma su nombre del patrón de Bilbao, el apóstol Santiago el Mayor, en relación con el paso por…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bilbao_-_Catedral_de_Santiago_51.JPG/330px-Bilbao_-_Catedral_de_Santiago_51.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santiago_(Bilbao)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q3121275",
+          "name": "Casco Viejo de Bilbao",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q8228909",
+          "name": "Mercado de la Ribera",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q127064",
+      "name": "Museo de Bellas Artes de Bilbao",
+      "cityId": "bilbao",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo de Bellas Artes de Bilbao está situado en la ciudad de Bilbao, en el norte de España.",
+      "lat": 43.265974,
+      "lng": -2.93785,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Bellas_Artes_de_Bilbao",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está caracterizado por su amplitud cronológica, ya que cubre desde el siglo XIII hasta nuestros días, y por la gran diversidad de manifestaciones artísticas que contiene.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ampliaci%C3%B3n_del_Museo_de_Bellas_Artes_de_Bilbao_%282026%29_7.jpg/330px-Ampliaci%C3%B3n_del_Museo_de_Bellas_Artes_de_Bilbao_%282026%29_7.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Bellas_Artes_de_Bilbao"
+      },
+      "connected": [
+        {
+          "id": "wd:Q179199",
+          "name": "Museo Guggenheim Bilbao",
+          "walkMinutes": 8
+        }
+      ]
     }
   ]
 }

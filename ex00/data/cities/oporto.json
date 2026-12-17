@@ -1,0 +1,221 @@
+{
+  "cityId": "oporto",
+  "name": "Oporto",
+  "center": {
+    "lat": 41.15,
+    "lng": -8.610833
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q1322447",
+      "name": "puente Don Luis I",
+      "cityId": "oporto",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El puente Luis I es un puente sobre el río Duero que une Oporto con Vila Nova de Gaia en Portugal.",
+      "lat": 41.139722,
+      "lng": -8.609444,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Don_Luis_I",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG/330px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Don_Luis_I"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1441255",
+          "name": "Catedral de Oporto",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q1371109",
+          "name": "Palacio de la Bolsa de Oporto",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q917274",
+      "name": "Casa da Música",
+      "cityId": "oporto",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La Casa da Música es una sala de conciertos de Oporto, Portugal, diseñada por el arquitecto holandés Rem Koolhaas, que da cabida a la institución del mismo nombre y sus tres orquestas…",
+      "lat": 41.158886,
+      "lng": -8.630711,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Casa_da_M%C3%BAsica",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Su construcción se encuadró en el proyecto Oporto 2001-Capital Europea de la Cultura, habiéndose iniciado en 1999 y terminado a principios de 2005, 6 años después de la fecha prevista. Inmediatamente se convirtió en un icono de la ciudad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/General_views_of_Casa_da_M%C3%BAsica_66.jpg/330px-General_views_of_Casa_da_M%C3%BAsica_66.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Casa_da_M%C3%BAsica"
+      }
+    },
+    {
+      "id": "wd:Q1441255",
+      "name": "Catedral de Oporto",
+      "cityId": "oporto",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "La catedral de Oporto o catedral de la Asunción de Nuestra Señora, es la sede episcopal de la diócesis de Oporto, en Portugal.",
+      "lat": 41.142818,
+      "lng": -8.611203,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Oporto",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada en el corazón del centro histórico de la ciudad y es uno de sus principales y más antiguos monumentos.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/330px-Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Oporto"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1322447",
+          "name": "puente Don Luis I",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q1371109",
+          "name": "Palacio de la Bolsa de Oporto",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q3408689",
+          "name": "Librería Lello",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1371109",
+      "name": "Palacio de la Bolsa de Oporto",
+      "cityId": "oporto",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El Palacio de la Bolsa es un edificio de estilo neoclásico de la ciudad portuguesa de Oporto.",
+      "lat": 41.141369,
+      "lng": -8.615686,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Bolsa_de_Oporto",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg/330px-Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_la_Bolsa_de_Oporto"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1441255",
+          "name": "Catedral de Oporto",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q1322447",
+          "name": "puente Don Luis I",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q3408689",
+          "name": "Librería Lello",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3408689",
+      "name": "Librería Lello",
+      "cityId": "oporto",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Librería Lello, también conocida como Librería Lello y Hermano o Librería Chardron, es una librería situada en el centro histórico de la ciudad de Oporto, Portugal.",
+      "lat": 41.146807,
+      "lng": -8.614827,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Librer%C3%ADa_Lello",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Decus_in_Labore_-_Livraria_Lello.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Librer%C3%ADa_Lello"
+      },
+      "localSignals": [
+        {
+          "text": "Edificio emblemático del estilo Art Noveau en Oporto, es también una librería que ha sabido mantenerse a través del tiempo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Oporto",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1441255",
+          "name": "Catedral de Oporto",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q1371109",
+          "name": "Palacio de la Bolsa de Oporto",
+          "walkMinutes": 11
+        }
+      ]
+    }
+  ]
+}

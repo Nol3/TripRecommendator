@@ -21,14 +21,17 @@
 - Endpoint `POST /api/plan`: lugar + tiempo + movilidad + energía → paradas con horas y razones
 - Tests Vitest (34) para categorías, distancias/tiempos, costes energéticos, filtros duros, plan de día, guardia de LLM y catálogo
 
-## 📋 Siguiente
+### Sprint 2 — contenido y catálogo ✅
+- Catálogo ampliado a **40 ciudades × 5 lugares = 200 fichas** (17 originales + 23 nuevas: Oporto, Florencia, Venecia, Berlín, Praga, Viena, Atenas, Budapest, Copenhague, Dublín, Nápoles, Milán, Estambul, Marrakech, Bangkok, Singapur, Ciudad de México, Buenos Aires, Río de Janeiro, Sídney, San Francisco, Zaragoza, Santiago de Compostela)
+- 3 principales + 2 joyas locales (`tier: 'nicho'`, 80 en total) por ciudad; principales elegidos con objetivos explícitos donde la selección automática no acertaba
+- `localSignals`: 52 joyas locales y 104 fichas con perspectiva de guía local citada de Wikivoyage ES (enlace + fecha); `story` en 174/200 e `image` en 200/200
+- `connected[]`: "Conecta con" hasta 3 lugares del mismo catálogo a ≤15 min a pie (125 fichas lo llevan); chips clicables en el front
+- Front: bloque de cita de guía local y "Conecta con" en las tarjetas; tarjeta con `data-place-id`, resalte al saltar; copy y versionado 2.2.0
+- Alias ES/EN para las 40 ciudades (`porto`, `Florence`, `sydney`, `CDMX`, etc.)
+- `scripts/build-catalog.mjs`: validación estricta (40 ciudades, 5 lugares por ciudad; si falta alguno el build sale con error), caché HTTP opcional (`CATALOG_CACHE_DIR`)
+- Tests Vitest (36): catálogo de 40/200, nichos con señal citada, "Conecta con" válido, plan de día con joya local
 
-### Sprint 2 — contenido y catálogo
-- Ampliar a 30–40 ciudades y añadir lugares de nicho (`tier: 'nicho'`) con `whyVisit` + `story` + `localSignals` citadas (Wikivoyage, prensa local, guías municipales)
-- Imagen para la ficha que falta (`Jardines del Palacio Imperial`: buscar foto con licencia en Wikimedia Commons)
-- `connected[]`: 2–3 lugares cercanos (≤15 min andando) para "Conecta con…"
-- Verificación de accesibilidad (`stepFree`) con fuente para no dejarlo en `null`
-- Caché Upstash + rate limit compartido; cabeceras `Cache-Control` por tipo de recurso
+## 📋 Siguiente
 
 ### Sprint 3 — planificador en la interfaz
 - Controles progresivos: tiempo (2 h / medio día / día completo), energía (baja/media/alta), movilidad (andando / transporte público / coche) conectados a `/api/plan`

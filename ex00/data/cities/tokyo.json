@@ -75,13 +75,13 @@
       "lat": 35.6875,
       "lng": 139.7575,
       "visitMinutes": [
-        45,
-        90
+        60,
+        120
       ],
       "effort": 2,
-      "indoor": false,
+      "indoor": true,
       "stepFree": null,
-      "priceTier": 0,
+      "priceTier": 1,
       "verified": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Imperial_Palace_East_Garden",
@@ -92,6 +92,78 @@
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_Palace_East_Garden"
       }
+    },
+    {
+      "id": "wd:Q746216",
+      "name": "Parque Ueno",
+      "cityId": "tokyo",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "El Parque Ueno es un espacioso parque público localizado en Ueno en el barrio Taitō-ku de Tokio, Japón.",
+      "lat": 35.712222,
+      "lng": 139.771111,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Parque_Ueno",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Este se encuentra en el lugar donde antes estaba el Kan'eiji, un templo asociado de forma cercana con el Shogunato Tokugawa, quienes construyeron el templo para vigilar el Castillo Edo contra el noreste. El templo fue destruido durante la Guerra Boshin.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/RodinGates1252.jpg/330px-RodinGates1252.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Parque_Ueno"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1362629",
+          "name": "Museo Nacional de Arte Occidental",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1362629",
+      "name": "Museo Nacional de Arte Occidental",
+      "cityId": "tokyo",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Nacional de Arte Occidental es un museo de Tokio, en Japón, dedicado exclusivamente al arte de Occidente.",
+      "lat": 35.715357,
+      "lng": 139.77585,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Arte_Occidental",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra en un edificio diseñado por Le Corbusier, que en 2016 fue inscrito por la UNESCO como Patrimonio Mundial, incluido en la \"obra arquitectónica de Le Corbusier – Contribución excepcional al Movimiento Moderno\".",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/National_museum_of_western_art05s3200.jpg/330px-National_museum_of_western_art05s3200.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Arte_Occidental"
+      },
+      "connected": [
+        {
+          "id": "wd:Q746216",
+          "name": "Parque Ueno",
+          "walkMinutes": 10
+        }
+      ]
     }
   ]
 }

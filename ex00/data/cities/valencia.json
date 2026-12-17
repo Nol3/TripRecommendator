@@ -34,7 +34,14 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Valencia-loc.svg/960px-Valencia-loc.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Ciudad_de_las_Artes_y_las_Ciencias"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q747342",
+          "name": "Palacio de las Artes Reina Sofía",
+          "walkMinutes": 11
+        }
+      ]
     },
     {
       "id": "wd:Q1466926",
@@ -63,7 +70,14 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg/960px-Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_(Valencia)"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q2455550",
+          "name": "Torres de Serranos",
+          "walkMinutes": 8
+        }
+      ]
     },
     {
       "id": "wd:Q3331761",
@@ -93,6 +107,78 @@
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Playa_de_la_Malvarrosa"
       }
+    },
+    {
+      "id": "wd:Q747342",
+      "name": "Palacio de las Artes Reina Sofía",
+      "cityId": "valencia",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Palacio de las Artes Reina Sofía es el teatro de la ópera de estilo neofuturista de Valencia , y sede de la Orquesta de la Comunidad Valenciana.",
+      "lat": 39.45778,
+      "lng": -0.35556,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_las_Artes_Reina_Sof%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es obra de Santiago Calatrava y forma parte del complejo arquitectónico de la Ciudad de las Artes y las Ciencias.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies%2C_Val%C3%A8ncia%2C_Valencia%2C_Spain_-_panoramio_%2819%29.jpg/330px-Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies%2C_Val%C3%A8ncia%2C_Valencia%2C_Spain_-_panoramio_%2819%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_las_Artes_Reina_Sof%C3%ADa"
+      },
+      "connected": [
+        {
+          "id": "wd:Q239935",
+          "name": "Ciudad de las Artes y las Ciencias",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2455550",
+      "name": "Torres de Serranos",
+      "cityId": "valencia",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "Las Torres de Serranos o Puerta de Serranos son uno de los dos pórticos fortificados de la muralla medieval de Valencia que aún permanecen en pie.",
+      "lat": 39.4793,
+      "lng": -0.375933,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torres_de_Serranos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El conjunto está formado por dos torres poligonales unidas por un cuerpo central, donde se abre la puerta propiamente dicha, rematada en arco de medio punto. Es bien de interés cultural desde 1931.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_86.JPG/330px-Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_86.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torres_de_Serranos"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1466926",
+          "name": "Catedral de Valencia",
+          "walkMinutes": 8
+        }
+      ]
     }
   ]
 }

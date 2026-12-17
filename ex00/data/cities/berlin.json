@@ -1,0 +1,186 @@
+{
+  "cityId": "berlin",
+  "name": "Berlín",
+  "center": {
+    "lat": 52.516667,
+    "lng": 13.383333
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q82425",
+      "name": "Puerta de Brandeburgo",
+      "cityId": "berlin",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Puerta de Brandeburgo es un monumento neoclásico del siglo xviii situado en Berlín, construido por orden del rey de Prusia, Federico Guillermo II, después de reprimir la revuelta popular…",
+      "lat": 52.516272,
+      "lng": 13.377722,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puerta_de_Brandeburgo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es uno de los monumentos más conocidos de Alemania, y fue construida en la ubicación de la antigua puerta de la ciudad en la que comenzaba la carretera que conducía de Berlín a la Ciudad de Brandeburgo, que era la capital del Margraviato de Brandeburgo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/330px-Brandenburger_Tor_abends.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puerta_de_Brandeburgo"
+      },
+      "localSignals": [
+        {
+          "text": "(Brandenburger Tor): Esta histórica puerta construida en la época imperial es, probablemente, el símbolo más universal de Berlín",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Berl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q157298",
+      "name": "Museo de Pérgamo",
+      "cityId": "berlin",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Museo de Pérgamo es un museo y edificio de interés patrimonial situado en la Isla de los Museos, en el centro histórico de Berlín .",
+      "lat": 52.521,
+      "lng": 13.396,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_P%C3%A9rgamo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El edificio fue construido entre 1910 y 1930 por órdenes del emperador Guillermo II en estilo clasicista despojado, de acuerdo con el proyecto de Alfred Messel y Ludwig Hoffmann. Como parte del complejo de la Isla de los Museos, el Museo de Pérgamo fue añadido a la lista de Patrimonio de la Humanidad de la Unesco en…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pergamonmuseum_Front.jpg/330px-Pergamonmuseum_Front.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_P%C3%A9rgamo"
+      }
+    },
+    {
+      "id": "wd:Q154828",
+      "name": "Jardín zoológico de Berlín",
+      "cityId": "berlin",
+      "category": "ocio",
+      "tier": "popular",
+      "whyVisit": "El jardín zoológico de Berlín es uno de los zoológicos más grandes en Alemania y con la mayor cantidad de especies animales en un zoológico en el mundo.",
+      "lat": 52.508333,
+      "lng": 13.3375,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_zool%C3%B3gico_de_Berl%C3%ADn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está ubicado en el antiguo distrito de Kurfürstendamm (hoy enmarcado en el distrito de Mitte de la capital alemana, cerca de la estación de trenes Zoologischer Garten. Junto con su acuario, este zoológico es uno de los lugares de interés de Berlín.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Berlin_Elefantentor_09-2017.jpg/330px-Berlin_Elefantentor_09-2017.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Jard%C3%ADn_zool%C3%B3gico_de_Berl%C3%ADn"
+      }
+    },
+    {
+      "id": "wd:Q170103",
+      "name": "Gendarmenmarkt",
+      "cityId": "berlin",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Gendarmenmarkt es una plaza localizada en el centro de Berlín.",
+      "lat": 52.513611,
+      "lng": 13.392778,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Gendarmenmarkt",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se la considera la plaza más bella de la ciudad. El edificio central de la plaza es el Konzerthaus; en el lado norte está la Französischer Dom y en el lado sur la Deutscher Dom.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlin_Deutscher_Dom_Apel.jpg/330px-Berlin_Deutscher_Dom_Apel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Gendarmenmarkt"
+      },
+      "localSignals": [
+        {
+          "text": "Hay una preciosa plaza, reconstruido piedra a piedra, con la Französicher Dom, el teatro Konzerthaus y la Deutscher Dom",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Berl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q313746",
+      "name": "East Side Gallery",
+      "cityId": "berlin",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "East Side Gallery es una galería de arte al aire libre situada sobre una sección de 1316 metros en la cara este del muro de Berlín, que fueron salvados del derribo con dicha finalidad.",
+      "lat": 52.503056,
+      "lng": 13.444722,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/East_Side_Gallery",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada cerca del centro de Berlín, en la calle Mühlenstraße del distrito Friedrichshain-Kreuzberg, a lo largo de la rivera del río Spree. Se considera que es la galería de arte al aire libre de mayor longitud y duración del mundo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/SarahEwart-087.JPG/330px-SarahEwart-087.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/East_Side_Gallery"
+      },
+      "localSignals": [
+        {
+          "text": "En los alrededores de Ostbahnhof aún se pueden contemplar algunos restos del muro de Berlín y algunas obras de arte urbano famosas",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Berl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

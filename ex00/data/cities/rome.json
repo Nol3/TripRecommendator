@@ -34,7 +34,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Europe_Day_2024_-_53718129954.jpg/960px-Europe_Day_2024_-_53718129954.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Coliseo"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Centro de espectáculo de la Roma antigua. Está situado en una zona con ruinas del Imperio Romano. Hay que pagar entrada, pero ésta te vale para el Coliseo y para el Palatino. A un lado del Coliseo está el arco de Constantino, que es uno de los más famosos…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Roma",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q380530",
+          "name": "Templo de Cástor y Pólux",
+          "walkMinutes": 11
+        }
+      ]
     },
     {
       "id": "wd:Q237",
@@ -92,7 +109,82 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Fontana_di_Trevi"
+      },
+      "localSignals": [
+        {
+          "text": "Completada en 1762 por Nicola Salvi, presenta una composición escultórica mitológica de Neptuno, dios del mar, flanqueado por dos Tritones y es donde acababa el antiguo acueducto romano Aqua Virgo. La tradición dice que si se tira una moneda de espalda se…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Roma",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q685940",
+      "name": "basílica de la Santa Cruz en Jerusalén",
+      "cityId": "rome",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Basílica de la Santa Cruz en Jerusalén es una de las principales siete iglesias de Roma, que los peregrinos tenían que visitar a pie en un día.",
+      "lat": 41.887778,
+      "lng": 12.516389,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Santa_Cruz_en_Jerusal%C3%A9n",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construida en el lugar donde se encontraban los palacios de Helena de Constantinopla, la madre de Constantino I el Grande.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Santa_croce_di_gerusalemme_at_Night.jpg/330px-Santa_croce_di_gerusalemme_at_Night.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Santa_Cruz_en_Jerusal%C3%A9n"
       }
+    },
+    {
+      "id": "wd:Q380530",
+      "name": "Templo de Cástor y Pólux",
+      "cityId": "rome",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El Templo de Cástor y Pólux es un antiguo templo en el Foro Romano, Roma, Italia central.",
+      "lat": 41.891667,
+      "lng": 12.485556,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Templo_de_C%C3%A1stor_y_P%C3%B3lux",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue originalmente construido como agradecimiento por la victoria en la batalla del lago Regilo (495 a. C.). Cástor y Pólux eran los Dioscuros, los \"gemelos\" de Géminis, los dos hijos mellizos de Zeus (Júpiter) y Leda. Su culto llegó a Roma desde Grecia a través de la Magna Graecia y la cultura griega de la Italia…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/RomaForoRomanoTempioCastori.jpg/330px-RomaForoRomanoTempioCastori.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Templo_de_C%C3%A1stor_y_P%C3%B3lux"
+      },
+      "connected": [
+        {
+          "id": "wd:Q10285",
+          "name": "Coliseo",
+          "walkMinutes": 11
+        }
+      ]
     }
   ]
 }

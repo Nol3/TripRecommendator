@@ -112,9 +112,11 @@ describe('puntuación', () => {
 });
 
 describe('plan de día con Madrid real', () => {
-  it('medio día (240 min) por la mañana: 2 paradas icónicas', () => {
+  it('medio día (240 min): imprescindibles y una joya local cercana, sin pasarse del tiempo', () => {
     const plan = buildDay(ctx(), places);
-    expect(plan.stops.map(s => s.place.name)).toEqual(['Plaza Mayor', 'Museo del Prado']);
+    expect(plan.stops.map(s => s.place.name)).toEqual(['Plaza Mayor', 'Puerta del Sol', 'Museo del Prado']);
+    expect(plan.stops[1].place.tier).toBe('nicho');
+    expect(plan.stops[1].reasons.join(' ')).toContain('Joya local');
     expect(plan.totalMinutes).toBeLessThanOrEqual(240);
     expect(plan.energyLeft).toBeGreaterThan(0);
     for (const stop of plan.stops) {
@@ -139,7 +141,7 @@ describe('plan de día con Madrid real', () => {
       availableMinutes: 120,
       mobility: { mode: 'walk', maxLegMinutes: 20, stepFree: true },
     }), places);
-    // Las 51 fichas tienen stepFree: null (sin verificar) hasta tener una fuente de accesibilidad
+    // Las 200 fichas tienen stepFree: null (sin verificar) hasta tener una fuente de accesibilidad
     expect(plan.stops).toEqual([]);
     expect(plan.warnings[0]).toContain('No hay ningún lugar verificado');
   });

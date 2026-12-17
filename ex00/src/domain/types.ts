@@ -16,6 +16,12 @@ export interface SourceRef {
   checkedAt: string; // ISO date (YYYY-MM-DD)
 }
 
+export interface ConnectedPlace {
+  id: string;
+  name: string;
+  walkMinutes: number; // estimación editorial a pie desde este lugar
+}
+
 export interface LocalSignal {
   text: string;      // parafraseo o cita breve, nunca inventada
   source: SourceRef;
@@ -30,6 +36,7 @@ export interface Place extends LatLng {
   whyVisit: string;           // obligatorio: por qué merece la pena
   story?: string;             // anécdota o contexto real; solo con fuente
   localSignals?: LocalSignal[];
+  connected?: ConnectedPlace[]; // lugares del mismo catálogo a poca distancia a pie
   visitMinutes: [number, number]; // estimación editorial
   effort: 1 | 2 | 3 | 4 | 5;      // estimación editorial (1 = paseo, 5 = muy exigente)
   indoor: boolean;

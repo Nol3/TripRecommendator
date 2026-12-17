@@ -1,0 +1,253 @@
+{
+  "cityId": "santiago-de-compostela",
+  "name": "Santiago de Compostela",
+  "center": {
+    "lat": 42.883333,
+    "lng": -8.533333
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q205136",
+      "name": "Catedral Basílica Metropolitana de Santiago de Compostela",
+      "cityId": "santiago-de-compostela",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Santa Apostólica y Metropolitana Iglesia Catedral de Santiago de Compostela es un templo de culto católico situado en Santiago de Compostela, en la provincia de La Coruña, en Galicia,…",
+      "lat": 42.880556,
+      "lng": -8.544444,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Santiago_de_Compostela",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Acoge el que, según la tradición, es el sepulcro del Apóstol Santiago, hecho que convirtió a este templo en uno de los principales destinos de peregrinación de Europa durante la Edad Media a través del llamado Camino de Santiago, una ruta religiosa que comunicaba la península ibérica con el resto del continente. Esta…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/330px-Santiago_cathedral_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Santiago_de_Compostela"
+      },
+      "connected": [
+        {
+          "id": "wd:Q155443",
+          "name": "Hospital de los Reyes Católicos",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q24023256",
+          "name": "Alameda de Santiago de Compostela",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q3397844",
+          "name": "Centro Galego de Arte Contemporánea",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q24023256",
+      "name": "Alameda de Santiago de Compostela",
+      "cityId": "santiago-de-compostela",
+      "category": "naturaleza",
+      "tier": "iconico",
+      "whyVisit": "La Alameda de Santiago de Compostela, o el parque de la Alameda de Santiago de Compostela constituye el parque urbano más destacado de la ciudad de Santiago de Compostela.",
+      "lat": 42.876667,
+      "lng": -8.547222,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Alameda_de_Santiago_de_Compostela",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Alameda_de_Santiago_de_Compostela.jpg/330px-Alameda_de_Santiago_de_Compostela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Alameda_de_Santiago_de_Compostela"
+      },
+      "connected": [
+        {
+          "id": "wd:Q205136",
+          "name": "Catedral Basílica Metropolitana de Santiago de Compostela",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q155443",
+          "name": "Hospital de los Reyes Católicos",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q155443",
+      "name": "Hospital de los Reyes Católicos",
+      "cityId": "santiago-de-compostela",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El hospital Real de los Reyes Católicos, llamado habitualmente hotel/hostal de los Reyes Católicos, y también conocido históricamente como hospital Real de Santiago o de Santiago de…",
+      "lat": 42.881389,
+      "lng": -8.545833,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Hospital_de_los_Reyes_Cat%C3%B3licos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue diseñado y construido por el arquitecto real Enrique Egas. Actualmente es un hotel perteneciente a la red de Paradores Nacionales de Turismo del Reino de España que sirve a los peregrinos y visitantes de la ciudad de Santiago, y que es conocido como Parador de Santiago y, hoy, como Parador Museo Santiago.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hostal_dos_Reis_Cat%C3%B3licos._Praza_do_obradoiro._Santiago_de_Compostela.jpg/330px-Hostal_dos_Reis_Cat%C3%B3licos._Praza_do_obradoiro._Santiago_de_Compostela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Hospital_de_los_Reyes_Cat%C3%B3licos"
+      },
+      "connected": [
+        {
+          "id": "wd:Q205136",
+          "name": "Catedral Basílica Metropolitana de Santiago de Compostela",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q24023256",
+          "name": "Alameda de Santiago de Compostela",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q3397844",
+          "name": "Centro Galego de Arte Contemporánea",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3397844",
+      "name": "Centro Galego de Arte Contemporánea",
+      "cityId": "santiago-de-compostela",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Centro Gallego de Arte Contemporáneo es un museo de arte con sede en Santiago de Compostela que tiene como fin la difusión del panorama artístico actual a través de exposiciones…",
+      "lat": 42.882529,
+      "lng": -8.539354,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Centro_Gallego_de_Arte_Contempor%C3%A1neo",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Centro_Galego_de_Arte_Contempor%C3%A1nea_-_CGAC_-_logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Centro_Gallego_de_Arte_Contempor%C3%A1neo"
+      },
+      "localSignals": [
+        {
+          "text": "Espacio cultural diseñado por el arquitecto portugués Álvaro Siza dedicado a la difusión de las tendencias artísticas contemporáneas mediante exposiciones temporales de creadores locales e internacionales",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Santiago_de_Compostela",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q3089563",
+          "name": "Museo do Pobo Galego",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q205136",
+          "name": "Catedral Basílica Metropolitana de Santiago de Compostela",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q155443",
+          "name": "Hospital de los Reyes Católicos",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3089563",
+      "name": "Museo do Pobo Galego",
+      "cityId": "santiago-de-compostela",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El \"Museo do Pobo Galego\" abrió sus puertas el 31 de julio del año 1976 en el antiguo convento de Santo Domingo de Bonaval, en la ciudad de Santiago de Compostela, en el lugar conocido como…",
+      "lat": 42.882749,
+      "lng": -8.539139,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_del_Pueblo_Gallego",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Entrada_Museo_do_pobo_Galego.jpg/330px-Entrada_Museo_do_pobo_Galego.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_del_Pueblo_Gallego"
+      },
+      "localSignals": [
+        {
+          "text": "Instalado en el antiguo convento de San Domingos de Bonaval. Recorre los aspectos tradicionales de la cultura gallega (el mar, el campo, los oficios, la vestimenta y la música popular). Destaca en su interior la famosa escalera helicoidal triple barroca de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Santiago_de_Compostela",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q3397844",
+          "name": "Centro Galego de Arte Contemporánea",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q205136",
+          "name": "Catedral Basílica Metropolitana de Santiago de Compostela",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q155443",
+          "name": "Hospital de los Reyes Católicos",
+          "walkMinutes": 11
+        }
+      ]
+    }
+  ]
+}

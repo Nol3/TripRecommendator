@@ -1,0 +1,222 @@
+{
+  "cityId": "bangkok",
+  "name": "Bangkok",
+  "center": {
+    "lat": 13.75,
+    "lng": 100.516667
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q873769",
+      "name": "Gran Palacio de Bangkok",
+      "cityId": "bangkok",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Gran Palacio Real es un complejo de edificios en Bangkok, Tailandia, que sirvió como residencia oficial del rey de Tailandia desde el siglo XVIII hasta mediados del siglo XX.",
+      "lat": 13.750139,
+      "lng": 100.492028,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Gran_Palacio_de_Bangkok",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Con la muerte del rey Ananda Mahidol (1925–1946) en el Palacio de Baromphiman, el rey Bhumibol Adulyadej trasladó la residencia oficial al Palacio Chitralada.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0005574-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg/330px-0005574-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Gran_Palacio_de_Bangkok"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1059910",
+          "name": "Wat Pho",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q724970",
+          "name": "Wat Arun",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1059910",
+      "name": "Wat Pho",
+      "cityId": "bangkok",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Wat Pho, también transcripto como Wat Po, conocido como el Templo del Buda Reclinado, es un templo budista en el distrito Phra Nakhon, Bangkok, Tailandia.",
+      "lat": 13.746389,
+      "lng": 100.493611,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Wat_Pho",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Ubicado entre las calles Thai Wang, Sanam Chai, Setthakan y Maharat, en un área de 80.937 metros cuadrados al sur del Gran Palacio de Bangkok, su nombre oficial es Wat Phra Chetuphon Vimolmangklararm Rajwaramahaviharn y su actual denominación deriva de su antiguo nombre Wat Phodharam.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Architectural_Detail_-_Wat_Pho_%2812%29.jpg/330px-Architectural_Detail_-_Wat_Pho_%2812%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Wat_Pho"
+      },
+      "localSignals": [
+        {
+          "text": "Es el Templo del Buda Reclinado. Se encuentra cerca del Gran Palacio Real. Es el mayor templo de la ciudad y se realizan diferentes actividades en él, hay una escuela de medicina tradicional, masajes, meditación, yoga. Destaca sobre todo en su interior el…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Bangkok",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q873769",
+          "name": "Gran Palacio de Bangkok",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q724970",
+          "name": "Wat Arun",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q724970",
+      "name": "Wat Arun",
+      "cityId": "bangkok",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "Wat Arun es un templo budista en Bangkok, Tailandia.",
+      "lat": 13.743689,
+      "lng": 100.488919,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Wat_Arun",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El templo está localizado en el distrito de Bangkok Yai en la ribera occidental del río Chao Phraya. El nombre completo del templo es Wat Arunratchawararam Ratchaworamahavihara (วัดอรุณราชวรารามราชวรมหาวิหาร) y se lo conoce localmente como Wat Chaeng (วัดแจ้ง).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_01.jpg/330px-Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Wat_Arun"
+      },
+      "localSignals": [
+        {
+          "text": "El Templo del Amanecer se encuentra cerca del Wat Pho, cruzando el río Chao Phraya. No sólo es una de las fotografías más famosas de Bangkok, especialmente cuando al atardecer se ilumina su enorme prang central (torre estilo Khmer) de unos setenta metros…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Bangkok",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1059910",
+          "name": "Wat Pho",
+          "walkMinutes": 11
+        },
+        {
+          "id": "wd:Q873769",
+          "name": "Gran Palacio de Bangkok",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1255815",
+      "name": "Museo nacional de Bangkok",
+      "cityId": "bangkok",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo nacional de Bangkok es el museo rama del grupo de Museos Nacionales de Tailandia.",
+      "lat": 13.757826,
+      "lng": 100.492307,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_nacional_de_Bangkok",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Cuenta con exposiciones de arte tailandés y de historia. El museo fue creado e inaugurado en 1874 por el rey Rama V para exhibir reliquias del imperio desde el gobierno del rey Rama IV. Hoy en día las galerías contienen exhibiciones que cubren la historia tailandesa desde los tiempos neolíticos. La colección incluye…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/National_Museum%2C_Bangkok_-_Entrance.jpg/330px-National_Museum%2C_Bangkok_-_Entrance.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_nacional_de_Bangkok"
+      },
+      "localSignals": [
+        {
+          "text": "El Museo Nacional se hizo cargo de los terrenos del Palacio Frontal, un antiguo palacio real construido en el siglo XVIII, al igual que el Gran Palacio. Las exposiciones permanentes son variadas: hay algunas nuevas y dioramas magníficos sobre la historia…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Bangkok",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q804055",
+      "name": "Baiyoke Tower II",
+      "cityId": "bangkok",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Baiyoke Tower II es un rascacielos ubicado en la megapoli tailandesa de Bangkok.",
+      "lat": 13.754103,
+      "lng": 100.540956,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Baiyoke_Tower_II",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La construcción del rascacielos comenzó en 1990, siendo terminado en 1997. Con una altura de 304 metros es el tercero rascacielos más alto de la megapoli y del país tras el MahaNakhon. El rascacielos tiene 85 pisos que albergan un total de 673 habitaciones.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bangkok_Baiyoke_Tower.jpg/330px-Bangkok_Baiyoke_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Baiyoke_Tower_II"
+      }
+    }
+  ]
+}

@@ -34,7 +34,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/SF_octubre_26.jpg/960px-SF_octubre_26.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Esta catedral es aclamada como la obra maestra de Antoni Gaudí y su construcción comenzó en 1882 según los diseños neogóticos de Francisco de Paula del Villar. Solo un año después de que comenzara la construcción, Gaudí se hizo cargo, adoptó un enfoque más…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Barcelona",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q212867",
@@ -92,7 +102,109 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg/960px-15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/La_Rambla"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "La Rambla es un bulevar de 1,2 kilómetros de largo en el centro de Barcelona. La sección central del bulevar es solo para peatones. A lo largo del recorrido que va desde la fuente de Canaletes hasta el Monumento a Colón hay muchos edificios históricos. El…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Barcelona",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q597051",
+          "name": "Palacio Güell",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q746333",
+      "name": "Casa Vicens",
+      "cityId": "barcelona",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Casa Vicens es un edificio modernista situado en Barcelona, en el distrito de Gracia.",
+      "lat": 41.403487,
+      "lng": 2.150643,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Casa_Vicens",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Obra de Antoni Gaudí, fue el primer proyecto de importancia del arquitecto. Se construyó entre 1883 y 1885, aunque Gaudí elaboró el proyecto original entre 1878 y 1880. La obra se enmarca en un estilo orientalista, cercano al neomudéjar, aunque interpretado de forma personal, con el sello de originalidad que Gaudí…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gaud%C3%AD_-_Casa_Vicens.JPG/330px-Gaud%C3%AD_-_Casa_Vicens.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Casa_Vicens"
+      },
+      "localSignals": [
+        {
+          "text": "Esta vivienda es una de las creaciones de Antoni Gaudí y fue construida entre 1883 y 1889 tras recibir el encargo de Manuel Vicens. El edificio tiene 4 plantas y su diseño está influenciado por el estilo oriental, indio, asiático y morisco. El exterior…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Barcelona",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q597051",
+      "name": "Palacio Güell",
+      "cityId": "barcelona",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El palacio Güell es un edificio diseñado por Antoni Gaudí y encuadrado en la corriente del modernismo catalán.",
+      "lat": 41.37882,
+      "lng": 2.17439,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_G%C3%BCell",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situado en la calle Nou de la Rambla de Barcelona, cerca del puerto y el paseo marítimo de la ciudad. El palacio fue encargado a Gaudí por Eusebio Güell, quien sentía una gran admiración por el arquitecto y financió varias de sus más conocidas obras. Gaudí puso todo su empeño en esta obra, ya que era su primer…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Palau_G%C3%BCell_Gaud%C3%AD.jpg/330px-Palau_G%C3%BCell_Gaud%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_G%C3%BCell"
+      },
+      "localSignals": [
+        {
+          "text": "El Palacio Güell es un sitio de la UNESCO como parte de las grandes obras del artista y arquitecto Antoni Gaudí. Eusebi Güell era un rico industrial y mecenas de Gaudí y le encargó que diseñara la mansión en 1888 y la casa se convirtió en la casa de la…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Barcelona",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q850593",
+          "name": "La Rambla",
+          "walkMinutes": 6
+        }
+      ]
     }
   ]
 }

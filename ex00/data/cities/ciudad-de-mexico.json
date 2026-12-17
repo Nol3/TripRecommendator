@@ -1,0 +1,169 @@
+{
+  "cityId": "ciudad-de-mexico",
+  "name": "Ciudad de México",
+  "center": {
+    "lat": 19.353773,
+    "lng": -99.13589
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q610961",
+      "name": "Catedral Metropolitana de la Ciudad de México",
+      "cityId": "ciudad-de-mexico",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Catedral Metropolitana de la Asunción de la Santísima Virgen María a los Cielos de la Ciudad de México es una iglesia catedral de culto cristiano católico, sede de la arquidiócesis…",
+      "lat": 19.434167,
+      "lng": -99.133056,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se ubica en el lado norte de la plaza de la Constitución en el centro histórico de la Ciudad de México, en la demarcación Cuauhtémoc. Al formar parte del mencionado conjunto arquitectónico en esa área de la ciudad, es en consecuencia Patrimonio de la humanidad desde 1987.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico"
+      }
+    },
+    {
+      "id": "wd:Q524249",
+      "name": "Museo Nacional de Antropología",
+      "cityId": "ciudad-de-mexico",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Museo Nacional de Antropología es uno de los recintos museográficos más importantes de México y de América.",
+      "lat": 19.426111,
+      "lng": -99.186111,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Antropolog%C3%ADa_(M%C3%A9xico)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está concebido para albergar y exhibir el legado arqueológico de los pueblos de Mesoamérica, así como para dar cuenta de la diversidad étnica actual del país. El edificio actual del MNA fue construido entre 1963 y 1964 en el Bosque de Chapultepec, bajo la iniciativa de Antonio Ortiz Mena y por instrucción del…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Musee_National_Anthropologie-Entree.jpg/330px-Musee_National_Anthropologie-Entree.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Antropolog%C3%ADa_(M%C3%A9xico)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1072510",
+          "name": "Castillo de Chapultepec",
+          "walkMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1139081",
+      "name": "Palacio de Bellas Artes",
+      "cityId": "ciudad-de-mexico",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "El Palacio de Bellas Artes es un recinto cultural ubicado en el centro histórico de la Ciudad de México, considerado uno de los más importantes en la manifestación de las artes en México.",
+      "lat": 19.435278,
+      "lng": -99.141389,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_Bellas_Artes_(Ciudad_de_M%C3%A9xico)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bellas_Artes_01.jpg/330px-Bellas_Artes_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_Bellas_Artes_(Ciudad_de_M%C3%A9xico)"
+      }
+    },
+    {
+      "id": "wd:Q2663377",
+      "name": "Museo Frida Kahlo",
+      "cityId": "ciudad-de-mexico",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Frida Kahlo es el recinto cultural más representativo de la artista mexicana, así como es contenedor de parte importante de su legado artístico y conceptual.",
+      "lat": 19.355143,
+      "lng": -99.162525,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Frida_Kahlo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una casa museo ubicada en la Colonia Del Carmen de la Alcaldía Coyoacán, que corresponde a uno de los barrios más tradicionales y bellos de la Ciudad de México. A pocas cuadras del Museo, se encuentra el centro de Coyoacán.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Museo_Frida_Kahlo.JPG/330px-Museo_Frida_Kahlo.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Frida_Kahlo"
+      }
+    },
+    {
+      "id": "wd:Q1072510",
+      "name": "Castillo de Chapultepec",
+      "cityId": "ciudad-de-mexico",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El Castillo de Chapultepec es un edificio ubicado en la primera sección del bosque de Chapultepec, en la Ciudad de México, a 2325 metros sobre el nivel del mar.",
+      "lat": 19.420556,
+      "lng": -99.181667,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Chapultepec",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Tiene una superficie de 11.8 hectáreas y un diseño arquitectónico principalmente barroco y neoclásico.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Chapultepec_castle_in_Mexico_city.jpg/330px-Chapultepec_castle_in_Mexico_city.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Chapultepec"
+      },
+      "connected": [
+        {
+          "id": "wd:Q524249",
+          "name": "Museo Nacional de Antropología",
+          "walkMinutes": 14
+        }
+      ]
+    }
+  ]
+}

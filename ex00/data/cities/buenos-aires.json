@@ -1,0 +1,190 @@
+{
+  "cityId": "buenos-aires",
+  "name": "Buenos Aires",
+  "center": {
+    "lat": -34.599722,
+    "lng": -58.381944
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q827401",
+      "name": "Teatro Colón",
+      "cityId": "buenos-aires",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Teatro Colón es un teatro de ópera, ballet y conciertos de la ciudad autónoma de Buenos Aires, la capital de Argentina.",
+      "lat": -34.601083,
+      "lng": -58.383083,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_Col%C3%B3n",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es considerado uno de los diez mejores teatros de ópera del mundo según National Geographic. Según una encuesta realizada por el experto en acústica Leo Beranek a destacados directores internacionales de ópera y de orquesta, el Teatro Colón posee la sala con la mejor acústica para ópera y la segunda mejor para…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg/330px-Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_Col%C3%B3n"
+      }
+    },
+    {
+      "id": "wd:Q1126357",
+      "name": "Plaza de Mayo",
+      "cityId": "buenos-aires",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La plaza de Mayo de la Ciudad de Buenos Aires en Argentina, también denominada desde 1996 Ciudad Autónoma de Buenos Aires, es la plaza que se encuentra frente a la Casa Rosada, sede del…",
+      "lat": -34.608333,
+      "lng": -58.371944,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_Mayo",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue creada en 1884, como resultado de la unión de las plazas de la Victoria y del Fuerte, al demolerse una construcción llamada Recova Vieja, que las separaba. Está ubicada en el sitio donde se realizó la segunda fundación de la Ciudad en 1580.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Vista_Plaza_de_Mayo%2C_Cabildo%2C_Casa_Rosada_04.jpg/330px-Vista_Plaza_de_Mayo%2C_Cabildo%2C_Casa_Rosada_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_Mayo"
+      },
+      "connected": [
+        {
+          "id": "wd:Q967929",
+          "name": "Catedral de Buenos Aires",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q967929",
+      "name": "Catedral de Buenos Aires",
+      "cityId": "buenos-aires",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "La Catedral metropolitana de la Santísima Trinidad es un templo católico de Argentina, sede de la arquidiócesis de Buenos Aires.",
+      "lat": -34.607408,
+      "lng": -58.373278,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_metropolitana_de_Buenos_Aires",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue la Sede Primada de la Iglesia católica de Argentina hasta el 7 de septiembre del 2024, cuando la misma pasó a la Catedral de Santiago del Estero. Se encuentra ubicada en el barrio porteño de San Nicolás, en la intersección de la calle San Martín y la avenida Rivadavia, frente a la plaza de Mayo.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Catedral_Metropolitana_de_Buenos_Aires_en_la_Plaza_de_Mayo.png/330px-Catedral_Metropolitana_de_Buenos_Aires_en_la_Plaza_de_Mayo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_metropolitana_de_Buenos_Aires"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1126357",
+          "name": "Plaza de Mayo",
+          "walkMinutes": 3
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1848918",
+      "name": "Museo Nacional de Bellas Artes",
+      "cityId": "buenos-aires",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Nacional de Bellas Artes , ubicado en la ciudad de Buenos Aires, Argentina, es una de las instituciones públicas de arte más importantes de Argentina.",
+      "lat": -34.583986,
+      "lng": -58.39297,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_(Argentina)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Alberga un patrimonio sumamente diverso, que incluye más de 12 000 piezas, entre pinturas, esculturas, dibujos, grabados, textiles y objetos. Su colección está integrada por arte precolombino, colonial, argentino e internacional, en un rango temporal que va del siglo III a. C. a la actualidad. Su gravitación reside…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MNBA_fachada.jpg/330px-MNBA_fachada.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_(Argentina)"
+      },
+      "localSignals": [
+        {
+          "text": "(MNBA) tiene la mayor colección de arte argentino del país, con más de 1.000 piezas en sus salas. También posee obras de artistas internacionales de todas las épocas, desde Brueghel hasta Foujita, pasando por Rodin, Goya o Picasso",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Buenos_Aires",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1808336",
+      "name": "Museo de Arte Latinoamericano de Buenos Aires",
+      "cityId": "buenos-aires",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo de Arte Latinoamericano de Buenos Aires – Fundación Costantini, más conocido simplemente como MALBA, es un museo argentino fundado en septiembre de 2001.",
+      "lat": -34.577111,
+      "lng": -58.403593,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Latinoamericano_de_Buenos_Aires",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue creado con el objetivo de coleccionar, preservar, estudiar y difundir el arte latinoamericano desde principios del siglo XX hasta la actualidad. Es una institución privada sin fines de lucro que conserva y exhibe un patrimonio de aproximadamente 400 obras de los principales artistas modernos y contemporáneos de la…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Malba_-_Milla_Museos.jpg/330px-Malba_-_Milla_Museos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Arte_Latinoamericano_de_Buenos_Aires"
+      },
+      "localSignals": [
+        {
+          "text": "(MALBA) fue creado por un empresario y coleccionista de arte. La muestra permanente constituye una de las colecciones de arte latinoamericano más grandes del mundo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Buenos_Aires",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

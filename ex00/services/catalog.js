@@ -13,6 +13,23 @@ const ALIASES = {
   lisboa: 'lisbon',
   londres: 'london',
   londre: 'london',
+  porto: 'oporto',
+  florence: 'florencia',
+  venice: 'venecia',
+  praga: 'praga',
+  prague: 'praga',
+  vienna: 'viena',
+  athens: 'atenas',
+  copenhagen: 'copenhague',
+  naples: 'napoles',
+  istanbul: 'estambul',
+  marrakesh: 'marrakech',
+  singapore: 'singapur',
+  cdmx: 'ciudad-de-mexico',
+  'mexico city': 'ciudad-de-mexico',
+  rio: 'rio-de-janeiro',
+  sydney: 'sidney',
+  'sf': 'san-francisco',
 };
 
 function normalize(str) {

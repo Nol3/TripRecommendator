@@ -34,7 +34,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bel%C3%A9m_Tower_in_Lisbon%2C_Portugal.jpg/960px-Bel%C3%A9m_Tower_in_Lisbon%2C_Portugal.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Torre_de_Bel%C3%A9m"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "de estilo manuelino, domina el río Tajo y parece sacada de un cuento de hadas",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Lisboa",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q985517",
@@ -63,7 +73,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Alfama-CCBY.jpg/960px-Alfama-CCBY.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Alfama"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Es el barrio mas antiguo de Lisboa. De origen árabe, en él se encuentra el Castelo de Sao Jorge, La Sé (Catedral) y algunas iglesias como la de Santa Engracia. Para visitar el barrio se puede subir con el tranvía, o \"eléctrico\" (cuidado con los…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Lisboa",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q272781",
@@ -93,6 +113,83 @@
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Monasterio_de_los_Jer%C3%B3nimos_de_Bel%C3%A9m"
       }
+    },
+    {
+      "id": "wd:Q721152",
+      "name": "puente 25 de Abril",
+      "cityId": "lisbon",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El puente 25 de abril es un gran puente colgante de Portugal que atraviesa el estuario del río Tajo, en el área metropolitana de Lisboa.",
+      "lat": 38.694183,
+      "lng": -9.178146,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_25_de_Abril",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Oficialmente diseñado en su día como puente Salazar, por haber sido mandado construir por el jefe del Gobierno de Portugal, António de Oliveira Salazar en 1960, comenzó a designarse con su actual denominación tras la Revolución del 25 de abril de 1974, que restauró la democracia en Portugal. En la actualidad, el…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ponte_25_de_Abril_Lisboa.jpg/330px-Ponte_25_de_Abril_Lisboa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_25_de_Abril"
+      },
+      "localSignals": [
+        {
+          "text": "Este puente hermano del San Francisco - Oakland Bay Bridge fue diseñado por el mismo arquitecto en 1966 para conectar Lisboa con la península de Setubal a través del río Tajo (Tajo). Anteriormente conocido como Puente de Salazar, fue rebautizado después de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Lisboa",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q959567",
+      "name": "Praça dos Restauradores",
+      "cityId": "lisbon",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Praça dos Restauradores es una explanada de Lisboa .",
+      "lat": 38.715833,
+      "lng": -9.141667,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Pra%C3%A7a_dos_Restauradores",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/MonumentoRestauradoresLisboa.JPG/330px-MonumentoRestauradoresLisboa.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Pra%C3%A7a_dos_Restauradores"
+      },
+      "localSignals": [
+        {
+          "text": "Praça dos Restauradores, 13, tel. +351 21 347 56 60",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Lisboa",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     }
   ]
 }

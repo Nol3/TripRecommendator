@@ -34,7 +34,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Amsterdam_rijkmuseum.JPG/960px-Amsterdam_rijkmuseum.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Rijksmuseum"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "una visita obligada con una gran colección de pinturas del Siglo de Oro holandés. Algunos artistas que no pueden pasarse por alto son Rembrandt, Johannes Vermeer, Frans Hals y Jan Steen. Las pinturas más consideradas son La ronda de noche de Rembrandt y La…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/%C3%81msterdam",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q340013",
+          "name": "Canales de Ámsterdam",
+          "walkMinutes": 11
+        }
+      ]
     },
     {
       "id": "wd:Q165366",
@@ -63,7 +80,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Casa_de_Ana_Frank"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "dedicada a Ana Frank, una niña judía que llevaba un diario mientras se escondía de la persecución nazi en habitaciones ocultas en la parte trasera de un edificio en el Distrito del Canal (conocido como Achterhuis ). Es imprescindible comprar las entradas…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/%C3%81msterdam",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q340013",
@@ -92,7 +119,92 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Amsterdam_airphoto.jpg/960px-Amsterdam_airphoto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Canales_de_%C3%81msterdam"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q190804",
+          "name": "Rijksmuseum",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1419691",
+      "name": "Vondelpark",
+      "cityId": "amsterdam",
+      "category": "naturaleza",
+      "tier": "nicho",
+      "whyVisit": "El Vondelpark es un parque público de 47 hectáreas de la ciudad de Ámsterdam, Países Bajos.",
+      "lat": 52.356944,
+      "lng": 4.866389,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Vondelpark",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Forma parte del distrito de Amsterdam-Zuid, situado al oeste de la plaza Leidseplein y Museumplein. El parque fue inaugurado en 1865 y se llamó originalmente el \"Nieuwe Park\", pero más tarde se cambió el nombre a \"Vondelpark\", en homenaje al escritor del siglo XVII Joost van den Vondel. El parque tiene anualmente…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg/330px-Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Vondelpark"
+      },
+      "localSignals": [
+        {
+          "text": "Koninginneweg 34-36, 1075 CZ Amsterdam. Tel. +31 20 664 6111, bookamsterdam@pphe.com",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/%C3%81msterdam",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1853707",
+      "name": "Sinagoga portuguesa de Ámsterdam",
+      "cityId": "amsterdam",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La sinagoga portuguesa de Ámsterdam o la sinagoga portuguesa judía es una sinagoga sefardí del siglo XVII en Ámsterdam, en los Países Bajos.",
+      "lat": 52.3675,
+      "lng": 4.905278,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Sinagoga_portuguesa_de_%C3%81msterdam",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "\"Esnoga\" es la palabra ladina para referirse a la sinagoga. La comunidad sefardí de Ámsterdam fue una de las mayores y más ricas de Europa durante la Edad de Oro holandesa, lo cual se refleja en esta gran sinagoga, siendo en nuestros días una atracción turística de mucha importancia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Amsterdam-3432-Portugiesische_Synagoge-2008-gje.jpg/330px-Amsterdam-3432-Portugiesische_Synagoge-2008-gje.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Sinagoga_portuguesa_de_%C3%81msterdam"
+      },
+      "localSignals": [
+        {
+          "text": "construida en 1675 en un austero estilo clasicista. Esto se debe a que los judíos en particular los expulsados de España y Portugal tenían una gran presencia en Ámsterdam, sobre todo en el Jodenbuurt",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/%C3%81msterdam",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     }
   ]
 }

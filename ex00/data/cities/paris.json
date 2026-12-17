@@ -34,7 +34,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Torre_Eiffel"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Subir la Torre Eiffel es imprescindible para cualquier turista que visita Paris. Eiffel Tower Tours ofrece varias visitas guiadas, combinando la visita a la Torre Eiffel con un paseo en barco por Sena, o visita a Versailles o Moulin Rouge. La página…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Par%C3%ADs",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q19675",
@@ -63,7 +73,17 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Museo_del_Louvre"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Uno de los mejores museos del mundo en arte y cultura. Hogar de la Mona Lisa y de innumerables otras obras. Un edificio y una colección enormes, planea al menos dos visitas",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Par%C3%ADs",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
     },
     {
       "id": "wd:Q2981",
@@ -92,6 +112,98 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/960px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs"
+      },
+      "localSignals": [
+        {
+          "text": "Impresionante catedral gótica que fue la inspiración para la novela de Victor Hugo El jorobado de Notre Dame",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Par%C3%ADs",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q193193",
+          "name": "Sainte Chapelle",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q193193",
+      "name": "Sainte Chapelle",
+      "cityId": "paris",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Santa Capilla, también denominada capilla real de la Île de la Cité, es un templo gótico situado en la Isla de la Cité, en el centro de la ciudad de París, Francia.",
+      "lat": 48.855369,
+      "lng": 2.345028,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Santa_Capilla_(Par%C3%ADs)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está considerada una de las obras cumbre del periodo radiante de la arquitectura gótica. Fue construida para albergar las reliquias adquiridas por el rey San Luis de Francia, entre las que destaca la corona de espinas, por lo que ha sido considerada como un enorme relicario. Gracias a las innovaciones del sistema…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/330px-Sainte_Chapelle_-_Upper_level_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Santa_Capilla_(Par%C3%ADs)"
+      },
+      "localSignals": [
+        {
+          "text": "Exquisita capilla con vidrieras. Un interior más hermoso que la sombría Catedral de Notre-Dame",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Par%C3%ADs",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2981",
+          "name": "Notre-Dame",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q184407",
+      "name": "basílica de Saint-Denis",
+      "cityId": "paris",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La basílica de Saint-Denis es una iglesia del gótico primitivo o preclásico, célebre por ser la primera que se erigió en el estilo gótico, así como por ser el lugar de sepultura de la mayor…",
+      "lat": 48.935556,
+      "lng": 2.359722,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Saint-Denis",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situada en Saint-Denis, cerca de París. Tiene el estatuto de catedral desde 1966, aunque sigue funcionando como abadía, además del de basílica, dado que tiene oficialmente el título de basílica menor.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Basilique_St_Denis_fa%C3%A7ade_ouest_St_Denis_Seine_St_Denis_20.jpg/330px-Basilique_St_Denis_fa%C3%A7ade_ouest_St_Denis_Seine_St_Denis_20.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Saint-Denis"
       }
     }
   ]

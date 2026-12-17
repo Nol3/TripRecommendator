@@ -1,0 +1,206 @@
+{
+  "cityId": "sidney",
+  "name": "Sídney",
+  "center": {
+    "lat": -33.867778,
+    "lng": 151.21
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q45178",
+      "name": "Ópera de Sídney",
+      "cityId": "sidney",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La Ópera de Sídney, situada en la ciudad de Sídney, estado de Nueva Gales del Sur, Australia, es uno de los edificios más famosos y distintivos del siglo XX.",
+      "lat": -33.857058,
+      "lng": 151.214897,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/%C3%93pera_de_S%C3%ADdney",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Declarado en 2007 Patrimonio de la Humanidad, fue diseñado por el arquitecto danés Jørn Utzon en 1957 e inaugurado el 20 de octubre de 1973.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sydney_Australia._%2821339175489%29.jpg/330px-Sydney_Australia._%2821339175489%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/%C3%93pera_de_S%C3%ADdney"
+      },
+      "connected": [
+        {
+          "id": "wd:Q54495",
+          "name": "puente de la bahía de Sídney",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q54495",
+      "name": "puente de la bahía de Sídney",
+      "cityId": "sidney",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El puente de la bahía de Sídney es un arco de tablero pasante metálico, localizado en Sídney, Nueva Gales del Sur .",
+      "lat": -33.852232,
+      "lng": 151.210684,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_la_bah%C3%ADa_de_S%C3%ADdney",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Cruza la bahía de Sídney, uniendo el centro financiero de la ciudad con la Costa Norte. La vista del puente, del puerto y de la cercana ópera de Sídney se considera ampliamente como una imagen icónica tanto de Sídney como de la propia Australia. Apodado \"The Coathanger\" debido a su diseño en forma de arco con los…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2179.jpg/330px-Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2179.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_la_bah%C3%ADa_de_S%C3%ADdney"
+      },
+      "connected": [
+        {
+          "id": "wd:Q45178",
+          "name": "Ópera de Sídney",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q827268",
+      "name": "Sydney Tower",
+      "cityId": "sidney",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "La Sydney Tower, también conocida como AMP Tower es la tercera torre más alta del hemisferio sur con 309 metros de altura, después de la Queensland Number One de Australia y la Sky Tower de…",
+      "lat": -33.870278,
+      "lng": 151.208889,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Sydney_Tower",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En la torre hay una plataforma de acceso público situado a una altura de 251 m sobre el Central Business District.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/SydneyAMPTower_gobeirne.jpg/330px-SydneyAMPTower_gobeirne.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Sydney_Tower"
+      },
+      "connected": [
+        {
+          "id": "wd:Q769416",
+          "name": "Museo Australiano",
+          "walkMinutes": 11
+        },
+        {
+          "id": "wd:Q705551",
+          "name": "Galería de Arte de Nueva Gales del Sur",
+          "walkMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "wd:Q769416",
+      "name": "Museo Australiano",
+      "cityId": "sidney",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Australiano es un museo de Australia localizado en el distrito central de negocios de Sídney, Nueva Gales del Sur.",
+      "lat": -33.8743,
+      "lng": 151.213,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Australiano",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es el museo más antiguo de Australia, con una reputación internacional en los campos de historia natural y antropología. Fue concebido y desarrollado siguiendo el modelo europeo contemporáneo de un almacén enciclopédico de historia cultural y natural y presenta colecciones de zoología de vertebrados e invertebrados,…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Australian_Museum%2C_Sydney-William_Street_view.jpg/330px-Australian_Museum%2C_Sydney-William_Street_view.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Australiano"
+      },
+      "connected": [
+        {
+          "id": "wd:Q827268",
+          "name": "Sydney Tower",
+          "walkMinutes": 11
+        },
+        {
+          "id": "wd:Q705551",
+          "name": "Galería de Arte de Nueva Gales del Sur",
+          "walkMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "wd:Q705551",
+      "name": "Galería de Arte de Nueva Gales del Sur",
+      "cityId": "sidney",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Galería de Arte de Nueva Gales del Sur , ubicada en The Domain en Sídney, Nueva Gales del Sur, Australia, es la galería pública más importante de Sídney y una de las más grandes de…",
+      "lat": -33.868611,
+      "lng": 151.217222,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Galer%C3%ADa_de_Arte_de_Nueva_Gales_del_Sur",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La primera exposición pública de la galería se inauguró en 1874. La entrada es gratuita para el espacio de exposición general, que muestra arte australiano —desde asentamientos hasta arte contemporáneo—, arte europeo y arte asiático, una galería asiática en exclusiva para este arte se abrió en 2003.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/NSWAG.jpg/330px-NSWAG.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Galer%C3%ADa_de_Arte_de_Nueva_Gales_del_Sur"
+      },
+      "connected": [
+        {
+          "id": "wd:Q769416",
+          "name": "Museo Australiano",
+          "walkMinutes": 14
+        },
+        {
+          "id": "wd:Q827268",
+          "name": "Sydney Tower",
+          "walkMinutes": 15
+        }
+      ]
+    }
+  ]
+}

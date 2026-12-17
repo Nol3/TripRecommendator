@@ -1,0 +1,286 @@
+{
+  "cityId": "milan",
+  "name": "Milán",
+  "center": {
+    "lat": 45.466944,
+    "lng": 9.19
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q18068",
+      "name": "Catedral de Milán",
+      "cityId": "milan",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La catedral de Milán es una catedral gótica emplazada en la ciudad homónima.",
+      "lat": 45.463968,
+      "lng": 9.190578,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_Mil%C3%A1n",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es la sede episcopal de la archidiócesis de Milán. Es una de las iglesias de culto católico más grandes del mundo, tiene 157 metros de largo pudiendo albergar hasta 40 000 personas en su interior. Las ventanas del coro tienen la reputación de ser las mayores que se conocen.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/330px-Milan_Cathedral_from_Piazza_del_Duomo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Mil%C3%A1n"
+      },
+      "localSignals": [
+        {
+          "text": "Una de las iglesias góticas más grandes y sorprendentes de Europa. El techo ofrece un fantástico panorama de 360° de Milán",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Mil%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q51112",
+          "name": "Galería Víctor Manuel II",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q51099",
+          "name": "Museo Teatral de La Scala",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q5471",
+          "name": "La Scala",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q5471",
+      "name": "La Scala",
+      "cityId": "milan",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La Scala, abreviatura del nombre oficial italiano, Teatro alla Scala es un famoso teatro de ópera de Milán, Italia.",
+      "lat": 45.4675,
+      "lng": 9.189167,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_de_La_Scala",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El teatro fue inaugurado el 3 de agosto de 1778 y originalmente se conocía como Nuovo Regio Ducale Teatro alla Scala. La primera representación que se estrenó en el teatro fue la ópera Europa riconosciuta de Antonio Salieri.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Exterior_Teatro_Alla_Scala_high_quality_01.jpg/330px-Exterior_Teatro_Alla_Scala_high_quality_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_de_La_Scala"
+      },
+      "localSignals": [
+        {
+          "text": "El teatro más famoso del mundo donde grandes artistas como Carusso y Maria Callas han representado las óperas más famosas. Es aconsejable reservar con bastante antelación. Es posible visitar el teatro independientemente de las representaciones",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Mil%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q51099",
+          "name": "Museo Teatral de La Scala",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q51112",
+          "name": "Galería Víctor Manuel II",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q18068",
+          "name": "Catedral de Milán",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q51112",
+      "name": "Galería Víctor Manuel II",
+      "cityId": "milan",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "La Galería de Víctor Manuel II es un edificio singular de Milán formado por dos arcadas perpendiculares con bóveda de vidrio que se cruzan formando un octágono.",
+      "lat": 45.465639,
+      "lng": 9.19,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Galer%C3%ADa_V%C3%ADctor_Manuel_II",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está situado en el lado norte de la Piazza del Duomo, conectando con la Piazza della Scala. Su nombre proviene de Vittorio Emanuele II, primer rey de la Italia unificada; la galería fue diseñada originalmente en 1861 y construida por Giuseppe Mengoni entre 1865 y 1877.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Veduta_della_Galleria_Vittorio_Emanuele_II_da_piazza_del_Duomo%2C_Milano.jpg/330px-Veduta_della_Galleria_Vittorio_Emanuele_II_da_piazza_del_Duomo%2C_Milano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Galer%C3%ADa_V%C3%ADctor_Manuel_II"
+      },
+      "localSignals": [
+        {
+          "text": "Una galería que rivaliza, o incluso supera, a las galerías parisinas. Existe una leyenda que dice traer buena suerte si se utiliza el talón para aplastar las “bolas” del toro que está dibujado en el suelo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Mil%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q18068",
+          "name": "Catedral de Milán",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q5471",
+          "name": "La Scala",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q51099",
+          "name": "Museo Teatral de La Scala",
+          "walkMinutes": 4
+        }
+      ]
+    },
+    {
+      "id": "wd:Q51099",
+      "name": "Museo Teatral de La Scala",
+      "cityId": "milan",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo Teatral de La Scala es una institución museística ubicada en el Casino Ricordi, adyacente al Teatro de La Scala en Milán, Italia.",
+      "lat": 45.467296,
+      "lng": 9.189339,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Teatral_de_La_Scala",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Conserva una rica colección de pinturas relacionadas con el mundo de la ópera y teatro en general, bocetos escenográficos, cartas, retratos, autógrafos e instrumentos musicales.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/0007sala4_011.jpg/330px-0007sala4_011.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Teatral_de_La_Scala"
+      },
+      "localSignals": [
+        {
+          "text": "uno de los teatros de ópera más famosos del mundo, se encuentra en Milán. También alberga conciertos de música clásica. Otros lugares para disfrutar de la música clásica incluyen el Teatro dal Verme, el Auditorium di Milano y el conservatorio Giuseppe Verdi",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Mil%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q5471",
+          "name": "La Scala",
+          "walkMinutes": 1
+        },
+        {
+          "id": "wd:Q51112",
+          "name": "Galería Víctor Manuel II",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q18068",
+          "name": "Catedral de Milán",
+          "walkMinutes": 7
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1255890",
+      "name": "iglesia de San Maurizio al Monastero Maggiore",
+      "cityId": "milan",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La iglesia de San Maurizio al Monastero Maggiore es un templo religioso de la Iglesia católica construido en 1503 en el centro histórico de Milán, Italia, donde funcionaba el más antiguo…",
+      "lat": 45.46566,
+      "lng": 9.17892,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Maurizio_al_Monastero_Maggiore",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En el claustro de la iglesia se encuentra la sede del Museo Arqueológico de Milán.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/095MilanoSMaurizio.JPG/330px-095MilanoSMaurizio.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Iglesia_de_San_Maurizio_al_Monastero_Maggiore"
+      },
+      "localSignals": [
+        {
+          "text": "Una iglesia renacentista enteramente decorada con frescos principalmente de Bernardino Luini",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Mil%C3%A1n",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q5471",
+          "name": "La Scala",
+          "walkMinutes": 15
+        },
+        {
+          "id": "wd:Q51099",
+          "name": "Museo Teatral de La Scala",
+          "walkMinutes": 15
+        }
+      ]
+    }
+  ]
+}

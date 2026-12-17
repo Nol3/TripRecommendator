@@ -34,7 +34,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Malaga_Alcazaba_25-9-2007a.JPG/960px-Malaga_Alcazaba_25-9-2007a.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Alcazaba_de_M%C3%A1laga"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q1368396",
+          "name": "Museo Picasso Málaga",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q16545730",
+          "name": "Centro Pompidou Málaga",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q1049197",
+          "name": "Castillo de Gibralfaro",
+          "walkMinutes": 8
+        }
+      ]
     },
     {
       "id": "wd:Q1368396",
@@ -63,7 +80,34 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/MuseoPicassoMalaga.jpg/960px-MuseoPicassoMalaga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Picasso_M%C3%A1laga"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "El precio depende del tipo de visita que se quiera realizar. El coste máximo es 8€. Web del museo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/M%C3%A1laga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q3127243",
+          "name": "Alcazaba de Málaga",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q16545730",
+          "name": "Centro Pompidou Málaga",
+          "walkMinutes": 11
+        },
+        {
+          "id": "wd:Q1049197",
+          "name": "Castillo de Gibralfaro",
+          "walkMinutes": 12
+        }
+      ]
     },
     {
       "id": "wd:Q16545730",
@@ -92,7 +136,118 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/M%C3%A1laga_Centre_Pompidou.20150418.jpg/960px-M%C3%A1laga_Centre_Pompidou.20150418.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Centro_Pompidou_de_M%C3%A1laga"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q3127243",
+          "name": "Alcazaba de Málaga",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q1049197",
+          "name": "Castillo de Gibralfaro",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q1368396",
+          "name": "Museo Picasso Málaga",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q3664802",
+      "name": "Centro de Arte Contemporáneo de Málaga",
+      "cityId": "malaga",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Centro de Arte Contemporáneo de Málaga fue una iniciativa cultural del Ayuntamiento de Málaga con el objetivo de la difusión de las artes plásticas del siglo XX y XXI.",
+      "lat": 36.713818,
+      "lng": -4.424987,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Centro_de_Arte_Contempor%C3%A1neo_de_M%C3%A1laga",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El antiguo Mercado de Mayoristas de Málaga, edificio declarado Bien de interés cultural y sede del centro, cuenta con 6000 m² de superficie total, de los cuales 2400 estaban destinados a exposiciones. El CAC Málaga fue inaugurado oficialmente el 17 de febrero de 2003 y abierto al público el 23 de febrero del mismo…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/CAC_M%C3%A1laga.png/330px-CAC_M%C3%A1laga.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Centro_de_Arte_Contempor%C3%A1neo_de_M%C3%A1laga"
+      },
+      "localSignals": [
+        {
+          "text": "situado en el antiguo mercado de mayoristas de Málaga, posee una buena colección de arte. Visitas guiadas. Entrada gratuita. Cierra los lunes. Web del museo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/M%C3%A1laga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1049197",
+      "name": "Castillo de Gibralfaro",
+      "cityId": "malaga",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "El castillo de Gibralfaro o alcázar de Gibralfaro es una fortificación situada en la ciudad española de Málaga.",
+      "lat": 36.723223,
+      "lng": -4.411637,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Gibralfaro",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Castillo_de_Gibralfaro%2C_OCT2015.jpg/330px-Castillo_de_Gibralfaro%2C_OCT2015.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Gibralfaro"
+      },
+      "localSignals": [
+        {
+          "text": "y Alcazaba. Dos castillos musulmanes interesantes para ver. El primero proporciona una increíble vista de la ciudad y sus alrededores. El coste de visitar los dos monumentos es de 2,40€ para un adulto (¡Ojo! porque hay un pecio reducido de 0,60€ por cada…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/M%C3%A1laga",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q3127243",
+          "name": "Alcazaba de Málaga",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q16545730",
+          "name": "Centro Pompidou Málaga",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q1368396",
+          "name": "Museo Picasso Málaga",
+          "walkMinutes": 12
+        }
+      ]
     }
   ]
 }

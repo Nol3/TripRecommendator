@@ -1,0 +1,207 @@
+{
+  "cityId": "napoles",
+  "name": "Nápoles",
+  "center": {
+    "lat": 40.835833,
+    "lng": 14.248611
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q178813",
+      "name": "Herculano",
+      "cityId": "napoles",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "Herculano fue una antigua ciudad romana de la región de la Campania, sur de Italia.",
+      "lat": 40.806111,
+      "lng": 14.3475,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Herculano",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En su tiempo era más pequeña, pero sus más mundanos comerciantes y mercaderes eran más ricos, cultos e intelectuales que la élite de la vecina Pompeya. Fue declarado Patrimonio Mundial de la Unesco, junto con Pompeya y otros yacimientos arqueológicos de la zona, en 1997.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_04-06_PAN.jpg/330px-Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_04-06_PAN.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Herculano"
+      },
+      "localSignals": [
+        {
+          "text": "(13 km). Un sitio arqueológico de fama mundial, parte de la lista del Patrimonio Mundial de la UNESCO . Fue una antigua ciudad romana destruida, junto con Pompeya, Oplontis y Stabiae, por los flujos piroclásticos volcánicos del Vesubio, en el año 79 d.C.…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/N%C3%A1poles",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q637248",
+      "name": "Museo Arqueológico Nacional de Nápoles",
+      "cityId": "napoles",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Museo Arqueológico Nacional de Nápoles está considerado uno de los más importantes de su género en Europa, tanto por la calidad como por la cantidad de las obras que expone.",
+      "lat": 40.853611,
+      "lng": 14.250556,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Nacional_de_N%C3%A1poles",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Archeonap.jpg/330px-Archeonap.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Nacional_de_N%C3%A1poles"
+      },
+      "localSignals": [
+        {
+          "text": "Con importantes muestras de patrimonio, como la Colección Farnesio",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/N%C3%A1poles",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q781219",
+      "name": "Castel Nuovo",
+      "cityId": "napoles",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El Castel Nuovo, conocido popularmente como Maschio Angioino, es un castillo medieval italiano construido en la ciudad de Nápoles.",
+      "lat": 40.838376,
+      "lng": 14.253807,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castel_Nuovo",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Castel_Nuovo_%2829%29_%2815584302832%29.jpg/330px-Castel_Nuovo_%2829%29_%2815584302832%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castel_Nuovo"
+      },
+      "connected": [
+        {
+          "id": "wd:Q426339",
+          "name": "Palacio Real de Nápoles",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q426339",
+      "name": "Palacio Real de Nápoles",
+      "cityId": "napoles",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Palacio Real de Nápoles es un edificio histórico situado en la plaza del Plebiscito, en el centro histórico de Nápoles.",
+      "lat": 40.836136,
+      "lng": 14.249283,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Real_de_N%C3%A1poles",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Aunque es en dicha plaza donde se encuentra la entrada principal, existen otros accesos al complejo, que incluye también los jardines y el teatro San Carlos, desde la Piazza Trieste e Trento, la Piazza del Municipio y la Via Acton.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Palazzo_reale_-_panoramio_%282%29.jpg/330px-Palazzo_reale_-_panoramio_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Real_de_N%C3%A1poles"
+      },
+      "localSignals": [
+        {
+          "text": "Lugar de residencia de los reyes del Reino de las Dos Sicilias",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/N%C3%A1poles",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q781219",
+          "name": "Castel Nuovo",
+          "walkMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "wd:Q4115652",
+      "name": "Palacio Real de Capodimonte",
+      "cityId": "napoles",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Palacio Real de Capodimonte es un palacio real con un parque anexo situado en la zona de Capodimonte de Nápoles, Italia.",
+      "lat": 40.867006,
+      "lng": 14.250533,
+      "visitMinutes": [
+        60,
+        90
+      ],
+      "effort": 3,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Real_de_Capodimonte",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Reggia_di_Capodimonte_1.JPG/330px-Reggia_di_Capodimonte_1.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Real_de_Capodimonte"
+      },
+      "localSignals": [
+        {
+          "text": "Lugar de residencia de los reyes del Reino de las Dos Sicilias",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/N%C3%A1poles",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

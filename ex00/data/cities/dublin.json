@@ -1,0 +1,255 @@
+{
+  "cityId": "dublin",
+  "name": "Dublín",
+  "center": {
+    "lat": 53.349722,
+    "lng": -6.260278
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q742767",
+      "name": "Castillo de Dublín",
+      "cityId": "dublin",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "El Castillo de Dublín en Dublín, República de Irlanda, fue la sede del Gobierno británico en Irlanda hasta 1922.",
+      "lat": 53.343109,
+      "lng": -6.267394,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Dubl%C3%ADn",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Gran parte del edificio data del siglo XVIII, aunque desde los días del rey Juan, el primer Señor de Irlanda, hubo un castillo en pie en el lugar. Durante el Señorío de Irlanda (1171-1541), sirvió como sede del gobierno británico en Irlanda, así como durante el Reino de Irlanda (1541-1800) y el Reino Unido de Gran…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dublin_castle.JPG/330px-Dublin_castle.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Castillo_de_Dubl%C3%ADn"
+      },
+      "localSignals": [
+        {
+          "text": "Antigua sede del dominio británico en Irlanda. El tour guiado recorre los sótanos medievales y la Capilla Real, luego puedes ver los Apartamentos del Estado a tu propio ritmo. Puedes omitir el tour y solo ver los apartamentos por menos",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Dubl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1067803",
+          "name": "Catedral de la Santísima Trinidad de Dublín",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q846365",
+          "name": "Catedral de San Patricio de Dublín",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q258464",
+          "name": "Trinity College Dublin",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q846365",
+      "name": "Catedral de San Patricio de Dublín",
+      "cityId": "dublin",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Catedral de San Patricio en Dublín, antiguamente conocida como la Catedral Nacional y colegiata de San Patricio, es la mayor de las dos catedrales de la Iglesia de Irlanda.",
+      "lat": 53.339444,
+      "lng": -6.271389,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_San_Patricio_(Dubl%C3%ADn)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Dublin_St._Patrick%27s_Cathedral_Exterior_North_Side_05.jpg/330px-Dublin_St._Patrick%27s_Cathedral_Exterior_North_Side_05.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_San_Patricio_(Dubl%C3%ADn)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q1067803",
+          "name": "Catedral de la Santísima Trinidad de Dublín",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q742767",
+          "name": "Castillo de Dublín",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q258464",
+      "name": "Trinity College Dublin",
+      "cityId": "dublin",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "Trinity College, Dublin o formalmente College of the Holy and Undivided Trinity of Queen Elizabeth near Dublin, fue fundado en 1592 por la Reina Isabel I de Inglaterra, y es el único…",
+      "lat": 53.3444,
+      "lng": -6.2577,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Trinity_College_(Dubl%C3%ADn)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Con todo, es la universidad más antigua de Irlanda, una de las siete universidades antiguas históricas de las islas británicas y una de las mejores del mundo a nivel académico. El Trinity College se ubica en College Green, frente a la antigua Parliment House. El campus ocupa 47 acres, con muchos edificios tanto nuevos…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Trinity_College_Dublin_Campanile.jpg/330px-Trinity_College_Dublin_Campanile.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Trinity_College_(Dubl%C3%ADn)"
+      },
+      "localSignals": [
+        {
+          "text": "Trinity College es el hermoso campus georgiano de la Universidad de Dublín. Generalmente está abierto para pasear durante las horas de luz, pero es una universidad en funcionamiento, y la mayoría de los interiores están fuera del alcance de los turistas.…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Dubl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2018379",
+          "name": "Galería Nacional de Irlanda",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q742767",
+          "name": "Castillo de Dublín",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2018379",
+      "name": "Galería Nacional de Irlanda",
+      "cityId": "dublin",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Galería Nacional de Irlanda alberga la colección nacional irlandesa de arte irlandés y europeo.",
+      "lat": 53.34091,
+      "lng": -6.25255,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Galer%C3%ADa_Nacional_de_Irlanda",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Está ubicada en el centro de Dublín, con una entrada en Merrion Square, junto a Leinster House, y otra en Clare Street. Fue fundada en 1854 y abrió sus puertas diez años después. Tiene una colección extensa y representativa de pinturas irlandesas, y también es notable por sus pinturas españolas, del renacimiento y…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/National_Gallery_of_Ireland%2C_Nov_2017.jpg/330px-National_Gallery_of_Ireland%2C_Nov_2017.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Galer%C3%ADa_Nacional_de_Irlanda"
+      },
+      "localSignals": [
+        {
+          "text": "Impresionante colección nacional de arte irlandés y europeo. En enero, la galería exhibe sus acuarelas de JMW Turner; el donante original especificó que debían mantenerse fuera de la luz el resto del año",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Dubl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q258464",
+          "name": "Trinity College Dublin",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1067803",
+      "name": "Catedral de la Santísima Trinidad de Dublín",
+      "cityId": "dublin",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La catedral de la Santísima Trinidad es la más antigua de las dos catedrales medievales de la ciudad, siendo la otra la Catedral de San Patricio.",
+      "lat": 53.343056,
+      "lng": -6.271389,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_la_Sant%C3%ADsima_Trinidad_(Dubl%C3%ADn)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Ha sido la sede del arzobispo de Dublín desde los tiempos medievales y está consagrada a la Trinidad.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%28Ireland%29_Dublin_Christ_Church_Cathedral.JPG/330px-%28Ireland%29_Dublin_Christ_Church_Cathedral.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_la_Sant%C3%ADsima_Trinidad_(Dubl%C3%ADn)"
+      },
+      "localSignals": [
+        {
+          "text": "Una iglesia de madera fue construida por los vikingos alrededor del 1030, y la primera iglesia de piedra data de la década de 1180. Por lo tanto, es el edificio más antiguo de Dublín, aunque fue restaurado masivamente en la década de 1870. Se convirtió en…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Dubl%C3%ADn",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q742767",
+          "name": "Castillo de Dublín",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q846365",
+          "name": "Catedral de San Patricio de Dublín",
+          "walkMinutes": 7
+        }
+      ]
+    }
+  ]
+}

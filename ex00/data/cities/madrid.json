@@ -34,7 +34,29 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Plaza_Mayor_de_Madrid_06.jpg/960px-Plaza_Mayor_de_Madrid_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_Mayor_de_Madrid"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Ordenada construir por Felipe III (cuya figura ecuestre vigila toda la plaza), destaca la Casa de la Panadería, actualmente sede de la Junta de Distrito Centro. Todos los domingos reúne el Mercadillo de Numismática y durante el verano se producen muchos…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Madrid",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q427163",
+          "name": "Puerta del Sol",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q211250",
+          "name": "Teatro Real",
+          "walkMinutes": 7
+        }
+      ]
     },
     {
       "id": "wd:Q160112",
@@ -63,7 +85,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Museo_del_Prado"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "La mayor y una de las mejores pinacotecas del mundo, en su interior podemos disfrutar de la mejores pinturas españolas (El Greco, Velazquez, y Goya), Flamencas y Holandesas (Rubens, van Dyck, y Brueghel), Italianas (Botticelli, Tintoretto Caravaggio, y…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Madrid",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1131807",
+          "name": "Parque del Retiro",
+          "walkMinutes": 13
+        }
+      ]
     },
     {
       "id": "wd:Q1131807",
@@ -92,7 +131,126 @@
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Palacio_de_Cristal.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Parque_del_Retiro_de_Madrid"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Magnífico parque de más de 400 años de antigüedad, con una innumerable variedad de especies. Alberga un estanque en el que se puede pasear en barca, el monumento a las víctimas del 11M, varias salas de exposiciones (Casa de Vacas, Casa de Velázquez,…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Madrid",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q160112",
+          "name": "Museo del Prado",
+          "walkMinutes": 13
+        }
+      ]
+    },
+    {
+      "id": "wd:Q427163",
+      "name": "Puerta del Sol",
+      "cityId": "madrid",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Puerta del Sol es una plaza de la ciudad española de Madrid.",
+      "lat": 40.41694,
+      "lng": -3.70361,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puerta_del_Sol",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En ella se encuentra desde 1950 el denominado kilómetro cero de las carreteras radiales del país. El edificio más antiguo de la Puerta del Sol es la Real Casa de Correos y en ella destaca el reloj de torre que fue construido y donado en el siglo XIX por José Rodríguez de Losada, y cuyas campanadas de las 12 de la…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/MADRID_100206_UDCI_023.jpg/330px-MADRID_100206_UDCI_023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puerta_del_Sol"
+      },
+      "localSignals": [
+        {
+          "text": "Centro de Madrid y de la península, es la única plaza que no se llama \"plaza\", sino \"puerta\" y ha sido escenario de historias, leyendas y sucesos en el devenir de la ciudad. Destaca la Casa de Correos, desde cuyo reloj se realiza la cuenta atrás cada 31 de…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Madrid",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1123493",
+          "name": "Plaza Mayor",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q211250",
+          "name": "Teatro Real",
+          "walkMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "wd:Q211250",
+      "name": "Teatro Real",
+      "cityId": "madrid",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Teatro Real es un teatro de ópera de Madrid, España.",
+      "lat": 40.41824,
+      "lng": -3.71037,
+      "visitMinutes": [
+        90,
+        120
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Teatro_Real_(Madrid)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Situado en la plaza de Oriente, frente al Palacio Real, y conocido coloquialmente como El Real, está considerado como la máxima institución de las artes escénicas y musicales del país y uno de los teatros de ópera más prestigiosos de Europa.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Teatro_Real_de_Madrid_2025.jpg/330px-Teatro_Real_de_Madrid_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Teatro_Real_(Madrid)"
+      },
+      "localSignals": [
+        {
+          "text": "Construido en 1850, es el teatro de ópera de Madrid y está considerado como uno de los más importantes de España",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Madrid",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1123493",
+          "name": "Plaza Mayor",
+          "walkMinutes": 7
+        },
+        {
+          "id": "wd:Q427163",
+          "name": "Puerta del Sol",
+          "walkMinutes": 11
+        }
+      ]
     }
   ]
 }

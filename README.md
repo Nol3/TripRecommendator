@@ -6,7 +6,9 @@ Recomendador de lugares para viajar: busca una ciudad y descubre sitios **reales
 
 ## Cómo funciona
 
-- **Catálogo verificado** (`ex00/data/cities/*.json`): 17 ciudades × 3 lugares (51 fichas). Cada ficha tiene coordenadas comprobadas y una fuente (`wikipedia` o `wikidata`) con URL y fecha de verificación, además de un porqué, una historia breve y una foto con crédito.
+- **Catálogo verificado** (`ex00/data/cities/*.json`): **40 ciudades × 5 lugares (200 fichas)**: 3 principales (imprescindibles/populares) y 2 **joyas locales** (`tier: 'nicho'`) por ciudad. Cada ficha tiene coordenadas comprobadas, una fuente (`wikipedia` o `wikidata`) con URL y fecha de verificación, un porqué, una historia breve y una foto con crédito.
+- **Perspectiva de guía local** (`localSignals`): citas breves extraídas de los listados de **Wikivoyage en español** (con enlace y fecha), enlazadas por Wikidata o por nombre exacto. 52 de las 80 joyas locales y 104 fichas en total llevan al menos una. No se parafrasea ni se inventa: si no hay listado, no hay señal.
+- **Conecta con** (`connected`): para cada lugar, hasta 3 lugares del mismo catálogo a ≤15 min a pie (estimación editorial), para encadenar paradas cercanas.
 - **Fuera del catálogo**: la API intenta Nominatim + Overpass (OpenStreetMap). Solo devuelve lugares reales con id y coordenadas de OSM; si no hay resultados, responde `422` con un mensaje honesto. **Nunca** se inventan sitios ni valoraciones.
 - **Motor de plan de día** (`ex00/src/domain/`): dado un lugar, tiempo, movilidad y energía, ordena las paradas y explica cada decisión (`.ts` compilado a `ex00/services/domain/`).
 - **Categorías canónicas**: `cultura`, `gastronomia`, `naturaleza`, `historia`, `ocio` (los alias históricos `histórico`/`arquitectura` se normalizan con `services/categories.js`).
@@ -86,7 +88,7 @@ Devuelve `{ data: { stops: [{ place, arriveAt, leaveAt, arriveLabel, leaveLabel,
 | `npm test` | Vitest: categorías, motor, guardia de LLM y validación del catálogo |
 | `npm run lint` | ESLint sobre `public`, `services`, `routes`, `server.js` |
 | `npm run build:domain` | Compila `src/domain/*.ts` → `services/domain/*.js` |
-| `npm run catalog` | Reconstruye el catálogo verificado desde Wikipedia/Wikidata (necesita red) |
+| `npm run catalog` | Reconstruye el catálogo verificado desde Wikidata/Wikipedia/Wikivoyage (40 ciudades; necesita red). Acepta `CATALOG_ONLY=slug,slug`, `CATALOG_OUT=dir` y `CATALOG_CACHE_DIR=dir` (caché HTTP para reintentos) |
 
 Si tocas `src/domain/*.ts`, ejecuta `npm run build:domain` y commitea también `services/domain/*.js` (CI comprueba que están sincronizados).
 
@@ -107,4 +109,4 @@ ex00/
 
 ## Roadmap
 
-Ver `TODO.md`. Lo siguiente pendiente es ampliar el catálogo (más ciudades y lugares de nicho), enriquecer las historias con señales de guías locales y conectar el front al planificador (`/api/plan`) con controles de tiempo, movilidad y energía.
+Ver `TODO.md`. Sprint 2 (catálogo de 40 ciudades con joyas locales, señales de guía y "Conecta con") está hecho. Lo siguiente es conectar el front al planificador (`/api/plan`) con controles de tiempo, movilidad y energía.

@@ -1,0 +1,264 @@
+{
+  "cityId": "venecia",
+  "name": "Venecia",
+  "center": {
+    "lat": 45.439722,
+    "lng": 12.331944
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q172988",
+      "name": "basílica de San Marcos",
+      "cityId": "venecia",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La basílica de San Marcos es el principal templo católico de la ciudad de Venecia y la obra maestra de la arquitectura bizantina en el Véneto.",
+      "lat": 45.434444,
+      "lng": 12.339722,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Marcos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Posee el rango de catedral y también el de iglesia patriarcal, además del de basílica.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Venezia_Basilica_di_San_Marco_Fassade_2.jpg/330px-Venezia_Basilica_di_San_Marco_Fassade_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Marcos"
+      },
+      "localSignals": [
+        {
+          "text": "La Basílica de San Marcos está en la Piazza San Marco y es uno de los lugares más destacados de una visita a Venecia. Como en la mayoría de las iglesias de Italia, debes vestirte adecuadamente para poder entrar; esto significa que no se permiten faldas…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Venecia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q189883",
+          "name": "Palacio Ducal de Venecia",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q217527",
+          "name": "Plaza de San Marcos",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q713558",
+          "name": "basílica de San Giorgio Maggiore",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q189883",
+      "name": "Palacio Ducal de Venecia",
+      "cityId": "venecia",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El Palacio Ducal de Venecia es un edificio histórico italiano situado en el extremo oriental de la plaza de San Marcos, en el sestiere de San Marco.",
+      "lat": 45.433667,
+      "lng": 12.340417,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_Ducal_de_Venecia",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es uno de los símbolos del poder de Venecia y obra principal del gótico veneciano. Sus dos fachadas más visibles miran hacia la laguna de Venecia y la plaza de San Marcos. El palacio fue residencia de los dux, magistrados supremos y máximos dirigentes de la República de Venecia, sede del gobierno y de la corte de…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%28Venice%29_Doge%27s_Palace_facing_the_sea.jpg/330px-%28Venice%29_Doge%27s_Palace_facing_the_sea.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_Ducal_de_Venecia"
+      },
+      "localSignals": [
+        {
+          "text": "No te pierdas la visita guiada llamada Itinerario Secreto, que te permitirá descubrir la parte del palacio donde trabajaba la administración de la ciudad, así como la cárcel de Casanova y la maravillosa estructura del techo de 500 años de antigüedad. Un…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Venecia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q172988",
+          "name": "basílica de San Marcos",
+          "walkMinutes": 2
+        },
+        {
+          "id": "wd:Q217527",
+          "name": "Plaza de San Marcos",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q713558",
+          "name": "basílica de San Giorgio Maggiore",
+          "walkMinutes": 10
+        }
+      ]
+    },
+    {
+      "id": "wd:Q217527",
+      "name": "Plaza de San Marcos",
+      "cityId": "venecia",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "La plaza de San Marcos es, por denominación, la «única» plaza de Venecia, y su principal destino turístico, abundante en fotógrafos y turistas.",
+      "lat": 45.434,
+      "lng": 12.338,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_San_Marcos",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La extensión desde la plaza hasta la cuenca de San Marcos se conoce como Piazzetta San Marco, si bien no es estrictamente parte de la Plaza.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg/330px-Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_San_Marcos"
+      },
+      "connected": [
+        {
+          "id": "wd:Q172988",
+          "name": "basílica de San Marcos",
+          "walkMinutes": 3
+        },
+        {
+          "id": "wd:Q189883",
+          "name": "Palacio Ducal de Venecia",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q713558",
+          "name": "basílica de San Giorgio Maggiore",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q713558",
+      "name": "basílica de San Giorgio Maggiore",
+      "cityId": "venecia",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "San Giorgio Maggiore es una iglesia de culto católico, con categoría de basílica, en la pequeña isla de San Giorgio Maggiore, en Venecia, Italia.",
+      "lat": 45.4293,
+      "lng": 12.3433,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Giorgio_Maggiore",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Forma parte del monasterio homónimo. Ambos fueron construidos por el arquitecto de Vicenza, Andrea Palladio, siendo una de sus obras más destacadas.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg/330px-Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Giorgio_Maggiore"
+      },
+      "localSignals": [
+        {
+          "text": "Basílica situada en la isla de San Giorgio Maggiore",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Venecia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q189883",
+          "name": "Palacio Ducal de Venecia",
+          "walkMinutes": 10
+        },
+        {
+          "id": "wd:Q172988",
+          "name": "basílica de San Marcos",
+          "walkMinutes": 12
+        },
+        {
+          "id": "wd:Q217527",
+          "name": "Plaza de San Marcos",
+          "walkMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1052171",
+      "name": "Ca' Rezzonico",
+      "cityId": "venecia",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "Ca' Rezzonico es un edificio palaciego italiano del siglo XVII situado en el sestiere de Dorsoduro en Venecia.",
+      "lat": 45.434086,
+      "lng": 12.324354,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Ca'_Rezzonico",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Desde 1936 es la sede del Museo del Settecento Veneziano, dedicado a la Venecia del siglo XVIII.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ca%27_Rezzonico_%28Venice%29.jpg/330px-Ca%27_Rezzonico_%28Venice%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Ca'_Rezzonico"
+      },
+      "localSignals": [
+        {
+          "text": "Museo del siglo XVIII en Venecia - intenta revivir la atmósfera doméstica de la nobleza veneciana. Mobiliario, decoración interior, pinturas de Guardi, Canaletto, Tiepolo. En el tercer piso, importantes pinturas de la escuela veneciana. Un museo MUVE",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Venecia",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

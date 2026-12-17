@@ -1,0 +1,199 @@
+{
+  "cityId": "san-francisco",
+  "name": "San Francisco",
+  "center": {
+    "lat": 37.775,
+    "lng": -122.419444
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q44440",
+      "name": "puente Golden Gate",
+      "cityId": "san-francisco",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "El puente Golden Gate es un puente colgante situado en California, Estados Unidos, que une la península de San Francisco por el norte con el sur del condado de Marin, cerca de Sausalito.",
+      "lat": 37.819722,
+      "lng": -122.478611,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_Golden_Gate",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Golden Gate es también el nombre del estrecho en el cual el puente está construido, y recibe su nombre del estrecho en Constantinopla, llamado también la Puerta Dorada, ya que comunicaba Europa con Asia.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Golden_Gate_Bridge_2021.jpg/330px-Golden_Gate_Bridge_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_Golden_Gate"
+      },
+      "localSignals": [
+        {
+          "text": "abarca el Golden Gate, ha sido llamado uno de las Siete Maravillas del Mundo Moderno y es lo primero que se ve de San Francisco si vas en coche desde el norte, ya que es una de las rutas principales carreteras de entrada y salida de la ciudad",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Francisco",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q131354",
+      "name": "Isla de Alcatraz",
+      "cityId": "san-francisco",
+      "category": "cultura",
+      "tier": "iconico",
+      "whyVisit": "La isla de Alcatraz, informalmente llamada simplemente Alcatraz o, localmente, La Roca, es una pequeña isla de 8,9 hectáreas ubicada en el centro de la bahía de San Francisco en California,…",
+      "lat": 37.82672,
+      "lng": -122.422833,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Isla_de_Alcatraz",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En ella se encuentra el Faro de Alcatraz, y antiguamente sirvió como fortificación militar, como prisión militar y posteriormente como prisión federal hasta 1963. Se convirtió en parque nacional en 1972 y recibió las designaciones de Hito Histórico Nacional en 1976 y 1986.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcatraz_Island_as_seen_from_the_East.jpg/330px-Alcatraz_Island_as_seen_from_the_East.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Isla_de_Alcatraz"
+      }
+    },
+    {
+      "id": "wd:Q1324280",
+      "name": "Fisherman's Wharf",
+      "cityId": "san-francisco",
+      "category": "cultura",
+      "tier": "popular",
+      "whyVisit": "Fisherman's Wharf es un barrio y una popular atracción turística de San Francisco, California.",
+      "lat": 37.808313,
+      "lng": -122.415673,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Fisherman's_Wharf_(San_Francisco)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fishermans_Wharf_Sign%2C_SF%2C_CA%2C_jjron_25.03.2012.jpg/330px-Fishermans_Wharf_Sign%2C_SF%2C_CA%2C_jjron_25.03.2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Fisherman's_Wharf_(San_Francisco)"
+      }
+    },
+    {
+      "id": "wd:Q965731",
+      "name": "Academia de Ciencias de California",
+      "cityId": "san-francisco",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La Academia de Ciencias de California es uno de los mayores museos de historia natural del mundo.",
+      "lat": 37.77,
+      "lng": -122.466389,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_California",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "La Academia fue fundada en 1853 como una sociedad para la educación y todavía realiza una importante labor de investigación original, así como exhibiciones y labores pedagógicas.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/CaliforniaAcademyofSciences.jpg/330px-CaliforniaAcademyofSciences.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_California"
+      },
+      "localSignals": [
+        {
+          "text": "que tiene una enorme variedad de exposiciones científicas, incluyendo un acuario y un museo de historia natural",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Francisco",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q1470276",
+          "name": "M. H. de Young Memorial Museum",
+          "walkMinutes": 5
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1470276",
+      "name": "M. H. de Young Memorial Museum",
+      "cityId": "san-francisco",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El de Young Museum, también conocido simplemente como de Young, es un museo de arte ubicado en el parque del Golden Gate en San Francisco.",
+      "lat": 37.771469,
+      "lng": -122.468676,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/De_Young_Museum",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue nombrado en honor al periodista Michael H. de Young, cofundador del San Francisco Chronicle.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/M._H._de_Young_Memorial_Museum.jpg/330px-M._H._de_Young_Memorial_Museum.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/De_Young_Museum"
+      },
+      "localSignals": [
+        {
+          "text": "que alberga una impresionante colección de arte contemporáneo e indígenas",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/San_Francisco",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q965731",
+          "name": "Academia de Ciencias de California",
+          "walkMinutes": 5
+        }
+      ]
+    }
+  ]
+}

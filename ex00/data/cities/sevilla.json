@@ -34,7 +34,34 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Catedral_de_Sevilla_fachada_este_2.jpg/960px-Catedral_de_Sevilla_fachada_este_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_de_Sevilla"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Es la catedral gótica más grande del mundo y la tercera con la cúpula más alta sin discriminaciones estilísticas tras San Pedro en Roma y San Pablo en Londres. Construida en el siglo XV sobre la antigua mezquita de la ciudad, construida a su vez en el…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Sevilla",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q498261",
+          "name": "Real Alcázar",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q943873",
+          "name": "Torre del Oro",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q2274061",
+          "name": "plaza de toros de la Real Maestranza",
+          "walkMinutes": 9
+        }
+      ]
     },
     {
       "id": "wd:Q498261",
@@ -63,7 +90,24 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fachada_del_Palacio_del_rey_don_Pedro.jpg/960px-Fachada_del_Palacio_del_rey_don_Pedro.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Real_Alc%C3%A1zar_de_Sevilla"
-      }
+      },
+      "connected": [
+        {
+          "id": "wd:Q231606",
+          "name": "Catedral de Sevilla",
+          "walkMinutes": 4
+        },
+        {
+          "id": "wd:Q943873",
+          "name": "Torre del Oro",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q2274061",
+          "name": "plaza de toros de la Real Maestranza",
+          "walkMinutes": 12
+        }
+      ]
     },
     {
       "id": "wd:Q956018",
@@ -92,7 +136,129 @@
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
         "credit": "Wikimedia Commons / Wikipedia",
         "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(Sevilla)"
-      }
+      },
+      "localSignals": [
+        {
+          "text": "Monumento principal de la Exposición Iberoamericana de 1929. Ha sido escenario de numerosos largometrajes entre ellos \"La Guerra de las Galaxias\" de George Lucas. Se pueden subir las escaleras y ver la plaza desde cierta…",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Sevilla",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd:Q943873",
+      "name": "Torre del Oro",
+      "cityId": "sevilla",
+      "category": "historia",
+      "tier": "nicho",
+      "whyVisit": "La Torre del Oro de Sevilla es una torre albarrana situada al margen oriental del río Guadalquivir, en la ciudad de Sevilla, Andalucía, España.",
+      "lat": 37.382455,
+      "lng": -5.996296,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Torre_del_Oro",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es una construcción almohade de entre 1220 y 1221. El segundo cuerpo es mudéjar, construido durante el reinado de Pedro I. El tercer cuerpo fue construido en 1760. El primer cuerpo mide 15,20 metros de diámetro y el conjunto tiene 36,75 metros de altura.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Torre_del_Oro%2C_Guadalquivir%2C_Sevilla.jpg/330px-Torre_del_Oro%2C_Guadalquivir%2C_Sevilla.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Torre_del_Oro"
+      },
+      "localSignals": [
+        {
+          "text": "Torre vigía que data del siglo XIII, su sobrenombre se debe a que en sus orígenes brillaba como si estuviese cubierta de oro. Actualmente es la sede del Museo Marítimo. La entrada cuesta 3 euros (no hay descuento para desempleados)",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Sevilla",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q2274061",
+          "name": "plaza de toros de la Real Maestranza",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q231606",
+          "name": "Catedral de Sevilla",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q498261",
+          "name": "Real Alcázar",
+          "walkMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2274061",
+      "name": "plaza de toros de la Real Maestranza",
+      "cityId": "sevilla",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "La plaza de toros de la Maestranza se encuentra en el barrio del Arenal de Sevilla, Andalucía, España.",
+      "lat": 37.385959,
+      "lng": -5.998407,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Sevilla",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Fue construida entre los siglos XVIII y XIX. Es propiedad de la Real Maestranza de Caballería de Sevilla.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Plaza_de_Toros_de_la_Maestranza.jpg/330px-Plaza_de_Toros_de_la_Maestranza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Sevilla"
+      },
+      "localSignals": [
+        {
+          "text": "Conocida como La Real Maestranza la plaza de toros de Sevilla es una de las más importantes del mundo. En su interior existe un museo dedicado al toro y al caballo",
+          "source": {
+            "source": "wikivoyage",
+            "url": "https://es.wikivoyage.org/wiki/Sevilla",
+            "checkedAt": "2026-12-17"
+          }
+        }
+      ],
+      "connected": [
+        {
+          "id": "wd:Q943873",
+          "name": "Torre del Oro",
+          "walkMinutes": 8
+        },
+        {
+          "id": "wd:Q231606",
+          "name": "Catedral de Sevilla",
+          "walkMinutes": 9
+        },
+        {
+          "id": "wd:Q498261",
+          "name": "Real Alcázar",
+          "walkMinutes": 12
+        }
+      ]
     }
   ]
 }

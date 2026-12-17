@@ -1,0 +1,203 @@
+{
+  "cityId": "zaragoza",
+  "name": "Zaragoza",
+  "center": {
+    "lat": 41.65,
+    "lng": -0.883333
+  },
+  "catalogVersion": "2026-12-17",
+  "places": [
+    {
+      "id": "wd:Q2196869",
+      "name": "Catedral del Salvador en su Epifanía de Zaragoza",
+      "cityId": "zaragoza",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Seo del Salvador en su Epifanía es una de las dos seos o catedrales metropolitanas de la archidiócesis de Zaragoza, junto con la catedral-basílica de Nuestra Señora del Pilar.",
+      "lat": 41.65456,
+      "lng": -0.87585,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_del_Salvador_(Zaragoza)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Se encuentra en la ciudad de Zaragoza. En la diócesis habitualmente es llamada simplemente la Seo, por ser la primera catedral en contraposición a la también basílica menor, «el Pilar». Está construida en el solar del antiguo foro romano de Caesaraugusta y de la mezquita mayor de Saraqusta, de cuyo minarete todavía…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/La_Seo-Zaragoza_-_P1410404.jpg/330px-La_Seo-Zaragoza_-_P1410404.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_del_Salvador_(Zaragoza)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q810684",
+          "name": "Catedral-Basílica de Nuestra Señora del Pilar de Zaragoza",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q2638325",
+          "name": "puente de Piedra",
+          "walkMinutes": 6
+        },
+        {
+          "id": "wd:Q2837755",
+          "name": "Museo de Zaragoza",
+          "walkMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "wd:Q810684",
+      "name": "Catedral-Basílica de Nuestra Señora del Pilar de Zaragoza",
+      "cityId": "zaragoza",
+      "category": "historia",
+      "tier": "iconico",
+      "whyVisit": "La Basílica o Santo Templo Metropolitano de Nuestra Señora del Pilar, habitualmente llamada «Basílica del Pilar» o «el Pilar», es una de las dos catedrales metropolitanas de la…",
+      "lat": 41.656882,
+      "lng": -0.878327,
+      "visitMinutes": [
+        45,
+        90
+      ],
+      "effort": 1,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Pilar_(Zaragoza)",
+        "checkedAt": "2026-12-17"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Zaragoza_-_Basilica_de_Nuestra_Se%C3%B1ora_del_Pilar_01.jpg/330px-Zaragoza_-_Basilica_de_Nuestra_Se%C3%B1ora_del_Pilar_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Pilar_(Zaragoza)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2638325",
+          "name": "puente de Piedra",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2196869",
+          "name": "Catedral del Salvador en su Epifanía de Zaragoza",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q1354033",
+      "name": "Palacio de la Aljafería",
+      "cityId": "zaragoza",
+      "category": "historia",
+      "tier": "popular",
+      "whyVisit": "El palacio de la Aljafería es un palacio fortificado construido en Zaragoza en la segunda mitad del siglo XI por iniciativa de al-Muqtádir como residencia de los reyes hudíes de Saraqusta.",
+      "lat": 41.65649,
+      "lng": -0.89708,
+      "visitMinutes": [
+        60,
+        120
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Aljafer%C3%ADa",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "El nombre con el que se conoce al monumento proviene de la evolución fonética y lingüística de su pronombre Abú Ya’far, de Yafar vino al-Yafariyya, posteriormente Aljafaria y finalmente Jaferia o Aljafería.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Aljafer%C3%ADa_Palace.jpg/330px-Aljafer%C3%ADa_Palace.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Palacio_de_la_Aljafer%C3%ADa"
+      }
+    },
+    {
+      "id": "wd:Q2638325",
+      "name": "puente de Piedra",
+      "cityId": "zaragoza",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El puente de Piedra y el Pretil de San Lázaro son un conjunto monumental levantado sobre el río Ebro en la ciudad de Zaragoza .",
+      "lat": 41.657222,
+      "lng": -0.875278,
+      "visitMinutes": [
+        20,
+        45
+      ],
+      "effort": 1,
+      "indoor": false,
+      "stepFree": null,
+      "priceTier": 0,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Puente_de_Piedra_(Zaragoza)",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "En 1401 se iniciaron las obras del actual puente, dirigidas por Gil de Menestral, que concluyeron cuarenta años después. Los pretiles datan del siglo XVIII.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Puente_de_Piedra%2C_sobre_el_r%C3%ADo_Ebro%2C_en_Zaragoza%2C_Espa%C3%B1a.jpg/330px-Puente_de_Piedra%2C_sobre_el_r%C3%ADo_Ebro%2C_en_Zaragoza%2C_Espa%C3%B1a.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Puente_de_Piedra_(Zaragoza)"
+      },
+      "connected": [
+        {
+          "id": "wd:Q810684",
+          "name": "Catedral-Basílica de Nuestra Señora del Pilar de Zaragoza",
+          "walkMinutes": 5
+        },
+        {
+          "id": "wd:Q2196869",
+          "name": "Catedral del Salvador en su Epifanía de Zaragoza",
+          "walkMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "wd:Q2837755",
+      "name": "Museo de Zaragoza",
+      "cityId": "zaragoza",
+      "category": "cultura",
+      "tier": "nicho",
+      "whyVisit": "El Museo de Zaragoza es un museo de titularidad estatal y gestión transferida a la comunidad autónoma de Aragón, ubicado desde 1908 en la Plaza de los Sitios de la ciudad de Zaragoza.",
+      "lat": 41.6482,
+      "lng": -0.8786,
+      "visitMinutes": [
+        90,
+        150
+      ],
+      "effort": 2,
+      "indoor": true,
+      "stepFree": null,
+      "priceTier": 1,
+      "verified": {
+        "source": "wikipedia",
+        "url": "https://es.wikipedia.org/wiki/Museo_de_Zaragoza",
+        "checkedAt": "2026-12-17"
+      },
+      "story": "Es el centro museístico más extenso y representativo de todo el territorio aragonés. Sus colecciones resumen la historia desde la Prehistoria hasta el siglo XX: Antigüedad, Alta Edad Media, Renacimiento, Gótico, Barroco, Goya y su época, siglos XIX y XX. Esta amplia variedad se completa con las colecciones singulares…",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Museo_Provincial_Zaragoza_3.jpg/330px-Museo_Provincial_Zaragoza_3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "Wikimedia Commons / Wikipedia",
+        "sourceUrl": "https://es.wikipedia.org/wiki/Museo_de_Zaragoza"
+      },
+      "connected": [
+        {
+          "id": "wd:Q2196869",
+          "name": "Catedral del Salvador en su Epifanía de Zaragoza",
+          "walkMinutes": 14
+        }
+      ]
+    }
+  ]
+}
